@@ -23,9 +23,13 @@
 # pages in the Word report (for wide listings).
 # block_table(): a table. `listing = TRUE` for record-level listings (search
 # and paging on screen); `page_length` is the number of rows per page there.
-block_table <- function(df, title = NULL, note = NULL, listing = FALSE, page_length = 10, heading = 3, landscape = FALSE) {
+# `split_cols`: in Word, a table with more columns than this (after the
+# first) is split into several tables, each repeating the first column. On
+# screen the table stays whole and scrolls sideways.
+block_table <- function(df, title = NULL, note = NULL, listing = FALSE, page_length = 10, heading = 3, landscape = FALSE,
+                        split_cols = NULL) {
   list(type = "table", data = df, title = title, note = note, listing = listing, page_length = page_length,
-       heading = heading, landscape = landscape)
+       heading = heading, landscape = landscape, split_cols = split_cols)
 }
 # block_plot(): a ggplot (or a stacked plot from stack_plots()), drawn at
 # width x height inches in the Word report.
@@ -49,10 +53,10 @@ block_pagebreak <- function() list(type = "pagebreak")
 # Shown instead of a tab's content when it cannot be shown. The kinds let users
 # tell "nothing to show yet" (info) from "something to fix" (fix, error), a
 # module still to be written (planned), and one that belongs to the other
-# report (view).
-msg_box <- function(kind = c("info", "fix", "error", "planned", "view"), text, detail = NULL) {
+# report (view). `head` replaces the kind's usual bold heading.
+msg_box <- function(kind = c("info", "fix", "error", "planned", "view"), text, detail = NULL, head = NULL) {
   kind <- match.arg(kind)
-  head <- switch(kind,
+  if (is.null(head)) head <- switch(kind,
     info    = "Not enough data yet",
     fix     = "Something needs to be fixed",
     error   = "This module could not be shown",
@@ -108,7 +112,9 @@ load_modules <- function(study, root = ".") {
         need <- setdiff(mod$needs$datasets, names(study$cfg$files))
         if (length(need)) {
           entry$state <- "skipped"
-          entry$why <- paste0("Needs ", paste(need, collapse = ", "), ", which is not listed under files: in study_config.yml.")
+          entry$why <- paste0("Needs the ", paste(dataset_name(study, need), collapse = " and "),
+                              if (length(need) > 1) " data sets, which are" else " data set, which is",
+                              " not listed under files: in study_config.yml.")
         }
       }
     }
@@ -134,22 +140,23 @@ modules_not_shown <- function(mods, root = ".") {
 # report view, required datasets and columns (module$needs), then the
 # module's own check() function.
 module_gate_reason <- function(entry, cx) {
-  g <- function(kind, text, detail = NULL) list(kind = kind, text = text, detail = detail)   # one reason
+  g <- function(kind, text, detail = NULL, head = NULL) list(kind = kind, text = text, detail = detail, head = head)   # one reason
   if (entry$state == "planned") return(g("planned", entry$why))
   if (entry$state == "broken")  return(g("error", entry$why))
   if (entry$state == "skipped") return(g("fix", entry$why))
   r <- entry$row
-  if (!cx$closed && toupper(r$open) != "Y")   return(g("view", "This module is part of the closed report only."))
-  if (cx$closed && toupper(r$closed) != "Y")  return(g("view", "This module is part of the open report only."))
+  if (!cx$closed && toupper(r$open) != "Y")   return(g("view", "This module is part of the closed report only.", head = "Closed report only"))
+  if (cx$closed && toupper(r$closed) != "Y")  return(g("view", "This module is unchanged from the open report, so it is part of the open report only.",
+                                                       head = "See Open Report"))
   mod <- entry$mod
   for (ds in mod$needs$datasets) {
     x <- cx$data[[ds]]
-    if (is.null(x)) return(g("info", paste0("This data version has no ", ds, " file yet.")))
-    if (!nrow(x))   return(g("info", paste0("This data version has no records in ", ds, " yet.")))
+    if (is.null(x)) return(g("info", paste0("This data version has no ", dataset_name(cx$study, ds), " data set yet.")))
+    if (!nrow(x))   return(g("info", paste0("This data version has no records in the ", dataset_name(cx$study, ds), " data set yet.")))
   }
   for (ds in names(mod$needs$columns)) {
     miss <- setdiff(mod$needs$columns[[ds]], names(cx$data[[ds]]))
-    if (length(miss)) return(g("fix", paste0("Needs column(s) ", paste(miss, collapse = ", "), " in ", ds, "."),
+    if (length(miss)) return(g("fix", paste0("Needs column(s) ", paste(miss, collapse = ", "), " in the ", dataset_name(cx$study, ds), " data set."),
       "Map your column in config/variable_map.csv, or add it to the data (see docs/USING_YOUR_OWN_DATA.md)."))
   }
   if (is.function(mod$check)) {
@@ -161,7 +168,7 @@ module_gate_reason <- function(entry, cx) {
 # module_gate(): the same, as a message box for the screen (NULL if it can run).
 module_gate <- function(entry, cx) {
   r <- module_gate_reason(entry, cx)
-  if (is.null(r)) NULL else msg_box(r$kind, r$text, r$detail)
+  if (is.null(r)) NULL else msg_box(r$kind, r$text, r$detail, r$head)
 }
 
 # run_module(): run a module on a context. Returns list(ok = TRUE, result,
@@ -209,7 +216,9 @@ render_blocks_ui <- function(blocks, ns) {
                 div(class = "dsmb-kpi", div(class = "dsmb-kpi-value", k$value), div(class = "dsmb-kpi-label", k$label),
                     if (!is.null(k$sub)) div(class = "dsmb-kpi-sub", k$sub)))),
       plot  = plotOutput(ns(paste0("b", i)), height = paste0(round(b$height * 90), "px")),
-      text  = HTML(markdown::markdownToHTML(text = b$text, fragment.only = TRUE)),
+      # Links open in a new browser tab, so following one never leaves the app
+      text  = HTML(gsub("<a href=", "<a target=\"_blank\" rel=\"noopener\" href=",
+                        markdown::markdownToHTML(text = b$text, fragment.only = TRUE), fixed = TRUE)),
       title = div(class = "dsmb-title", h2(b$text), lapply(b$lines, function(l) p(l))))
     if (b$type == "title") return(body)
     if (b$type == "kpis") return(div(class = "dsmb-kpi-wrap", if (!is.null(b$title)) h3(class = "dsmb-block-title", b$title), body,

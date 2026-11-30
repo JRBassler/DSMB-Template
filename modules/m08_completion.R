@@ -1,21 +1,28 @@
 # =============================================================================
 # Module 8 - Visit and outcome completion.
 #
-# Visits: for each planned visit (visit_schedule: in config/study_config.yml),
-#   due   = the visit window has closed by the data date (randomization date +
-#           target_day + window_after), and the participant had not left the
-#           study before the window opened;
-#   done  = a visit record with SVOCCUR = Y (sv.csv);
-#   in window = done within target_day - window_before to target_day + window_after.
-# Outcomes: for each outcome in config/endpoint_dictionary.csv, primary first,
-#   assessments expected (participants due for that visit) vs. received (a
-#   non-missing value at that visit). Time-to-event outcomes: participants
-#   with a record for the outcome.
-# Closed views: by planned group. Open report: total, and by site for visits.
+# Three tables, each giving the number expected (due) and the percentage
+# completed, for the total and for each site (open report) or planned group
+# (closed views):
+#   Visits:   for each planned visit (visit_schedule: in
+#             config/study_config.yml), due = the visit window has closed by
+#             the data date (randomization date + target_day + window_after)
+#             and the participant had not left the study before the window
+#             opened; completed = a visit record with SVOCCUR = Y (sv.csv).
+#   Forms:    each data file with records by visit (AVISITN, and AVISIT if
+#             given, matching a scheduled visit's VISITNUM and VISIT), e.g.
+#             questionnaires, labs, vital signs. Expected = completed visits
+#             at which that file is collected; received = at least one
+#             record in the file for the participant at that visit.
+#   Outcomes: primary and secondary outcomes in
+#             config/endpoint_dictionary.csv, at each visit they are measured.
+#             Expected = due for the visit; received = a non-missing value.
+#             Time-to-event outcomes: participants with a record for the
+#             outcome, over the whole follow-up.
 # =============================================================================
 
 module <- list(
-  description = "Planned visits due and completed, and outcome assessments expected and received, primary outcome first.",
+  description = "Percentage of visits, forms, and primary and secondary outcome assessments completed so far.",
   needs = list(datasets = "adsl", columns = list(adsl = c("USUBJID", "RANDDT"))),
   # The tab needs visit_schedule: in study_config.yml
   check = function(cx) {
@@ -40,59 +47,71 @@ module <- list(
       s <- sched[k, ]
       adsl$RANDDT + s$day + s$after <= asof & (is.na(eos) | eos >= adsl$RANDDT + s$day - s$before)
     }
-    # Visit records (sv.csv) and the columns to break down by
-    sv <- cx$data$sv
+    # Columns: sites (open report) or planned groups (closed views), and Total
     cols <- breakdown_cols(cx, adsl)
-    # cnt(): a count, with the small-cell rule applied
-    cnt <- function(n) if (is_small(n, cx)) paste0("<", MIN_CELL_SIZE) else format(n, big.mark = ",")
-
-    ### Visits ####
-    visits <- NULL; by_col <- NULL
-    if (!is.null(sv) && nrow(sv) && all(c("VISITNUM", "SVOCCUR") %in% names(sv))) {
-      # For each planned visit: due, completed (SVOCCUR = Y), completed
-      # within the window (if visit dates are given), and missed with reasons
-      # (SVREASOC)
-      rows <- list(); bc <- list()
-      for (k in seq_len(nrow(sched))) {
-        s <- sched[k, ]; due <- due_for(k)
-        rec <- sv[sv$VISITNUM == s$VISITNUM, , drop = FALSE]
-        done_ids <- rec$USUBJID[rec$SVOCCUR %in% "Y"]
-        done <- due & adsl$USUBJID %in% done_ids
-        inwin <- rep(NA, nrow(adsl))
-        if ("SVSTDTC" %in% names(rec)) {
-          dt <- rec[rec$SVOCCUR %in% "Y", ]$SVSTDTC[match(adsl$USUBJID, rec$USUBJID[rec$SVOCCUR %in% "Y"])]
-          inwin <- done & !is.na(dt) & dt >= adsl$RANDDT + s$day - s$before & dt <= adsl$RANDDT + s$day + s$after
-        }
-        missed <- due & !done
-        why <- if ("SVREASOC" %in% names(rec)) blank_na(rec$SVREASOC[match(adsl$USUBJID[missed], rec$USUBJID)]) else rep(NA, sum(missed))
-        why[is.na(why)] <- "No reason recorded"
-        t <- sort(table(why), decreasing = TRUE)
-        rows[[k]] <- data.frame(Visit = s$VISIT, `Target day` = paste0(s$day, if (s$before + s$after > 0) paste0(" (-", s$before, "/+", s$after, ")") else ""),
-          Due = format(sum(due), big.mark = ","), Completed = fmt_n_pct(sum(done), sum(due)),
-          `In window` = if (all(is.na(inwin))) "" else fmt_n_pct(sum(inwin, na.rm = TRUE), sum(done)),
-          Missed = format(sum(missed), big.mark = ","),
-          `Reasons missed` = if (sum(missed)) paste0(sentence_case(names(t)), " (", vapply(as.integer(t), cnt, ""), ")", collapse = "; ") else "",
-          check.names = FALSE, stringsAsFactors = FALSE)
-        # Completed / due by group (closed) or by site (open)
-        bc[[k]] <- c(Visit = s$VISIT, vapply(names(cols), function(cn) {
-          i <- cols[[cn]]; d <- sum(due & i); n <- sum(done & i)
-          if (d == 0) "-" else paste0(format(n, big.mark = ","), "/", format(d, big.mark = ","), " (", sprintf("%.1f%%", 100 * n / d), ")")
-        }, ""))
-      }
-      visits <- do.call(rbind, rows)
-      by_col <- as.data.frame(do.call(rbind, bc), stringsAsFactors = FALSE, check.names = FALSE)
+    # rate(): one table row: label, the number expected in total, then the
+    # percentage received in each column ("-" where none were expected).
+    # expected and got are logical over adsl, or lists of them (summed).
+    rate <- function(label, expected, got) {
+      if (!is.list(expected)) { expected <- list(expected); got <- list(got) }
+      d_of <- function(i) sum(vapply(expected, function(e) sum(e & i), 1))
+      c(label, format(d_of(rep(TRUE, nrow(adsl))), big.mark = ","), vapply(cols, function(i) {
+        d <- d_of(i); n <- sum(vapply(seq_along(got), function(k) sum(got[[k]] & expected[[k]] & i), 1))
+        if (d == 0) "-" else sprintf("%.1f%%", 100 * n / d)
+      }, ""))
+    }
+    # as_table(): rows from rate() as a data frame: first column `label`, then
+    # the count column `count`, then one column per site or group
+    as_table <- function(rows, label, count) {
+      out <- as.data.frame(do.call(rbind, rows), stringsAsFactors = FALSE)
+      names(out) <- c(label, count, names(cols)); rownames(out) <- NULL
+      out
     }
 
-    ### Outcomes ####
-    # Outcome assessments expected and received, from the endpoint
-    # dictionary, primary outcomes first. Group columns in closed views.
+    ### Visits ####
+    # Completed (SVOCCUR = Y) out of due, for each planned visit and all
+    # visits together. done[[k]]: completed visit k (used for forms below).
+    sv <- cx$data$sv
+    visits <- NULL; visit_counts <- NULL; done <- NULL
+    if (!is.null(sv) && nrow(sv) && all(c("VISITNUM", "SVOCCUR") %in% names(sv))) {
+      due <- lapply(seq_len(nrow(sched)), due_for)
+      done <- lapply(seq_len(nrow(sched)), function(k)
+        due[[k]] & adsl$USUBJID %in% sv$USUBJID[sv$VISITNUM == sched$VISITNUM[k] & sv$SVOCCUR %in% "Y"])
+      visits <- as_table(c(lapply(seq_len(nrow(sched)), function(k) rate(sched$VISIT[k], due[[k]], done[[k]])),
+                           list(rate("All visits", due, done))), "Visit", "Due")
+      visit_counts <- data.frame(Visit = sched$VISIT, Due = vapply(due, sum, 1), Completed = vapply(done, sum, 1))
+    }
+
+    ### Forms ####
+    # Each data file with records by visit at scheduled visits: AVISITN
+    # matches the visit number and, if the file has AVISIT, the visit name
+    # too (so numbered intervention contacts are not taken for visits).
+    # Expected: completed visits (or, with no visit records, due visits) at
+    # which the file has any records; received: a record for the participant.
+    form_rows <- list(); fe <- list(); fg <- list()
+    for (ds in names(cx$data)) {
+      d <- cx$data[[ds]]
+      if (!is.data.frame(d) || !all(c("USUBJID", "AVISITN") %in% names(d))) next
+      # at(): records at schedule row k
+      at <- function(k) d$AVISITN %in% sched$VISITNUM[k] &
+        (if ("AVISIT" %in% names(d)) tolower(trimws(d$AVISIT)) %in% tolower(trimws(sched$VISIT[k])) else TRUE)
+      ks <- which(vapply(seq_len(nrow(sched)), function(k) any(at(k)), TRUE))
+      if (!length(ks)) next
+      ex <- lapply(ks, function(k) if (is.null(done)) due_for(k) else done[[k]])
+      gt <- lapply(ks, function(k) adsl$USUBJID %in% d$USUBJID[at(k)])
+      form_rows[[length(form_rows) + 1]] <- rate(dataset_label(cx$study, ds), ex, gt)
+      fe <- c(fe, ex); fg <- c(fg, gt)
+    }
+    forms <- if (length(form_rows)) as_table(c(form_rows, list(rate("All forms", fe, fg))), "Form", "Expected") else NULL
+
+    ### Primary and secondary outcomes ####
+    # Assessments expected and received, from the endpoint dictionary,
+    # primary first
     ep <- cx$endpts
     outcomes <- NULL
     if (!is.null(ep) && nrow(ep)) {
-      lvl_order <- c("PRIMARY", "SECONDARY", "EXPLORATORY", "SAFETY")
-      ep <- ep[order(match(toupper(ep$LEVEL), lvl_order, nomatch = 9), suppressWarnings(as.numeric(ep$ORDER))), ]
-      g <- group_col(cx, "efficacy")
-      gcols <- if (is.null(g)) list() else breakdown_cols(cx, adsl, by = g, total = FALSE)
+      ep <- ep[toupper(ep$LEVEL) %in% c("PRIMARY", "SECONDARY"), , drop = FALSE]
+      ep <- ep[order(match(toupper(ep$LEVEL), c("PRIMARY", "SECONDARY")), suppressWarnings(as.numeric(ep$ORDER))), , drop = FALSE]
       orows <- list()
       for (e in seq_len(nrow(ep))) {
         d <- cx$data[[ep$SOURCE[e]]]
@@ -103,48 +122,38 @@ module <- list(
         if ("AVALC" %in% names(d)) has_val <- has_val | !is.na(blank_na(d$AVALC))
         # Visits at which this outcome is measured (VISITS in the dictionary)
         vis <- if (is.na(ep$VISITS[e]) || !nzchar(ep$VISITS[e])) NA else as.numeric(strsplit(ep$VISITS[e], "|", fixed = TRUE)[[1]])
-        # mk(): one row: outcome, visit, number expected, number received (n, %),
-        # and received by group
-        mk <- function(vlabel, expected, got) {
-          r <- data.frame(Outcome = ep$PARAM[e], Level = sentence_case(ep$LEVEL[e]), Visit = vlabel,
-                          Expected = format(sum(expected), big.mark = ","), Received = fmt_n_pct(sum(got & expected), sum(expected)),
-                          check.names = FALSE, stringsAsFactors = FALSE)
-          for (gn in names(gcols)) r[[paste0(gn, ": received")]] <- fmt_n_pct(sum(got & expected & gcols[[gn]]), sum(expected & gcols[[gn]]))
-          r
-        }
+        lab <- paste0(ep$PARAM[e], " (", tolower(ep$LEVEL[e]), ")")
         # Time-to-event outcomes (or no visits listed): one row for the whole
         # follow-up. Otherwise one row per visit, expected = due for that visit.
         if (toupper(ep$TYPE[e]) == "TTE" || all(is.na(vis))) {
-          got <- adsl$USUBJID %in% d$USUBJID[has_val]
-          orows[[length(orows) + 1]] <- mk("Whole follow-up", rep(TRUE, nrow(adsl)), got)
+          orows[[length(orows) + 1]] <- rate(paste0(lab, ": whole follow-up"), rep(TRUE, nrow(adsl)), adsl$USUBJID %in% d$USUBJID[has_val])
         } else for (v in vis) {
           k <- match(v, sched$VISITNUM)
           if (is.na(k)) next
-          expected <- due_for(k)
-          got <- adsl$USUBJID %in% d$USUBJID[has_val & d$AVISITN %in% v]
-          orows[[length(orows) + 1]] <- mk(sched$VISIT[k], expected, got)
+          orows[[length(orows) + 1]] <- rate(paste0(lab, ": ", sched$VISIT[k]), due_for(k),
+                                             adsl$USUBJID %in% d$USUBJID[has_val & d$AVISITN %in% v])
         }
       }
-      if (length(orows)) outcomes <- do.call(rbind, orows)
+      if (length(orows)) outcomes <- as_table(orows, "Outcome", "Expected")
     }
-    list(visits = visits, by_col = by_col, outcomes = outcomes)
+    list(visits = visits, visit_counts = visit_counts, forms = forms, outcomes = outcomes)
   },
 
   report = function(cx, result) {
-    # Tables in order: visits, visits by column, outcome assessments
+    # Tables in order: visits, forms, primary and secondary outcomes
+    by <- if (cx$closed) "Columns show the planned (randomized) group." else "Columns show sites."
     out <- list()
-    if (!is.null(result$visits)) {
-      out <- c(out, list(block_table(result$visits, title = "Visits due and completed",
-        note = paste("Due: the visit window closed by the data date and the participant was still in the study when it opened.",
-                     "In window: percentage of completed visits. Target day: days from randomization (window before/after).", small_note(cx)))))
-      out <- c(out, list(
-        block_table(result$by_col, title = if (cx$closed) "Visits completed by study group" else "Visits completed by site",
-                    note = "Completed / due (%).")))
-    } else out <- c(out, list(block_text("*No visit records (sv.csv) in this data version.*", title = "Visits")))
-    if (!is.null(result$outcomes)) out <- c(out, list(block_table(result$outcomes, title = "Outcome assessments expected and received",
-      note = paste("Expected: participants due for that visit (as above). Received: a non-missing value at that visit.",
-                   "Time-to-event outcomes: participants with a record for the outcome.",
-                   "Outcomes are listed by level (primary first), from config/endpoint_dictionary.csv."))))
+    if (!is.null(result$visits)) out <- c(out, list(block_table(result$visits, title = "Visit completion",
+      note = paste("Due: number of visits due in total; the visit window closed by the data date and the participant was still in the study when it opened.",
+                   "Other columns: percentage of due visits completed.", by))))
+    else out <- c(out, list(block_text("*No visit records in this data version (sv.csv, the visits data set).*", title = "Visits")))
+    if (!is.null(result$forms)) out <- c(out, list(block_table(result$forms, title = "Form completion",
+      note = paste("Percentage of expected forms received. A form is a data file with records by visit.",
+                   if (is.null(result$visits)) "Expected: visits due at which the form is collected." else "Expected: completed visits at which the form is collected.",
+                   "Received: at least one record in the form for the participant at that visit.", by))))
+    if (!is.null(result$outcomes)) out <- c(out, list(block_table(result$outcomes, title = "Primary and secondary outcome completion",
+      note = paste("Percentage of expected assessments received. Expected: participants due for that visit. Received: a non-missing value at that visit.",
+                   "Time-to-event outcomes: participants with a record for the outcome. From config/endpoint_dictionary.csv.", by))))
     out
   }
 )

@@ -1,5 +1,5 @@
 # =============================================================================
-# Module 13 - Serious adverse event listing.
+# Module 12 - Serious adverse event listing.
 #
 # Participants with each seriousness criterion (death, life-threatening,
 # hospitalization, disability, congenital anomaly, other medically important

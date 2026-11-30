@@ -1,5 +1,5 @@
 # =============================================================================
-# Module 16 - Secondary outcomes.
+# Module 15 - Secondary outcomes.
 #
 # Every outcome with LEVEL = SECONDARY in config/endpoint_dictionary.csv,
 # summarized the same way as the primary outcomes (R/app_outcomes.R).

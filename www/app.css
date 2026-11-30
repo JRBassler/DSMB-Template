@@ -151,6 +151,10 @@ body input[type=radio].form-check-input:checked, body .shiny-input-container inp
 
 /* Tables: hairline rows, numbers right-aligned on tabular figures */
 .dsmb-table-wrap { overflow-x: auto; }
+/* In a table wider than its box, the first column stays in place while the
+   rest scroll sideways (e.g. Randomized by month) */
+.dsmb-table-wrap .dsmb-table th:first-child, .dsmb-table-wrap .dsmb-table td:first-child {
+  position: sticky; left: 0; z-index: 1; background: var(--surface); }
 .dsmb-table { width: auto; min-width: min(100%, 640px); border-collapse: collapse; font-size: .9rem; }
 /* Static tables: header rule in the text colour, light row rules */
 .dsmb-table th { font-weight: 600; font-size: .8rem; color: var(--ink-soft); text-align: left; padding: 6px 28px 8px 0; border-bottom: 1.5px solid var(--ink); vertical-align: bottom; }
@@ -265,11 +269,11 @@ table.dataTable thead th { font-size: .8rem; color: var(--ink-soft); border-bott
 .dsmb-rb-mode strong { display: block; font-size: 1rem; }
 .dsmb-rb-mode-desc { display: block; font-size: .84rem; color: var(--ink-soft); }
 /* Full report: dark green (red in closed views), distinct from the amber of
-   Troubleshooting copies */
+   Report Drafts */
 .dsmb-rb-modes label:has(input:checked) .dsmb-rb-mode { border-color: var(--accent-fill); box-shadow: inset 0 0 0 1px var(--accent-fill); background: var(--accent-fill-tint); }
 .dsmb-rb-modes label:has(input:checked) .dsmb-rb-mode > svg { fill: var(--accent-fill); }
-.dsmb-rb-modes label:has(input[value=review]:checked) .dsmb-rb-mode { border-color: #C08A2E; box-shadow: inset 0 0 0 1px #C08A2E; background: #FFF8E8; }
-.dsmb-rb-modes label:has(input[value=review]:checked) .dsmb-rb-mode > svg { fill: #C08A2E; }
+.dsmb-rb-modes label:has(input[value=draft]:checked) .dsmb-rb-mode { border-color: #C08A2E; box-shadow: inset 0 0 0 1px #C08A2E; background: #FFF8E8; }
+.dsmb-rb-modes label:has(input[value=draft]:checked) .dsmb-rb-mode > svg { fill: #C08A2E; }
 .dsmb-rb-modes label:has(input:focus-visible) .dsmb-rb-mode { outline: 2px solid var(--accent-ink); outline-offset: 2px; }
 .dsmb-rb-review { margin-top: 14px; border-left: 4px solid #C08A2E; }
 .dsmb-rb-review-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 320px)); gap: 0 20px; }
@@ -286,7 +290,8 @@ table.dataTable thead th { font-size: .8rem; color: var(--ink-soft); border-bott
 .dsmb-rb-sec-title { font-family: "Public Sans", sans-serif; font-size: .8rem; font-weight: 700; color: var(--ink-soft); margin: 10px 0 4px; }
 .dsmb-rb-row { padding: 8px 0 6px; border-top: 1px solid var(--rule-soft); }
 .dsmb-rb-sec-title + .dsmb-rb-row { border-top: 0; }
-.dsmb-rb-row .shiny-input-container { margin-bottom: 0; }
+/* Full width, so a long tab title stays on the line of its tick box */
+.dsmb-rb-row .shiny-input-container { margin-bottom: 0; width: auto; max-width: none; }
 .dsmb-rb-row .checkbox label { font-weight: 500; }
 .dsmb-rb-name { display: inline-flex; gap: 8px; align-items: center; flex-wrap: wrap; }
 .dsmb-rb-badge { font-size: .7rem; font-weight: 600; color: var(--accent-ink); border: 1px solid currentColor; border-radius: 10px; padding: 0 7px; line-height: 1.5; }
@@ -332,7 +337,9 @@ table.dataTable thead th { font-size: .8rem; color: var(--ink-soft); border-bott
 .dsmb-rb-progress.is-done #rb-progress-text { color: #2E6B45; font-weight: 600; }
 .dsmb-rb-progress.is-error #rb-progress-text { color: #A4461B; font-weight: 600; }
 .dsmb-rb-progress.is-error .dsmb-rb-fill { background: #A4461B; }
-/* The download button is locked while a report is being built */
-#rb_download.disabled { opacity: .55; pointer-events: none; }
+/* The download button is dimmed until Shiny has it ready (.disabled) and
+   while a report is being built (.dsmb-busy), keeping its own colour */
+#rb_download.disabled, #rb_download.dsmb-busy { opacity: .55; pointer-events: none;
+  background: var(--accent-fill); border-color: var(--accent-fill); color: #fff; }
 @keyframes dsmb-stripes { from { background-position: 0 0; } to { background-position: 20px 0; } }
 @media (prefers-reduced-motion: reduce) { .dsmb-rb-progress.is-busy .dsmb-rb-fill { animation: none; } }

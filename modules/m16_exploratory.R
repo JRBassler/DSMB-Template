@@ -1,5 +1,5 @@
 # =============================================================================
-# Module 17 - Exploratory outcomes.
+# Module 16 - Exploratory outcomes.
 #
 # Every outcome with LEVEL = EXPLORATORY in config/endpoint_dictionary.csv,
 # summarized the same way as the primary outcomes (R/app_outcomes.R), but

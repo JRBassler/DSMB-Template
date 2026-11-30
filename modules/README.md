@@ -9,12 +9,15 @@ R file in this folder. `module_list.csv` decides which modules appear.
 | `id` | Short name, unique |
 | `section` | Menu the tab sits under (modules with the same section are grouped) |
 | `title` | Tab and report heading; edit freely |
-| `file` | The module's R file in this folder |
+| `file` | The module's R file in this folder: `mNN_<name>.R`, where NN is its `order` (optional modules: `oNN_<name>.R`) |
 | `enabled` | `Y` to show the module, `N` to switch it off |
 | `open`, `closed` | `Y` if the module belongs in the open / closed report |
 | `in_report` | `Y` to tick it for a full report in the Report tab (`N` = app only, though it can still be ticked there) |
 
 - **Switch a module off:** set `enabled` to `N`.
+- **Change the order:** move the rows and renumber `order`, then rename the
+  files so each number matches its `order` (and update `file`). The tests
+  check that they match.
 - **Turn an optional module on:** set `enabled` to `Y`.
 - **Write your own:** copy `_template.R` to a new file, fill it in, and add a
   row here. Only two functions are required (`compute` and `report`); the app

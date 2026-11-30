@@ -35,7 +35,7 @@ cannot read.
 ## Suggested order
 
 1. **Study details** (`config/study_config.yml`): the `%USER:SET%` lines under
-   `study:`, `milestones:`, `enrollment:`, `followup:`, `strata:`,
+   `study:`, `milestones:`, `enrollment:`, `followup:`,
    `visit_schedule:` and `intervention_contacts:`.
 2. **The files that cannot hold markers** (below): study groups, sites, the
    three dictionaries, and the list of tabs.
@@ -77,7 +77,7 @@ Run that again after adding or removing markers.
 
 <!-- BEGIN USER INPUTS (generated; do not edit by hand) -->
 
-### Must change (`%USER:SET%`, 32)
+### Must change (`%USER:SET%`, 31)
 
 | File | Line | Item | Why |
 | --- | --- | --- | --- |
@@ -104,7 +104,6 @@ Run that again after adding or removing markers.
 | `config/study_config.yml` | 93 | `prepared_by` | your name |
 | `config/study_config.yml` | 101 | `prepared_by` | your name |
 | `config/study_config.yml` | 121 | `dictionaries` | fill in these files for your trial (see docs/MAKE_IT_YOURS.md) |
-| `config/study_config.yml` | 129 | `strata` | stratification columns in adsl |
 | `config/study_config.yml` | 133 | `visit_schedule` | planned visits and windows |
 | `config/study_config.yml` | 141 | `intervention_contacts` | planned intervention contacts and windows |
 | `reports/_template/closed/closed.yml` | 5 | `closed_summary` | summary of the closed-session report |
@@ -133,11 +132,11 @@ Run that again after adding or removing markers.
 | `config/study_config.yml` | 152 | `severe_grade` | AETOXGR at or above this counts as severe |
 | `config/study_config.yml` | 155 | `censor_codes` | descriptions of your CNSR codes |
 
-### Optional (`%USER:OPTION%`, 26)
+### Optional (`%USER:OPTION%`, 27)
 
 | File | Line | Item | Why |
 | --- | --- | --- | --- |
-| `R/app_functions.R` | 189 | `DSMB_COLOURS` | plot colours, in order of use |
+| `R/app_functions.R` | 196 | `DSMB_COLOURS` | plot colours, in order of use |
 | `R/settings.R` | 33 | `OUTCOME_BY_SITE` | also show each outcome by site |
 | `R/settings.R` | 34 | `OUTCOME_BY_GROUP` | closed report only: also show by study group |
 | `R/settings.R` | 48 | `TTE_CURVE` | "km" or "cif" |
@@ -156,6 +155,7 @@ Run that again after adding or removing markers.
 | `app.R` | 59 | `view_descriptions` | wording under each report view in the sidebar |
 | `app.R` | 94 | `id = "nav", fillable = FALSE, bg = "#...` | top bar colour (bg) |
 | `config/study_config.yml` | 24 | `title` | title in the top bar |
+| `config/study_config.yml` | 129 | `strata` | stratification columns in adsl (optional Randomization balance tab) |
 | `modules/_template.R` | 4 | `(see the comment)` | to add your own tab, copy this file and fill in each part |
 | `reports/_template/open.yml` | 32 | `module_descriptions` | replace a tab's one-line description |
 | `www/app.css` | 29 | `--ink` | text and top bar colour |

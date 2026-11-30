@@ -5,7 +5,7 @@
 #   Full report       starts with every tab marked in_report = Y in
 #                     modules/module_list.csv ticked; any tab can be unticked,
 #                     and others added.
-#   Troubleshooting   starts with nothing ticked. For each tab ticked, the
+#   Report Draft      starts with nothing ticked. For each tab ticked, the
 #                     reviewer can untick individual tables and figures and
 #                     write a comment on the tab and on each item. The Word
 #                     file is marked DRAFT FOR INTERNAL REVIEW, opens with a
@@ -33,23 +33,23 @@ report_tab_ui <- function() {
     div(class = "dsmb-module-head",
         div(div(class = "dsmb-crumb", "Report"), h2(class = "dsmb-module-title", "Build a report"),
             p(class = "dsmb-desc", "Choose what goes into the Word report for the report view selected on the left."))),
-    # Full report or Troubleshooting copy
+    # Full report or Report Draft
     div(class = "dsmb-rb-modes",
         radioButtons("rb_mode", NULL, inline = TRUE,
           choiceNames = list(
             span(class = "dsmb-rb-mode", icon("file-lines"), span(strong("Full report"),
                  span(class = "dsmb-rb-mode-desc", "Starts with the sections that belong in the report"))),
-            span(class = "dsmb-rb-mode", icon("magnifying-glass"), span(strong("Troubleshooting"),
+            span(class = "dsmb-rb-mode", icon("magnifying-glass"), span(strong("Report Draft"),
                  span(class = "dsmb-rb-mode-desc", "Starts empty: pick what the team should check, and say why")))),
-          choiceValues = c("full", "review"), selected = "full")),
-    # Reviewer and date: Troubleshooting copies only. The date is a text box
+          choiceValues = c("full", "draft"), selected = "full")),
+    # Reviewer and date: Report Drafts only. The date is a text box
     # (YYYY-MM-DD) and is checked when the report is built.
-    conditionalPanel("input.rb_mode == 'review'",
+    conditionalPanel("input.rb_mode == 'draft'",
       div(class = "dsmb-block dsmb-rb-review",
           div(class = "dsmb-rb-review-grid",
               textInput("rb_reviewer", "Reviewer", placeholder = "Name or initials"),
               textInput("rb_date", "Review date", value = format(Sys.Date()), placeholder = "YYYY-MM-DD")),
-          p(class = "dsmb-note", "The Word file is marked DRAFT FOR INTERNAL REVIEW - NOT FOR DISTRIBUTION on every page, and its name starts with REVIEW_."))),
+          p(class = "dsmb-note", "The Word file is marked DRAFT FOR INTERNAL REVIEW - NOT FOR DISTRIBUTION on every page, and its name starts with DRAFT_."))),
     # Quick selections, and loading a selection saved with an earlier report
     div(class = "dsmb-rb-tools",
         span(class = "dsmb-rb-tools-label", "Select:"),
@@ -97,12 +97,15 @@ report_progress_js <- "
     if (text) el('rb-progress-text').textContent = text;
     tick();
   }
-  // lock(): disable the download button while a report is being built
-  function lock(on) { var b = el('rb_download'); if (b) { b.classList.toggle('disabled', on); b.setAttribute('aria-disabled', on ? 'true' : 'false'); } }
+  // lock(): dim the download button while a report is being built. It uses
+  // its own class, not Bootstrap's 'disabled': Shiny ignores clicks on a
+  // download button marked 'disabled', and this runs before Shiny sees the
+  // click that starts the download.
+  function lock(on) { var b = el('rb_download'); if (b) { b.classList.toggle('dsmb-busy', on); b.setAttribute('aria-disabled', on ? 'true' : 'false'); } }
   // A click on Download report starts the clock (ignored while busy)
   document.addEventListener('click', function (ev) {
     var b = ev.target.closest && ev.target.closest('#rb_download'); if (!b) return;
-    if (busy) { ev.preventDefault(); return; }
+    if (busy) { ev.preventDefault(); ev.stopImmediatePropagation(); return; }
     busy = true; frac = 0; t0 = Date.now(); lock(true);
     show(0, 'Starting...', 'busy'); clearInterval(timer); timer = setInterval(tick, 500);
   }, true);
@@ -134,11 +137,11 @@ report_tab_server <- function(input, output, session, mods, views, base_cx, cx_f
   st <- reactiveValues(tabs = list(), com = list(), items = list(), icom = list(), bump = 0)
   ik <- reactiveValues()            # the item keys currently listed for each tab
   loading <- reactiveVal(FALSE)     # TRUE while a loaded file sets the mode
-  mode <- reactive(if (identical(input$rb_mode, "review")) "review" else "full")
+  mode <- reactive(if (identical(input$rb_mode, "draft")) "draft" else "full")
   # in_full(): is the tab part of the full report (in_report = Y)?
   in_full <- function(id) toupper(mods[[id]]$row$in_report) == "Y"
   # tick_of(): is the tab ticked? Unset tabs follow the mode: full report
-  # tabs ticked in Full report, nothing ticked in Troubleshooting.
+  # tabs ticked in Full report, nothing ticked in a Report Draft.
   tick_of <- function(id, m) { v <- st$tabs[[id]]; if (is.null(v)) m == "full" && in_full(id) else isTRUE(v) }
   # bump(): redraw the list of tabs
   bump <- function() st$bump <- isolate(st$bump) + 1
@@ -160,7 +163,7 @@ report_tab_server <- function(input, output, session, mods, views, base_cx, cx_f
     }
   })
 
-  # Switching between Full report and Troubleshooting starts that selection
+  # Switching between Full report and Report Draft starts that selection
   # afresh (comments already written are kept).
   observeEvent(input$rb_mode, {
     if (isTRUE(loading())) { loading(FALSE); return() }
@@ -173,7 +176,7 @@ report_tab_server <- function(input, output, session, mods, views, base_cx, cx_f
 
   ### The list of tabs, by section ####
   # Each tab: a tick box (or, if it cannot run in this view, the reason), its
-  # display options, and in Troubleshooting a comment box and the list of its
+  # display options, and in a Report Draft a comment box and the list of its
   # tables and figures.
   output$rb_list <- renderUI({
     st$bump; c <- base_cx(); m <- isolate(mode())
@@ -192,7 +195,7 @@ report_tab_server <- function(input, output, session, mods, views, base_cx, cx_f
             div(class = "dsmb-rb-row",
                 checkboxInput(paste0("rb_tab_", id), span(class = "dsmb-rb-name", e$title, badge), value = isolate(tick_of(id, m))),
                 if (!is.null(option_set(e))) uiOutput(paste0("rb_opt_", id)),
-                conditionalPanel(sprintf("input.rb_mode == 'review' && input.rb_tab_%s", id),
+                conditionalPanel(sprintf("input.rb_mode == 'draft' && input.rb_tab_%s", id),
                   div(class = "dsmb-rb-detail",
                       textAreaInput(paste0("rb_com_", id), NULL, value = isolate(st$com[[id]]) %||0% "", rows = 2, width = "100%",
                                     placeholder = "What should the team check in this tab? (optional)"),
@@ -217,7 +220,7 @@ report_tab_server <- function(input, output, session, mods, views, base_cx, cx_f
     # number, so a redraw (after loading a file, say) never picks up old values.
     output[[paste0("rb_items_", id)]] <- renderUI({
       g <- st$bump
-      req(isTRUE(input[[paste0("rb_open_", id)]]), isTRUE(input[[paste0("rb_tab_", id)]]), mode() == "review")
+      req(isTRUE(input[[paste0("rb_open_", id)]]), isTRUE(input[[paste0("rb_tab_", id)]]), mode() == "draft")
       r <- runs[[id]]()
       if (!r$ok) return(p(class = "dsmb-empty", "Nothing to choose from in this view."))
       it <- report_items(r$blocks); ik[[id]] <- list(keys = it$key, gen = g)
@@ -233,16 +236,16 @@ report_tab_server <- function(input, output, session, mods, views, base_cx, cx_f
 
   ### What will be built ####
   # plan(): the selection as build_report_docx() takes it: mode, tabs ticked
-  # (and able to run in this view), and for Troubleshooting copies the
+  # (and able to run in this view), and for Report Drafts the
   # reviewer, date, comments, and items kept (only when some were unticked).
   plan <- function() {
     m <- mode(); c <- base_cx()
     tabs <- Filter(function(id) is.null(module_gate_reason(mods[[id]], c)) && tick_of(id, m), ids)
     p <- list(mode = m, tabs = tabs, items = list(), comments = list(), item_comments = list(),
-              reviewer = if (m == "review") trimws(input$rb_reviewer %||0% "") else "",
-              review_date = if (m == "review") { d <- suppressWarnings(as.Date(trimws(input$rb_date %||0% ""), optional = TRUE))
+              reviewer = if (m == "draft") trimws(input$rb_reviewer %||0% "") else "",
+              review_date = if (m == "draft") { d <- suppressWarnings(as.Date(trimws(input$rb_date %||0% ""), optional = TRUE))
                                                  if (length(d) && !is.na(d)) format(d) else "" } else "")
-    if (m == "review") for (id in tabs) {
+    if (m == "draft") for (id in tabs) {
       cm <- st$com[[id]]; if (!is.null(cm) && nzchar(trimws(cm))) p$comments[[id]] <- cm
       k <- ik[[id]]$keys; sel <- st$items[[id]]
       if (!is.null(sel)) {
@@ -265,16 +268,16 @@ report_tab_server <- function(input, output, session, mods, views, base_cx, cx_f
     p <- plan(); n <- length(p$tabs)
     span(class = "dsmb-rb-count",
          if (n) strong(n, if (n == 1) " section" else " sections") else strong(class = "dsmb-rb-warn", "Nothing selected"),
-         paste0(" | ", c$view_label, " | ", if (m == "review") "Troubleshooting copy (draft)" else "Full report"))
+         paste0(" | ", c$view_label, " | ", if (m == "draft") "Report Draft" else "Full report"))
   })
 
-  # The download. File name: DSMB_report_<version>_<view>.zip, with REVIEW_
-  # in front and the date at the end for Troubleshooting copies.
+  # The download. File name: DSMB_report_<version>_<view>.zip, with DRAFT_
+  # in front and the date at the end for Report Drafts.
   output$rb_download <- downloadHandler(
     filename = function() {
       c <- base_cx()
-      paste0(if (mode() == "review") "REVIEW_" else "", "DSMB_report_", c$version$id, "_", c$view,
-             if (mode() == "review") paste0("_", format(Sys.Date(), "%Y%m%d")), ".zip")
+      paste0(if (mode() == "draft") "DRAFT_" else "", "DSMB_report_", c$version$id, "_", c$view,
+             if (mode() == "draft") paste0("_", format(Sys.Date(), "%Y%m%d")), ".zip")
     },
     content = function(file) {
       # say(): send progress to the browser (see report_progress_js)
@@ -288,7 +291,7 @@ report_tab_server <- function(input, output, session, mods, views, base_cx, cx_f
     })
 
   ### Load a saved selection (and comments) ####
-  # Reads a report_selection.json or review_comments.json from an earlier
+  # Reads a report_selection.json or draft_comments.json from an earlier
   # report, sets the mode, view, ticks, comments, reviewer and display
   # options from it, and says if it was made for another data version.
   output$rb_load_msg <- renderUI(NULL)
@@ -308,14 +311,14 @@ report_tab_server <- function(input, output, session, mods, views, base_cx, cx_f
     st$com <- pl$comments
     st$items <- lapply(pl$items, function(k) if (is.null(k)) NULL else stats::setNames(as.list(rep(TRUE, length(k))), k))
     st$icom <- pl$item_comments
-    if (identical(pl$mode, "review")) {
+    if (identical(pl$mode, "draft")) {
       updateTextInput(session, "rb_reviewer", value = pl$reviewer)
       if (nzchar(pl$review_date)) updateTextInput(session, "rb_date", value = pl$review_date)
     }
     if (!is.null(pl$display_options)) restore_options(session, opt_sets, pl$display_options)
     bump()
     output$rb_load_msg <- renderUI(div(class = "dsmb-msg dsmb-msg-info",
-      strong(paste0("Loaded: ", length(pl$tabs), " section", if (length(pl$tabs) != 1) "s", if (identical(pl$mode, "review")) " with comments", ".")),
+      strong(paste0("Loaded: ", length(pl$tabs), " section", if (length(pl$tabs) != 1) "s", if (identical(pl$mode, "draft")) " with comments", ".")),
       if (length(notes)) lapply(notes, function(x) p(x)), p(class = "dsmb-msg-detail", "Display options were also set as in the file.")))
   })
 }

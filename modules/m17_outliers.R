@@ -1,5 +1,5 @@
 # =============================================================================
-# Module 18 - Outlier review.
+# Module 17 - Outlier review.
 #
 # Potential outliers in every continuous variable: numeric adsl columns in
 # config/data_dictionary.csv and continuous outcomes in
@@ -43,7 +43,7 @@ module <- list(
   # A message instead of the tab when there is nothing to check
   check = function(cx) {
     if (!nrow(outlier_variables(cx)))
-      return(list(kind = "info", text = "No continuous variables found: no numeric adsl columns in config/data_dictionary.csv and no TYPE = continuous outcomes with data."))
+      return(list(kind = "info", text = "No continuous variables found: no numeric columns of the adsl (subject level) data set in config/data_dictionary.csv and no TYPE = continuous outcomes with data."))
     TRUE
   },
 

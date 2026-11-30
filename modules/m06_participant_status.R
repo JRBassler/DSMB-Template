@@ -1,11 +1,12 @@
 # =============================================================================
-# Module 7 - Participant status.
+# Module 6 - Participant status.
 #
-# Study status (on study, completed, discontinued, with reasons) and
+# Number randomized and study status (on study, completed, discontinued);
 # intervention status (never started, ongoing, completed, stopped early, with
 # reasons), including people who stopped the intervention but stay in
 # follow-up; and expected vs. actual completion of follow-up.
 # Closed views: by planned group. Open report: total and by site.
+# The statuses differ between studies: add or remove rows to suit yours.
 #
 # "Expected to have finished follow-up": randomized at least (last scheduled
 # visit's target day + its window) days before the data date (visit_schedule:
@@ -13,7 +14,7 @@
 # =============================================================================
 
 module <- list(
-  description = "Where participants are in the study and in the intervention, with reasons, and completion of follow-up so far.",
+  description = "Number randomized, where participants are in the study and in the intervention, and completion of follow-up so far.",
   needs = list(datasets = "adsl", columns = list(adsl = c("USUBJID", "RANDDT", "EOSSTT"))),
 
   compute = function(cx) {
@@ -29,12 +30,13 @@ module <- list(
       t <- sort(table(r[sel]), decreasing = TRUE)
       setNames(lapply(names(t), function(k) sel & r %in% k), indent(sentence_case(names(t))))
     }
-    ### Study status ####
-    # End-of-study status (EOSSTT), with the reasons for discontinuing
-    # (DCSREAS) under it. Small counts are masked for the reasons only.
+    ### Randomized and study status ####
+    # Number randomized (a count), then end-of-study status (EOSSTT) as
+    # n (% of randomized)
     on <- adsl$EOSSTT %in% "ONGOING"; cm <- adsl$EOSSTT %in% "COMPLETED"; dc <- adsl$EOSSTT %in% "DISCONTINUED"
-    srows <- c(list(`On study` = on, `Completed the study` = cm, `Discontinued the study` = dc), rsn("DCSREAS", dc))
-    study <- xtab(srows, cols, cx, label = "Study status", small = c(FALSE, FALSE, FALSE, rep(TRUE, length(srows) - 3)))
+    study <- xtab(list(`On study` = on, `Completed the study` = cm, `Discontinued the study` = dc), cols, cx, label = "Study status")
+    study <- rbind(stats::setNames(as.data.frame(as.list(c("Randomized", vapply(cols, function(i) format(sum(i), big.mark = ","), ""))),
+                                                 stringsAsFactors = FALSE), names(study)), study)
 
     ### Intervention status ####
     interv <- NULL
@@ -87,10 +89,13 @@ module <- list(
     }))
     plot_df$Column <- factor(plot_df$Column, levels = rev(grp))
     plot_df$Status <- factor(plot_df$Status, levels = c("Discontinued", "On study", "Completed"))
-    # Headline figures: on study, completed, discontinued, and stopped the
-    # intervention but still followed
+    # Headline figures: randomized, on study, completed, discontinued, and
+    # stopped the intervention but still followed
+    n_sites <- length(unique(adsl$SITEID[!is.na(adsl$SITEID)]))
     list(study = study, interv = interv, completion = completion, plot_df = plot_df,
-         kpis = list(list(value = format(sum(on), big.mark = ","), label = "On study", sub = sprintf("%.1f%% of randomized", 100 * mean(on))),
+         kpis = list(list(value = format(nrow(adsl), big.mark = ","), label = "Randomized",
+                          sub = if (n_sites) paste0("At ", n_sites, if (n_sites == 1) " site" else " sites") else NULL),
+                     list(value = format(sum(on), big.mark = ","), label = "On study", sub = sprintf("%.1f%% of randomized", 100 * mean(on))),
                      list(value = format(sum(cm), big.mark = ","), label = "Completed the study", sub = sprintf("%.1f%% of randomized", 100 * mean(cm))),
                      list(value = format(sum(dc), big.mark = ","), label = "Discontinued the study", sub = sprintf("%.1f%% of randomized", 100 * mean(dc))),
                      if (has("EOTSTT")) list(value = format(sum(adsl$EOTSTT %in% "DISCONTINUED" & !dc & (if (has("TRTRCVFL")) adsl$TRTRCVFL %in% "Y" else TRUE)), big.mark = ","),
@@ -110,7 +115,8 @@ module <- list(
     out <- list(
       block_kpis(Filter(Negate(is.null), result$kpis), note = paste0("All participants, data as of ", fmt_date(cx$data_as_of, "%d %B %Y"), ".")),
       block_plot(p, title = "Study status", height = max(1.8, 0.45 * length(levels(d$Column)) + 1)),
-      block_table(result$study, title = "Study status and reasons for discontinuing", note = paste(by, small_note(cx))))
+      block_table(result$study, title = "Randomized and study status",
+                  note = paste("Randomized: number of participants. Other rows: n (% of randomized).", by, small_note(cx))))
     if (!is.null(result$interv)) out <- c(out, list(block_table(result$interv, title = "Intervention status",
       note = paste("Stopped early but stayed in follow-up: stopped the intervention early and did not discontinue the study.", by, small_note(cx)))))
     if (!is.null(result$completion)) out <- c(out, list(block_table(result$completion$table, title = "Expected and actual completion of follow-up",

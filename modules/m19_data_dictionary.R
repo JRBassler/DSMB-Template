@@ -1,5 +1,5 @@
 # =============================================================================
-# Module 20 - Data dictionary.
+# Module 19 - Data dictionary.
 #
 # The template's dictionaries, for reference while reading the report:
 #   - data files (config/dataset_dictionary.csv), with the number of records

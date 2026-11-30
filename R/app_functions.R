@@ -108,6 +108,13 @@ var_label <- function(cx, dataset, var) {
   if (length(l) && nzchar(l[1])) l[1] else var
   }
 
+# var_name(): a column's label followed by its name, e.g. "Study Site
+# Identifier (SITEID)"; just the name if it has no label.
+var_name <- function(cx, dataset, var) {
+  l <- var_label(cx, dataset, var)
+  if (identical(l, var)) var else paste0(l, " (", var, ")")
+  }
+
 # value_labels(): coded values -> labels, using value_labels in the data dictionary when given.
 value_labels <- function(cx, dataset, var, x) {
   r <- cx$dd[cx$dd$dataset == dataset & cx$dd$variable == var, ]
@@ -245,9 +252,9 @@ ae_categories <- function(ae, cfg = NULL) {
 # ae_rules_text(): the related and severe definitions in words, for table notes.
 ae_rules_text <- function(cfg = NULL) {
   r <- ae_rules(cfg)
-  paste0("Related: AEREL = ", paste(r$related, collapse = " or "),
-         ". Severe: AESEV = ", paste(r$severe, collapse = " or "),
-         ", or toxicity grade ", r$grade, " or higher. ",
+  paste0("Related: causality (AEREL) = ", paste(r$related, collapse = " or "),
+         ". Severe: severity (AESEV) = ", paste(r$severe, collapse = " or "),
+         ", or toxicity grade (AETOXGR) ", r$grade, " or higher. ",
          "Stopping or pausing: action taken with the intervention.")
   }
 

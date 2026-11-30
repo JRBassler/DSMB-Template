@@ -77,13 +77,19 @@ module <- list(
     }))
 
     ### By month ####
-    # Randomized per calendar month, by site, with a running total
+    # Randomized per calendar month: one row per site, then All sites (the
+    # month's total) and Cumulative (the running total); one column per month,
+    # then Cumulative (each row's total to date)
     mon <- format(adsl$RANDDT, "%Y-%m")
     months <- format(seq(as.Date(paste0(min(mon), "-01")), as.Date(paste0(max(mon), "-01")), by = "month"), "%Y-%m")
-    by_month <- data.frame(Month = format(as.Date(paste0(months, "-01")), "%b %Y"), stringsAsFactors = FALSE)
-    for (s in st$SITEID) by_month[[site_name(cx, s)]] <- vapply(months, function(m) sum(mon == m & adsl$SITEID == s), 1)
-    by_month$Total <- vapply(months, function(m) sum(mon == m), 1)
-    by_month$Cumulative <- cumsum(by_month$Total)
+    # cnt: sites x months
+    cnt <- t(matrix(vapply(st$SITEID, function(s) vapply(months, function(m) sum(mon == m & adsl$SITEID == s), 1), numeric(length(months))),
+                    nrow = length(months)))
+    all_sites <- colSums(cnt)
+    by_month <- data.frame(Site = c(site_name(cx, st$SITEID), "All sites", "Cumulative"), stringsAsFactors = FALSE)
+    for (j in seq_along(months))
+      by_month[[format(as.Date(paste0(months[j], "-01")), "%b %Y")]] <- c(cnt[, j], all_sites[j], sum(all_sites[seq_len(j)]))
+    by_month$Cumulative <- c(rowSums(cnt), sum(all_sites), sum(all_sites))
 
     ### Headline figures ####
     # Recent pace: randomizations per month over the last ENROLL_RATE_DAYS days
@@ -154,6 +160,9 @@ module <- list(
       block_table(result$by_site, title = "Enrollment by site",
                   note = "Expected by now: each site's target spread evenly from its activation date to the target enrollment end date (config/sites.csv)."),
       block_plot(p2, title = "Enrollment by site", height = 4.5, note = "Dashed: the site's expected enrollment, as in the table above."),
-      block_table(result$by_month, title = "Randomized by month"))
+      # One column per month: scrolls sideways on screen; in Word, landscape
+      # pages and at most 13 columns after Site per table
+      block_table(result$by_month, title = "Randomized by month", landscape = ncol(result$by_month) > 8, split_cols = 13,
+                  note = "All sites: randomized that month. Cumulative row: randomized up to the end of that month. Cumulative column: each row's total to date."))
   }
 )

@@ -2983,8 +2983,11 @@
     }
   },
   "files": {
+    ".gitattributes": {
+      "checksum": "05bdb783ee6514c8c072e47680af8ff7"
+    },
     "app.R": {
-      "checksum": "236acbe33f97ab2c114fd7ab41e02671"
+      "checksum": "701e50f00fee84215301fe9bb1d145a2"
     },
     "config/arms.csv": {
       "checksum": "121112b143fa75d5845e8c54b086065a"
@@ -2999,13 +3002,13 @@
       "checksum": "0512d9ebb9528acedf5b625ab126821f"
     },
     "config/info.md": {
-      "checksum": "5caa2d59e9a203174b98a054a975680a"
+      "checksum": "8068e84df827e31e3109a10b1c995592"
     },
     "config/sites.csv": {
       "checksum": "24c2fd4008cf146e228e581d12efa829"
     },
     "config/study_config.yml": {
-      "checksum": "7af913c93c3afb159f387f849a5995b1"
+      "checksum": "57c86d55412cc3b1bf2d3a54aa2e7f0e"
     },
     "config/value_map.csv": {
       "checksum": "820d0e265cb42ac5dbcc39d0d94e8cff"
@@ -3161,10 +3164,10 @@
       "checksum": "c639b07edd21d7b79153dd715a733b5c"
     },
     "docs/MAKE_IT_YOURS.md": {
-      "checksum": "0dc9a2426ce02d67c8d978dce44b9b28"
+      "checksum": "1bc5d9435362cf949a5095dc22aae2d9"
     },
     "docs/USING_YOUR_OWN_DATA.md": {
-      "checksum": "6dadb8953d7ec3803e14cf778982418e"
+      "checksum": "147c9002024a9b9e4de625def8b33e8b"
     },
     "LICENSE": {
       "checksum": "6a93eaf6f8b3d3a39e3dbb01134bf72a"
@@ -3173,88 +3176,88 @@
       "checksum": "777d41c999f1c23c184c2f8c76b50693"
     },
     "modules/m00_info.R": {
-      "checksum": "01030b7efa64d4040ff68dfdb7e870e6"
+      "checksum": "80c79e4a3dc38e8e706409b47687c73f"
     },
     "modules/m01_cover.R": {
       "checksum": "1e35675d9a972b128cfc8872681f36f9"
     },
     "modules/m02_exec_summary.R": {
-      "checksum": "c01fcec2edcc9005fdf7eb7c6bea54ef"
+      "checksum": "ecfe06b95486bf9ee709d6b1c7e4f4ca"
     },
     "modules/m03_enrollment.R": {
-      "checksum": "87fdc1d6975059f2d8fc633a03003c99"
+      "checksum": "879012d58014878184aac5d3e6e92f74"
     },
     "modules/m04_screening.R": {
-      "checksum": "b708c6c022a6ed93183b8565ebbfbd28"
+      "checksum": "f6c3c7e4c0435f2adf7de8ce4572644a"
     },
     "modules/m05_consort.R": {
       "checksum": "61b609ea1c57dc217ad5cb0ff8ea6f91"
     },
-    "modules/m06_randomization.R": {
-      "checksum": "7fa65c703810f7ffb3f4c5f2df70a7e7"
+    "modules/m06_participant_status.R": {
+      "checksum": "5d0f8a5c64b92cb4af1638164d372c63"
     },
-    "modules/m07_participant_status.R": {
-      "checksum": "9de158b0622fce12ad594ca0769dccb4"
+    "modules/m07_baseline.R": {
+      "checksum": "7b3b061727bebccb1e16c83e6c9edc66"
     },
     "modules/m08_completion.R": {
-      "checksum": "52cc1d1ca9c73193fc802744f086d5cd"
+      "checksum": "88317107b51d82abf2b3a56d42beb9c9"
     },
     "modules/m09_deviations.R": {
-      "checksum": "158ea276658b7ac63c0bb2da373ce8c9"
+      "checksum": "8ee39d2069ec8e73444db3e3f720eb74"
     },
-    "modules/m10_baseline.R": {
-      "checksum": "c84aa54aa587811ab8a38e2d9b855a03"
+    "modules/m10_ae_summary.R": {
+      "checksum": "a52a3e58d24e10f7d8bbc1a1034fbaa9"
     },
-    "modules/m11_ae_summary.R": {
-      "checksum": "6214986db4845b26c80457465c4e0632"
+    "modules/m11_ae_listing.R": {
+      "checksum": "1b8ff36fda95b4ca95aa63c887dc8a28"
     },
-    "modules/m12_ae_listing.R": {
-      "checksum": "b0204fc784ca92bedc9abac6c3cd2dc3"
+    "modules/m12_sae_listing.R": {
+      "checksum": "4cd978320e3130f3f53a49afe44aa190"
     },
-    "modules/m13_sae_listing.R": {
-      "checksum": "514d7172606de4f1291ffe12232bef86"
+    "modules/m13_deaths.R": {
+      "checksum": "ba42ee27b435ce8b6e43d8985fe030ce"
     },
-    "modules/m14_deaths.R": {
-      "checksum": "12a442adb159b5661d1ec64e929712e4"
+    "modules/m14_primary.R": {
+      "checksum": "47460fb1c60ee04d8727ce37ed9e0973"
     },
-    "modules/m15_primary.R": {
-      "checksum": "309988a534c6b22354cbe8633ccdd0cc"
+    "modules/m15_secondary.R": {
+      "checksum": "4439e42d6667ff81cf36d450fd69eb3d"
     },
-    "modules/m16_secondary.R": {
-      "checksum": "9f8d281a2133621d7d12749511ad044d"
+    "modules/m16_exploratory.R": {
+      "checksum": "f0ec33d34df8633eec2b63eca2153aee"
     },
-    "modules/m17_exploratory.R": {
-      "checksum": "3700a603808616503df746b810d3c23d"
+    "modules/m17_outliers.R": {
+      "checksum": "291015bba2d18701c7ba01f15a105f93"
     },
-    "modules/m18_outliers.R": {
-      "checksum": "b65b5522b395d3020a341c1aec119c1b"
+    "modules/m18_data_checks.R": {
+      "checksum": "0786e98b8f71d76e901c537755e0da56"
     },
-    "modules/m19_data_checks.R": {
-      "checksum": "87951bf969646cf04b89512c08e7cb41"
-    },
-    "modules/m20_data_dictionary.R": {
-      "checksum": "e3c95a536bb01adf09daeeaecaa67803"
+    "modules/m19_data_dictionary.R": {
+      "checksum": "d0495178a3e9f6bb50b798b842f47d8e"
     },
     "modules/module_list.csv": {
-      "checksum": "4ad12a35c1fb92674b40f8b0c1836850"
+      "checksum": "3d90fdc8d16785d82cdc6d5b2aac36a5"
+    },
+    "modules/o07_randomization.R": {
+      "checksum": "df09c00236555ae3af6ca2bbc1e5f9ab"
     },
     "modules/README.md": {
-      "checksum": "844d3d612c5108998cb881edb2fafdf5"
+      "checksum": "f6d29da256b99b48035c7a73e911cb24"
     },
     "R/_disable_autoload.R": {
       "checksum": "289eb4e617451fa20dafd5c96b0683cb"
     },
     "R/app_builder.R": {
-      "checksum": "7e07c6511a0ec6ddc4c17991f696eb19"
+      "checksum": "d012a54264c8d13bdb8bfb96fb0a4b55"
     },
     "R/app_core.R": {
-      "checksum": "2331a6b38b2b9cbd1214c5e89e08973b"
+      "checksum": "ebbac40288c54103be043ca05a14cf2a"
     },
     "R/app_functions.R": {
-      "checksum": "02c9cff06b12e282de203e3ba2543d9e"
+      "checksum": "c52ba023b2c543594795e590b9e50e76"
     },
     "R/app_modules.R": {
-      "checksum": "62fe98e575c73a0d135961fbd56b2a42"
+      "checksum": "41bcf21fd56ccdaf3e2fd03cb45d52cc"
     },
     "R/app_options.R": {
       "checksum": "8816aaabdd802785757c9f27c90d9918"
@@ -3263,7 +3266,7 @@
       "checksum": "43239c7b42cd05831e9c85908314098d"
     },
     "R/app_report.R": {
-      "checksum": "d9d5a77cc0d579d3ed876c2552da98d4"
+      "checksum": "2fd5a25c8738f8d60db23849e4aff0f4"
     },
     "R/outliers.R": {
       "checksum": "bbb89a51a81c7888f6228aa08451d354"
@@ -3272,7 +3275,7 @@
       "checksum": "719debb27c39ad0edb868cc41eea3858"
     },
     "README.md": {
-      "checksum": "9197b88d6ca6ea8551d0e4aca4fc66a1"
+      "checksum": "efc710a37e3a888af4077c6ded160a8d"
     },
     "reports/_template/closed/closed.yml": {
       "checksum": "b6f600dcc9cfcf4806242a0bc77f9602"
@@ -3323,7 +3326,7 @@
       "checksum": "7349dd5b01f8da249381eac670153186"
     },
     "www/app.css": {
-      "checksum": "a9bcc47222d54a0104ee42388f205a7c"
+      "checksum": "126eaa4eefa5dc83464d6f7aed8bf81d"
     },
     "www/fonts/OFL-PublicSans.txt": {
       "checksum": "4dbd10435a3fb040ebe03f87ce57de45"

@@ -1,5 +1,5 @@
 # =============================================================================
-# Module 11 - Adverse event summary.
+# Module 10 - Adverse event summary.
 #
 # Participants with any AE, a serious AE, a severe AE, a related AE, an AE
 # that led to stopping or pausing the intervention, and a fatal AE, with the

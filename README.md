@@ -78,7 +78,7 @@ DSMB-Template/
 │   ├── app_options.R            # the Display options panel (right side) for tabs that offer choices
 │   ├── app_outcomes.R           # outcome summaries (primary, secondary, exploratory tabs)
 │   ├── app_report.R             # Word report, session info, lockfile downloads
-│   ├── app_builder.R            # the Report tab: full report or troubleshooting copy with comments
+│   ├── app_builder.R            # the Report tab: full report or report draft with comments
 │   └── _disable_autoload.R      # stops Shiny loading R/ by itself (app.R loads it in order)
 ├── data/                        # the simulated example trial (sim_ = simulated)
 │   ├── sim_M03/                 #   month 3 (under-enrolled)

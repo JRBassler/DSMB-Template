@@ -126,7 +126,7 @@ dictionaries:   # %USER:SET% fill in these files for your trial (see docs/MAKE_I
   sites:     config/sites.csv
 
 # Columns in adsl.csv used as randomization strata (any number).
-strata: [SITEID, STRAT1R]   # %USER:SET% stratification columns in adsl
+strata: [SITEID, STRAT1R]   # %USER:OPTION% stratification columns in adsl (optional Randomization balance tab)
 
 # Planned visits. A visit is "due" once target_day + window_after has passed
 # on or before the data date. Days are counted from randomization (day 0).

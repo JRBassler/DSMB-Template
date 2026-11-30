@@ -1,5 +1,5 @@
 # =============================================================================
-# Module 10 - Baseline characteristics.
+# Module 7 - Baseline characteristics.
 #
 # Every adsl variable whose role includes BASELINE in
 # config/data_dictionary.csv, summarized for all randomized participants:
@@ -44,7 +44,7 @@ module <- list(
   check = function(cx) {
     v <- cx$dd$variable[cx$dd$dataset == "adsl" & grepl("BASELINE", cx$dd$role)]
     if (!length(intersect(v, names(cx$data$adsl))))
-      return(list(kind = "fix", text = "No adsl column has role BASELINE in config/data_dictionary.csv."))
+      return(list(kind = "fix", text = "No column of the adsl (subject level) data set has role BASELINE in config/data_dictionary.csv."))
     TRUE
   },
 
@@ -134,7 +134,7 @@ module <- list(
     common <- paste("All randomized participants.",
                     paste0("Numbers: ", paste(nums, collapse = ", "), "; categories: n (% of the column)."),
                     if (!isTRUE(o$missing)) "Missing values are not shown." else "",
-                    "Characteristics are the adsl columns with role BASELINE in config/data_dictionary.csv. No significance tests are shown.")
+                    "Characteristics are the columns of the adsl (subject level) data set with role BASELINE in config/data_dictionary.csv. No significance tests are shown.")
     out <- list()
     if (!is.null(result$by_site)) out <- c(out, list(block_table(result$by_site, title = "Baseline characteristics by site",
       note = paste(common, if (!cx$closed) paste(small_note(cx), "Site summaries of fewer than", MIN_CELL_SIZE, "values are shown as -.") else ""))))

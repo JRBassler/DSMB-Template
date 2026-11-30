@@ -5,24 +5,24 @@ order,id,section,title,file,enabled,open,closed,in_report,notes
 3,enrollment,Study status,Enrollment,m03_enrollment.R,Y,Y,N,Y,
 4,screening,Study status,Screening & eligibility,m04_screening.R,Y,Y,N,Y,
 5,consort,Study status,CONSORT diagram,m05_consort.R,Y,Y,Y,Y,
-6,randomization,Study status,Randomization,m06_randomization.R,Y,Y,Y,Y,
-7,participant_status,Study status,Participant status,m07_participant_status.R,Y,Y,Y,Y,
+6,participant_status,Study status,Participant status,m06_participant_status.R,Y,Y,Y,Y,
+7,baseline,Study status,Baseline characteristics,m07_baseline.R,Y,Y,Y,Y,
 8,completion,Study status,Visit and outcome completion,m08_completion.R,Y,Y,Y,Y,
 9,deviations,Study status,Protocol deviations,m09_deviations.R,Y,Y,Y,Y,
-10,baseline,Baseline,Baseline characteristics,m10_baseline.R,Y,Y,Y,Y,
-11,ae_summary,Safety,AE summary,m11_ae_summary.R,Y,Y,Y,Y,
-12,ae_listing,Safety,AE listing,m12_ae_listing.R,Y,Y,Y,Y,
-13,sae_listing,Safety,SAE listing,m13_sae_listing.R,Y,Y,Y,Y,
-14,deaths,Safety,Deaths,m14_deaths.R,Y,Y,Y,Y,
-15,primary,Efficacy and monitoring,Primary outcomes,m15_primary.R,Y,Y,Y,Y,Pooled in open report
-16,secondary,Efficacy and monitoring,Secondary outcomes,m16_secondary.R,Y,Y,Y,Y,Pooled in open report
-17,exploratory,Efficacy and monitoring,Exploratory outcomes,m17_exploratory.R,Y,Y,Y,Y,Descriptive only
-18,outliers,Data quality and reference,Outlier review,m18_outliers.R,Y,Y,Y,Y,
-19,data_checks,Data quality and reference,Data checks,m19_data_checks.R,Y,Y,Y,N,Internal
-20,data_dictionary,Data quality and reference,Data dictionary,m20_data_dictionary.R,Y,Y,Y,N,Internal
+10,ae_summary,Safety,AE summary,m10_ae_summary.R,Y,Y,Y,Y,
+11,ae_listing,Safety,AE listing,m11_ae_listing.R,Y,Y,Y,Y,
+12,sae_listing,Safety,SAE listing,m12_sae_listing.R,Y,Y,Y,Y,
+13,deaths,Safety,Deaths,m13_deaths.R,Y,Y,Y,Y,
+14,primary,Efficacy and monitoring,Primary outcomes,m14_primary.R,Y,N,Y,Y,Closed report only
+15,secondary,Efficacy and monitoring,Secondary outcomes,m15_secondary.R,Y,N,Y,Y,Closed report only
+16,exploratory,Efficacy and monitoring,Exploratory outcomes,m16_exploratory.R,Y,N,Y,Y,Closed report only; descriptive
+17,outliers,Data quality and reference,Outlier review,m17_outliers.R,Y,Y,Y,Y,
+18,data_checks,Data quality and reference,Data checks,m18_data_checks.R,Y,Y,Y,N,Internal
+19,data_dictionary,Data quality and reference,Data dictionary,m19_data_dictionary.R,Y,Y,Y,N,Internal
 O1,intervention_delivery,Study status,Intervention delivery,o01_intervention_delivery.R,N,Y,Y,Y,Optional
 O2,ae_by_soc,Safety,AEs by body system and term,o02_ae_by_soc.R,N,Y,Y,Y,Optional
 O3,sae_by_soc,Safety,SAEs by body system and term,o03_sae_by_soc.R,N,Y,Y,Y,Optional
 O4,labs_vitals,Safety,Labs & vital signs,o04_labs_vitals.R,N,Y,Y,Y,Optional
 O5,subgroups,Efficacy and monitoring,Subgroup analysis,o05_subgroups.R,N,N,Y,Y,Optional; closed only
 O6,interim_boundaries,Efficacy and monitoring,Interim monitoring boundaries,o06_interim_boundaries.R,N,Y,Y,Y,Optional
+O7,randomization,Study status,Randomization balance,o07_randomization.R,N,N,Y,Y,Optional; closed only: balance by site and stratification factor

@@ -1,10 +1,12 @@
 # =============================================================================
-# Module 6 - Randomization.
+# Optional module O7 - Randomization balance (closed views).
 #
 # Participants randomized by site and by each stratification factor (strata:
 # in config/study_config.yml). Closed views add the study groups, so the DSMB
-# can check balance within sites and strata; the open report shows pooled
-# counts only.
+# can check balance within sites and strata; in the open report it would show
+# pooled counts only. The number randomized, total and by site, is on the
+# Participant status tab. Switched on with enabled = Y in
+# modules/module_list.csv.
 # =============================================================================
 
 module <- list(

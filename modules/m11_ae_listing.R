@@ -1,5 +1,5 @@
 # =============================================================================
-# Module 12 - Adverse event listing.
+# Module 11 - Adverse event listing.
 #
 # Every adverse event: participant, site, study group (closed views only),
 # study day, onset and resolution dates, preferred term and body system,

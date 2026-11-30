@@ -1,5 +1,5 @@
 # =============================================================================
-# Module 19 - Data checks.
+# Module 18 - Data checks.
 #
 # The results of the data checker (tools/validate_data.R) for this data
 # version, in plain language: which checks ran, whether each passed, and for
@@ -23,7 +23,7 @@ CHECK_AREAS <- data.frame(
            "Required columns are present and filled in",
            "Columns required only in some situations (e.g., a reason when someone stopped) are filled in",
            "Values are among those allowed in the data dictionary, with the right type and format",
-           "No duplicate records; every participant ID in other files is in adsl",
+           "No duplicate records; every participant ID in other files is in the adsl (subject level) data set",
            "Dates are valid, on or before the data date, and not before randomization",
            "Fields agree with each other (disposition, deaths, serious AEs, ...)",
            "Nothing from the previous version was dropped or changed that should not change",
@@ -33,7 +33,7 @@ CHECK_AREAS <- data.frame(
           "Add the column, or map your column name to the template name in config/variable_map.csv.",
           "Fill in the column for the records named, or check the value that makes it required.",
           "Use the values listed in config/data_dictionary.csv (map yours in config/value_map.csv); dates as YYYY-MM-DD.",
-          "Remove duplicate records; make sure every participant ID appears in adsl.",
+          "Remove duplicate records; make sure every participant ID appears in the adsl (subject level) data set.",
           "Correct the dates named; dates after the data date belong in the next data version.",
           "Correct the records named; the message says which fields disagree.",
           "Ask the data manager: later versions should only add records and update ongoing ones.",
@@ -53,6 +53,32 @@ check_area <- function(dataset, check) {
   ifelse(check %in% c("allowed values", "type"), "values",
   ifelse(check %in% c("key", "link"), "keys",
   ifelse(check %in% c("dates", "cutoff"), "dates", "consistency")))))))))
+}
+
+# explain_columns(): adds the data dictionary label after the first mention of
+# each column name in a problem message, e.g. "SCRNDT" becomes
+# "SCRNDT (Screening Outcome Date)". A name already followed by a description
+# in brackets is left as it is. Outcome codes (PARAMCD) get their name from
+# the endpoint dictionary.
+explain_columns <- function(msg, dataset, dd, endpts = NULL) {
+  # lab(): the label of column v, preferring its row for data set ds
+  lab <- function(v, ds) {
+    l <- dd$label[dd$variable == v & dd$dataset == ds]
+    if (!length(l)) l <- dd$label[dd$variable == v]
+    if (!length(l) && !is.null(endpts)) l <- endpts$PARAM[endpts$PARAMCD == v]
+    l <- l[!is.na(l) & nzchar(l)]
+    if (length(l)) l[1] else NA_character_
+  }
+  vapply(seq_along(msg), function(i) {
+    m <- msg[i]
+    if (is.na(m)) return(m)
+    for (v in unique(regmatches(m, gregexpr("\\b[A-Z][A-Z0-9_]{2,}\\b", m))[[1]])) {
+      l <- lab(v, dataset[i])
+      if (is.na(l) || toupper(l) == v) next
+      m <- sub(paste0("\\b", v, "\\b(?! ?\\()"), paste0(v, " (", gsub("\\", "\\\\", l, fixed = TRUE), ")"), m, perl = TRUE)
+    }
+    m
+  }, "")
 }
 
 module <- list(
@@ -78,6 +104,8 @@ module <- list(
                  if (!is.null(cfg_ch) && nrow(cfg_ch)) cfg_ch[, c("dataset", "check", "n", "message")],
                  if (length(ver)) data.frame(dataset = "previous_version", check = "versions", n = NA, message = paste0("Compared with ", cx$prior_version$label, ": ", ver)))
     all$area <- check_area(all$dataset, all$check)
+    # Name each column the first time a message mentions it
+    all$message <- explain_columns(all$message, all$dataset, cx$dd, cx$endpts)
 
     # One row per check area
     ran <- CHECK_AREAS

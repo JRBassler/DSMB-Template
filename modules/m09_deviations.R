@@ -98,6 +98,6 @@ module <- list(
                   note = paste(if (cx$closed) "Columns show the planned (randomized) group." else "", small_note(cx))),
       block_plot(p, title = "Deviations by month", height = 3),
       block_table(result$listing, title = "Listing of protocol deviations", listing = TRUE, page_length = 10,
-                  note = "Most recent first. Description: as recorded (DVTERM)."))
+                  note = "Most recent first. Description: as recorded in the addv (protocol deviations) data set, column DVTERM."))
   }
 )

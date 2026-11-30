@@ -5,7 +5,7 @@
 #   report.docx        the report, editable in Word
 #   session_info.txt   R version, packages, data version, view, settings
 #   renv.lock          package versions, so the report can be reproduced
-#   report_selection.json / review_comments.json
+#   report_selection.json / draft_comments.json
 #                      the tabs chosen (and comments), to load back later
 #
 # The Word file is written from the same blocks the app shows on screen
@@ -49,9 +49,9 @@ write_session_info <- function(path, cx, included, mods = NULL, plan = NULL) {
          paste("App version:", APP_VERSION),
          paste("Data version:", cx$version$id, "| data as of", format(cx$data_as_of), "| folder", cx$version$folder),
          paste("Report view:", cx$view_label),
-         paste("Report type:", if (identical(plan$mode, "review")) "Troubleshooting (draft for internal review)" else "Full report",
+         paste("Report type:", if (identical(plan$mode, "draft")) "Report Draft (for internal review)" else "Full report",
                if (!is.null(plan)) "- sections chosen in the Report tab" else ""),
-         if (identical(plan$mode, "review")) paste0("Reviewer: ", plan$reviewer %||0% "", "; review date: ", plan$review_date %||0% ""),
+         if (identical(plan$mode, "draft")) paste0("Reviewer: ", plan$reviewer %||0% "", "; review date: ", plan$review_date %||0% ""),
          paste("Sections included:", paste(included, collapse = ", ")),
          "Display options (from the app's Display options panel, or the defaults in R/settings.R):",
          if (!is.null(mods)) options_text(mods, cx),
@@ -94,7 +94,7 @@ listing_widths <- function(df, maxw, cw = 0.066, pad = 0.12) {
 # page_section(): end the current section of the Word file with the given
 # orientation and start type. A wide table goes on its own landscape pages:
 # page_section(portrait, continuous) before it, page_section(landscape,
-# nextPage) after it. Review copies repeat their draft header in every section.
+# nextPage) after it. Report Drafts repeat their draft header in every section.
 page_section <- function(doc, orient, type) {
   d <- officer::docx_dim(doc)$page
   w <- min(d[["width"]], d[["height"]]); h <- max(d[["width"]], d[["height"]])
@@ -103,12 +103,12 @@ page_section <- function(doc, orient, type) {
     header_default = .docx_inserts$header)))
 }
 
-### Review copies: the page header and comment boxes ####
-# The page header of every review copy (see the Report tab).
-REVIEW_HEADER <- "DRAFT FOR INTERNAL REVIEW - NOT FOR DISTRIBUTION"
-# review_header(): REVIEW_HEADER as a Word page header (centred, garnet, bold).
-review_header <- function() officer::block_list(officer::fpar(
-  officer::ftext(REVIEW_HEADER, officer::fp_text(color = "#8C2B36", bold = TRUE, font.size = 9, font.family = "Calibri")),
+### Report Drafts: the page header and comment boxes ####
+# The page header of every Report Draft (see the Report tab).
+DRAFT_HEADER <- "DRAFT FOR INTERNAL REVIEW - NOT FOR DISTRIBUTION"
+# draft_header(): DRAFT_HEADER as a Word page header (centred, garnet, bold).
+draft_header <- function() officer::block_list(officer::fpar(
+  officer::ftext(DRAFT_HEADER, officer::fp_text(color = "#8C2B36", bold = TRUE, font.size = 9, font.family = "Calibri")),
   fp_p = officer::fp_par(text.align = "center")))
 
 # comment_box_docx(): a reviewer's comment, in a shaded box with an amber rule
@@ -147,6 +147,20 @@ report_items <- function(blocks) {
 }
 
 ### Word: one block ####
+# md_fpar(): one paragraph of Markdown as a Word paragraph. Emphasis marks
+# (* _ ` #) are dropped, and links written as [text](address) become working
+# links.
+md_fpar <- function(para) {
+  clean <- function(x) gsub("[*_`#]", "", x)
+  link <- gregexpr("\\[[^]]*\\]\\([^) ]+\\)", para)
+  hits <- regmatches(para, link)[[1]]; rest <- regmatches(para, link, invert = TRUE)[[1]]
+  runs <- list(officer::ftext(clean(rest[1])))
+  for (i in seq_along(hits)) runs <- c(runs, list(
+    officer::hyperlink_ftext(clean(sub("^\\[([^]]*)\\].*$", "\\1", hits[i])), href = sub("^.*\\]\\(([^)]*)\\)$", "\\1", hits[i])),
+    officer::ftext(clean(rest[i + 1]))))
+  do.call(officer::fpar, runs)
+}
+
 # add_block_docx(): write one block to the Word file: its title (as a heading),
 # an optional review comment (b$comment), the content, then its note.
 #   table   small tables with flextable; tables over 40 rows (and listings with
@@ -154,6 +168,7 @@ report_items <- function(blocks) {
 #   kpis    a small Measure / Value / Detail table
 #   plot    a ggplot, or a stacked plot drawn to PNG first
 #   text    one paragraph per blank-line-separated paragraph, without Markdown
+#           marks; links stay as working links (md_fpar())
 #   title / pagebreak   the report cover's title and page breaks
 # Screen-only blocks are skipped.
 add_block_docx <- function(doc, b) {
@@ -163,6 +178,21 @@ add_block_docx <- function(doc, b) {
     b$landscape <- FALSE; b$max_width <- 9
     doc <- add_block_docx(doc, b)
     return(page_section(doc, "landscape", "nextPage"))
+  }
+  # A table wider than b$split_cols columns (after the first) is written as
+  # several tables, each repeating the first column: the title and comment go
+  # with the first part and the note with the last. An empty line between the
+  # parts keeps Word from joining them into one table.
+  if (b$type == "table" && !is.null(b$split_cols) && ncol(b$data) - 1 > b$split_cols) {
+    rest <- seq(2, ncol(b$data)); parts <- split(rest, ceiling(seq_along(rest) / b$split_cols))
+    for (k in seq_along(parts)) {
+      bk <- b; bk$split_cols <- NULL; bk$data <- b$data[, c(1, parts[[k]]), drop = FALSE]
+      if (k > 1) { bk$title <- NULL; bk$comment <- NULL }
+      if (k < length(parts)) bk$note <- NULL
+      doc <- add_block_docx(doc, bk)
+      if (k < length(parts)) doc <- officer::body_add_par(doc, "", style = "Normal")
+    }
+    return(doc)
   }
   if (b$type == "pagebreak") return(officer::body_add_break(doc))
   if (b$type == "title") {
@@ -181,7 +211,7 @@ add_block_docx <- function(doc, b) {
   }
   if (b$type == "text") {
     for (para in strsplit(b$text, "\n\n", fixed = TRUE)[[1]])
-      doc <- officer::body_add_par(doc, gsub("[*_`#]", "", para), style = "Normal")
+      doc <- officer::body_add_fpar(doc, md_fpar(para), style = "Normal")
   } else if (b$type == "table") {
     df <- b$data
     if (!nrow(df)) { doc <- officer::body_add_par(doc, "No records.", style = "Normal") }
@@ -278,9 +308,9 @@ table_wml <- function(df, widths, font_pt = 7.5, below = NULL) {
 
 ### Word: the whole report ####
 # build_report_docx(): write the Word report to `path` for context `cx`.
-# `plan` (from the Report tab) says which tabs to include, and for a review
-# copy, which items of each tab and the reviewer's comments:
-#   list(mode = "full" or "review", tabs = module ids,
+# `plan` (from the Report tab) says which tabs to include, and for a Report
+# Draft, which items of each tab and the reviewer's comments:
+#   list(mode = "full" or "draft", tabs = module ids,
 #        items = list(<id> = item keys, or NULL for the whole tab),
 #        comments = list(<id> = text), item_comments = list(<id> = list(<key> = text)),
 #        reviewer = "", review_date = "YYYY-MM-DD")
@@ -288,31 +318,31 @@ table_wml <- function(df, widths, font_pt = 7.5, below = NULL) {
 #
 # `progress`, if given, is called as progress(fraction, text) while the report
 # is built (the Report tab shows it as a progress bar).
-# Layout: confidentiality tag; cover page (if chosen) or a title; for review
-# copies, the review summary; then each tab as a numbered section, with page
+# Layout: confidentiality tag; cover page (if chosen) or a title; for Report
+# Drafts, the review summary; then each tab as a numbered section, with page
 # breaks as set by REPORT_PAGE_BREAKS. Returns the titles of the sections
 # included (invisibly).
 build_report_docx <- function(path, cx, mods, only = NULL, plan = NULL, progress = NULL) {
   last <- 0   # never step backwards (rounding)
   say <- function(f, txt) if (is.function(progress)) { last <<- max(last, f); progress(last, txt) }
   .docx_inserts$tables <- list()
-  review <- identical(plan$mode, "review")
-  .docx_inserts$header <- if (review) review_header() else NULL
+  draft <- identical(plan$mode, "draft")
+  .docx_inserts$header <- if (draft) draft_header() else NULL
   doc <- officer::read_docx()
-  if (review) doc <- officer::body_set_default_section(doc, officer::prop_section(header_default = .docx_inserts$header))
-  tag <- if (review) paste(REVIEW_HEADER, if (cx$closed) "(CLOSED REPORT)" else "(OPEN REPORT)")
+  if (draft) doc <- officer::body_set_default_section(doc, officer::prop_section(header_default = .docx_inserts$header))
+  tag <- if (draft) paste(DRAFT_HEADER, if (cx$closed) "(CLOSED REPORT)" else "(OPEN REPORT)")
          else if (cx$closed) "CLOSED REPORT - CONFIDENTIAL" else "OPEN REPORT - CONFIDENTIAL"
   doc <- officer::body_add_par(doc, tag, style = "centered")
   # The tabs to include, in module order
   chosen <- if (!is.null(plan)) Filter(function(e) e$id %in% plan$tabs, mods)
             else Filter(function(e) (is.null(only) && toupper(e$row$in_report) == "Y") || identical(e$id, only), mods)
   has_cover <- any(vapply(chosen, function(e) isTRUE(e$mod$is_cover), TRUE))
-  if (!has_cover || review) {   # a simple title when no cover page module is included
+  if (!has_cover || draft) {   # a simple title when no cover page module is included
     doc <- officer::body_add_par(doc, cx$cfg$study$title, style = "heading 1")
     doc <- officer::body_add_par(doc, paste0(cx$view_label, " | Data version ", cx$version$label, " | Data as of ",
                                              format(cx$data_as_of, "%d %B %Y")), style = "Normal")
   }
-  if (review) doc <- review_summary_docx(doc, cx, chosen, plan)
+  if (draft) doc <- draft_summary_docx(doc, cx, chosen, plan)
   # First work out every section (quick), then write them, weighting each table
   # and figure by how long it takes to write, so the progress bar moves evenly.
   say(0.01, "Preparing the sections")
@@ -327,8 +357,8 @@ build_report_docx <- function(path, cx, mods, only = NULL, plan = NULL, progress
   # Page breaks (REPORT_PAGE_BREAKS in R/settings.R). `fresh` is TRUE when the
   # next thing written starts a page, so no break is added there (no blank pages).
   pb <- if (exists("REPORT_PAGE_BREAKS") && REPORT_PAGE_BREAKS %in% c("none", "section", "item")) REPORT_PAGE_BREAKS else "section"
-  fresh <- review      # the review summary ends with a page break
-  title_only <- !has_cover && !review   # page 1 so far holds only the report title
+  fresh <- draft      # the review summary ends with a page break
+  title_only <- !has_cover && !draft   # page 1 so far holds only the report title
   # new_page(): a page break, unless already at the top of a page
   new_page <- function(doc) { if (!fresh && !title_only) doc <- officer::body_add_break(doc); fresh <<- TRUE; doc }
   # wide(): a table on landscape pages?
@@ -340,7 +370,7 @@ build_report_docx <- function(path, cx, mods, only = NULL, plan = NULL, progress
     say(0.05 + 0.79 * w_done[k] / w_all, paste0("Writing: ", e$title, " (", k, " of ", length(chosen), ")"))
     blocks <- r$blocks
     keys <- plan$items[[e$id]]
-    if (review) {   # only the items picked, each with its comment
+    if (draft) {   # only the items picked, each with its comment
       it <- report_items(blocks)
       if (!is.null(keys)) it <- it[it$key %in% keys, , drop = FALSE]
       ic <- plan$item_comments[[e$id]]
@@ -348,7 +378,7 @@ build_report_docx <- function(path, cx, mods, only = NULL, plan = NULL, progress
         if (!is.null(ic[[it$key[k]]])) b$comment <- ic[[it$key[k]]]
         if (is.null(b$title) && !is.null(b$comment)) b$title <- it$label[k]; b })
     }
-    if (!isTRUE(e$mod$is_cover) || review) {
+    if (!isTRUE(e$mod$is_cover) || draft) {
       # A tab that opens with a wide table starts on its landscape page, heading
       # included (so the heading is not left alone on a portrait page).
       first_wide <- length(blocks) > 0 && wide(blocks[[1]])
@@ -360,7 +390,7 @@ build_report_docx <- function(path, cx, mods, only = NULL, plan = NULL, progress
       if (e$section != section) { doc <- officer::body_add_par(doc, e$section, style = "heading 1"); section <- e$section }
       doc <- officer::body_add_par(doc, e$title, style = "heading 2")
       if (!is.null(e$mod$description)) doc <- officer::body_add_par(doc, e$mod$description, style = "Normal")
-      if (review) doc <- comment_box_docx(doc, plan$comments[[e$id]], label = "Review comment on this tab")
+      if (draft) doc <- comment_box_docx(doc, plan$comments[[e$id]], label = "Review comment on this tab")
     }
     done <- w_done[k] + 0.1
     for (j in seq_along(blocks)) {
@@ -394,9 +424,9 @@ build_report_docx <- function(path, cx, mods, only = NULL, plan = NULL, progress
   invisible(included)
 }
 
-# review_summary_docx(): first page of a review copy: who reviewed, when, and
+# draft_summary_docx(): first page of a Report Draft: who reviewed, when, and
 # every comment in one table.
-review_summary_docx <- function(doc, cx, chosen, plan) {
+draft_summary_docx <- function(doc, cx, chosen, plan) {
   doc <- officer::body_add_par(doc, "Review summary", style = "heading 1")
   info <- data.frame(Item = c("Reviewer", "Review date", "Data version", "Report view", "Created"),
     Detail = c(if (nzchar(plan$reviewer %||0% "")) plan$reviewer else "(not given)",
@@ -452,7 +482,7 @@ make_report_zip <- function(file, cx, mods, only = NULL, root = ".", plan = NULL
   write_lockfile(file.path(tmp, "renv.lock"), root)
   files <- c("report.docx", "session_info.txt", "renv.lock")
   if (!is.null(plan)) {
-    pf <- if (identical(plan$mode, "review")) "review_comments.json" else "report_selection.json"
+    pf <- if (identical(plan$mode, "draft")) "draft_comments.json" else "report_selection.json"
     writeLines(report_plan_json(plan, cx, mods), file.path(tmp, pf), useBytes = TRUE); files <- c(files, pf)
   }
   zip::zipr(file, file.path(tmp, files))
@@ -482,7 +512,8 @@ read_report_plan <- function(path) {
   x <- jsonlite::fromJSON(path, simplifyVector = FALSE)
   if (!identical(x$file, "DSMB report selection")) stop("This is not a report selection or comments file from this app.", call. = FALSE)
   ids <- vapply(x$tabs, function(t) t$id, "")
-  list(mode = x$mode, data_version = x$data_version, view = x$view, reviewer = x$reviewer %||0% "", review_date = x$review_date %||0% "",
+  # Files saved before Report Drafts had that name call the mode "review"
+  list(mode = if (identical(x$mode, "review")) "draft" else x$mode, data_version = x$data_version, view = x$view, reviewer = x$reviewer %||0% "", review_date = x$review_date %||0% "",
        tabs = ids,
        comments = stats::setNames(lapply(x$tabs, function(t) t$comment %||0% ""), ids),
        items = stats::setNames(lapply(x$tabs, function(t) if (is.null(t$items)) NULL else unlist(t$items)), ids),

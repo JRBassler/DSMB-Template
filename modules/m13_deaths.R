@@ -1,5 +1,5 @@
 # =============================================================================
-# Module 14 - Deaths.
+# Module 13 - Deaths.
 #
 # Deaths by cause category (DTHCAT), new since the last report (DTHNEWFL), by
 # the group received (closed) or by site (open); and a listing with the date,

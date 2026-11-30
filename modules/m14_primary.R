@@ -1,5 +1,5 @@
 # =============================================================================
-# Module 15 - Primary outcomes.
+# Module 14 - Primary outcomes.
 #
 # Every outcome with LEVEL = PRIMARY in config/endpoint_dictionary.csv,
 # summarized by its type (tte, continuous, binary; see R/app_outcomes.R).

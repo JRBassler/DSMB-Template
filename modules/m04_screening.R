@@ -73,7 +73,7 @@ module <- list(
       block_kpis(result$kpis),
       block_table(result$flow, title = "Screening by site", note = "Percentages are of those screened at each site."))
     if (!is.null(result$reasons)) out <- c(out, list(block_table(result$reasons, title = "Reasons not randomized",
-      note = paste("N: people not randomized. Categories follow the CONSORT flow diagram (EXCLCAT); reasons are as recorded (EXCLREAS). Percentages are of those not randomized.", small_note(cx)))))
+      note = paste("N: people not randomized. Categories follow the CONSORT flow diagram (column EXCLCAT of the screening log); reasons are as recorded (column EXCLREAS). Percentages are of those not randomized.", small_note(cx)))))
     if (!is.null(result$plot_df)) {
       d <- result$plot_df
       # Bars ordered by category, then by count

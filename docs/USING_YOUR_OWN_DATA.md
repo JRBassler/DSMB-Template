@@ -177,7 +177,7 @@ report's folder and edit only what changed. See `reports/README.md`.
 | Use Pearson chi-square instead of CMH for ordered outcomes | `ORDINAL_TEST` in `R/settings.R` | [4c](#4c-a-new-outcome) |
 | Set the enrollment plan used in the Enrollment tab | `enrollment:` and `target_enrollment_end` in `config/study_config.yml`; site targets in `config/sites.csv` | |
 | Change which visits count as due | `visit_schedule:` (target day and window) in `config/study_config.yml` | |
-| Change the randomization strata shown | `strata:` in `config/study_config.yml` | |
+| Show randomization balance by site and stratum (closed views) | Set `enabled` to `Y` for the optional `randomization` row in `modules/module_list.csv`; the strata are `strata:` in `config/study_config.yml` | |
 | Change the outlier rule or cutoff | Display options panel on the Outlier review tab; defaults `OUTLIER_METHOD`, `OUTLIER_CUTOFF` in `R/settings.R` | |
 | Choose what the Outlier review tab shows first (one variable or all; log or original scale) | `OUTLIER_VARIABLE`, `OUTLIER_SCALE_MODE` in `R/settings.R` | |
 | Hide the baseline table by site, or show only mean (SD) or only median (Q1, Q3) | Display options panel on the Baseline tab; defaults `BASELINE_BY_SITE`, `BASELINE_NUMERIC`, `BASELINE_RANGE`, `BASELINE_MISSING` in `R/settings.R` | |

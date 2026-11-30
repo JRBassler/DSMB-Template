@@ -120,7 +120,7 @@ ui <- do.call(page_navbar, c(
              if (length(views) == 1) div(class = "dsmb-side-sub", "Closed views appear when the randomization key is in this data version's closed/ folder.")),
          div(class = "dsmb-side-block",
              actionButton("go_report", "Build a report", icon = icon("file-export"), class = "btn-primary w-100 dsmb-dl"),
-             div(class = "dsmb-side-sub", "Choose the sections for a full report, or a troubleshooting copy with comments for the team.")),
+             div(class = "dsmb-side-sub", "Choose the sections for a full report, or a report draft with comments for the team.")),
          uiOutput("checks_note"))),
   nav_items(), list(nav_spacer(), nav_panel(title = span(icon("file-export"), "Report"), value = "report", report_tab_ui()))))
 

@@ -89,6 +89,15 @@ dataset_label <- function(study, nm) {
   ifelse(is.na(lab) | !nzchar(lab), nm, lab)
 }
 
+# dataset_name(): a data set's name with a short description, for messages,
+# e.g. "adae (adverse events)". The description is the dataset dictionary
+# label without any note in brackets, starting in lower case.
+dataset_name <- function(study, nm) {
+  lab <- sub("[[:space:]]*\\(.*\\)[[:space:]]*$", "", dataset_label(study, nm))
+  lab <- ifelse(grepl("^[A-Z][a-z]", lab), paste0(tolower(substr(lab, 1, 1)), substring(lab, 2)), lab)
+  ifelse(!nzchar(lab) | lab == nm, nm, paste0(nm, " (", lab, ")"))
+}
+
 # Which views can be shown for a version: closed views need the randomization key.
 available_views <- function(study, version_id) {
   ver <- study$versions[[version_id]]

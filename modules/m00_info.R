@@ -57,7 +57,7 @@ module <- list(
            `Data as of` = fmt_date(cx$data_as_of, "%d %B %Y"),
            `Report view` = cx$view_label,
            `Smallest count shown in open breakdowns (MIN_CELL_SIZE)` = as.character(MIN_CELL_SIZE),
-           `Open report broken down by (OPEN_GROUP_BY)` = if (nzchar(OPEN_GROUP_BY)) OPEN_GROUP_BY else "(none)",
+           `Open report broken down by (OPEN_GROUP_BY)` = if (nzchar(OPEN_GROUP_BY)) var_name(cx, "adsl", OPEN_GROUP_BY) else "(none)",
            `Outlier method (OUTLIER_METHOD)` = outlier_rule_text(OUTLIER_METHOD, OUTLIER_CUTOFF[[OUTLIER_METHOD]]),
            `Show sections not built yet (SHOW_PLANNED_MODULES)` = as.character(SHOW_PLANNED_MODULES))
     settings <- data.frame(Setting = names(s), Value = unname(s))
