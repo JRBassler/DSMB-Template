@@ -1,0 +1,32 @@
+# =============================================================================
+# Text for the OPEN report of one data version. The numbers are filled in by the
+# app; this file holds only what the study team writes. Leave "" for nothing.
+# A new report starts as a copy of the previous one: edit what has changed.
+# =============================================================================
+
+# Protocol synopsis, "Comments" column: "If any of the information has changed
+# since the time of the last report, please explain."
+milestone_comments:   # %USER:SET% explain any change since the last report
+  project_period: ""
+  study_commencement: ""        # first screening / first randomization / closeout
+  planned_enrollment: ""
+  enrollment_definition: ""
+  enrollment_end: ""            # target vs. actual enrollment end
+  last_visit: ""                # target vs. actual last visit
+  on_protocol_duration: ""
+  intervention_duration: ""
+  database_lock: ""
+  primary_analysis: ""
+  study_closeout: ""
+
+# Executive summary
+executive_summary:   # %USER:SET% written by the study team for each report
+  overview_since_last_meeting: ""
+  stopping_rules: ""
+  safety_summary_comment: ""    # added under the automatic AE counts
+  deviations_action_taken: ""   # added under the automatic deviation counts
+  protocol_changes: ""          # protocol changes and requests for changes
+
+# Optional: replace a module's default one-line description in the report's
+# contents list, as   module_id: "text"
+module_descriptions: {}   # %USER:OPTION% replace a tab's one-line description

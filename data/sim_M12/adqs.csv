@@ -1,0 +1,2026 @@
+"STUDYID","USUBJID","PARAMCD","PARAM","AVISITN","AVISIT","ADT","AVAL","AVALU","ABLFL"
+"SIM-001","SIM-001-S01-0001","SCOREA","Score A",0,"Baseline","2025-01-15",49,,"Y"
+"SIM-001","SIM-001-S01-0001","SCOREA","Score A",3,"Month 3","2025-04-16",47.7,,
+"SIM-001","SIM-001-S01-0001","SCOREA","Score A",6,"Month 6","2025-07-23",47.7,,
+"SIM-001","SIM-001-S01-0002","SCOREA","Score A",0,"Baseline","2025-01-15",44.4,,"Y"
+"SIM-001","SIM-001-S01-0002","SCOREA","Score A",3,"Month 3","2025-04-11",38.1,,
+"SIM-001","SIM-001-S01-0002","SCOREA","Score A",6,"Month 6","2025-07-10",46.7,,
+"SIM-001","SIM-001-S01-0003","SCOREA","Score A",0,"Baseline","2025-01-17",52.3,,"Y"
+"SIM-001","SIM-001-S01-0003","SCOREA","Score A",3,"Month 3","2025-04-14",53,,
+"SIM-001","SIM-001-S01-0003","SCOREA","Score A",6,"Month 6","2025-07-22",49.6,,
+"SIM-001","SIM-001-S01-0004","SCOREA","Score A",0,"Baseline","2025-01-18",68,,"Y"
+"SIM-001","SIM-001-S01-0004","SCOREA","Score A",3,"Month 3","2025-04-17",68.8,,
+"SIM-001","SIM-001-S01-0004","SCOREA","Score A",6,"Month 6","2025-07-16",73.8,,
+"SIM-001","SIM-001-S01-0004","SCOREA","Score A",12,"Month 12","2026-01-06",73.8,,
+"SIM-001","SIM-001-S01-0005","SCOREA","Score A",0,"Baseline","2025-01-19",41,,"Y"
+"SIM-001","SIM-001-S01-0005","SCOREA","Score A",3,"Month 3","2025-04-18",39.7,,
+"SIM-001","SIM-001-S01-0005","SCOREA","Score A",6,"Month 6","2025-07-21",36.3,,
+"SIM-001","SIM-001-S01-0006","SCOREA","Score A",0,"Baseline","2025-01-21",40.6,,"Y"
+"SIM-001","SIM-001-S01-0006","SCOREA","Score A",3,"Month 3","2025-04-22",39.1,,
+"SIM-001","SIM-001-S01-0006","SCOREA","Score A",6,"Month 6","2025-07-19",38.2,,
+"SIM-001","SIM-001-S01-0007","SCOREA","Score A",0,"Baseline","2025-01-23",61.3,,"Y"
+"SIM-001","SIM-001-S01-0007","SCOREA","Score A",3,"Month 3","2025-04-22",77.7,,
+"SIM-001","SIM-001-S01-0007","SCOREA","Score A",6,"Month 6","2025-07-20",63,,
+"SIM-001","SIM-001-S01-0008","SCOREA","Score A",0,"Baseline","2025-01-24",47.6,,"Y"
+"SIM-001","SIM-001-S01-0008","SCOREA","Score A",6,"Month 6","2025-07-29",46.8,,
+"SIM-001","SIM-001-S01-0009","SCOREA","Score A",0,"Baseline","2025-01-25",48.3,,"Y"
+"SIM-001","SIM-001-S01-0009","SCOREA","Score A",3,"Month 3","2025-04-22",54,,
+"SIM-001","SIM-001-S01-0009","SCOREA","Score A",6,"Month 6","2025-07-18",46.5,,
+"SIM-001","SIM-001-S01-0010","SCOREA","Score A",0,"Baseline","2025-01-28",51.1,,"Y"
+"SIM-001","SIM-001-S01-0010","SCOREA","Score A",3,"Month 3","2025-04-23",58.2,,
+"SIM-001","SIM-001-S01-0010","SCOREA","Score A",6,"Month 6","2025-07-25",54.7,,
+"SIM-001","SIM-001-S01-0011","SCOREA","Score A",0,"Baseline","2025-01-28",36.9,,"Y"
+"SIM-001","SIM-001-S01-0011","SCOREA","Score A",3,"Month 3","2025-04-27",39.6,,
+"SIM-001","SIM-001-S01-0011","SCOREA","Score A",6,"Month 6","2025-08-04",39.4,,
+"SIM-001","SIM-001-S01-0012","SCOREA","Score A",0,"Baseline","2025-02-01",48,,"Y"
+"SIM-001","SIM-001-S01-0012","SCOREA","Score A",3,"Month 3","2025-05-05",39.3,,
+"SIM-001","SIM-001-S01-0012","SCOREA","Score A",6,"Month 6","2025-08-03",43.3,,
+"SIM-001","SIM-001-S01-0013","SCOREA","Score A",0,"Baseline","2025-02-01",65,,"Y"
+"SIM-001","SIM-001-S01-0013","SCOREA","Score A",3,"Month 3","2025-05-10",58.4,,
+"SIM-001","SIM-001-S01-0013","SCOREA","Score A",6,"Month 6","2025-08-05",71.7,,
+"SIM-001","SIM-001-S01-0014","SCOREA","Score A",0,"Baseline","2025-02-02",52.2,,"Y"
+"SIM-001","SIM-001-S01-0014","SCOREA","Score A",3,"Month 3","2025-05-02",50.9,,
+"SIM-001","SIM-001-S01-0014","SCOREA","Score A",6,"Month 6","2025-08-07",46.6,,
+"SIM-001","SIM-001-S01-0015","SCOREA","Score A",0,"Baseline","2025-02-03",56.6,,"Y"
+"SIM-001","SIM-001-S01-0015","SCOREA","Score A",3,"Month 3","2025-05-09",52.6,,
+"SIM-001","SIM-001-S01-0015","SCOREA","Score A",6,"Month 6","2025-08-11",67.5,,
+"SIM-001","SIM-001-S01-0016","SCOREA","Score A",0,"Baseline","2025-02-03",58.2,,"Y"
+"SIM-001","SIM-001-S01-0016","SCOREA","Score A",3,"Month 3","2025-05-12",59,,
+"SIM-001","SIM-001-S01-0016","SCOREA","Score A",6,"Month 6","2025-07-29",72.4,,
+"SIM-001","SIM-001-S01-0017","SCOREA","Score A",0,"Baseline","2025-02-03",62.9,,"Y"
+"SIM-001","SIM-001-S01-0017","SCOREA","Score A",3,"Month 3","2025-05-03",60.1,,
+"SIM-001","SIM-001-S01-0017","SCOREA","Score A",6,"Month 6","2025-08-07",67.5,,
+"SIM-001","SIM-001-S01-0018","SCOREA","Score A",0,"Baseline","2025-02-08",52.7,,"Y"
+"SIM-001","SIM-001-S01-0018","SCOREA","Score A",3,"Month 3","2025-05-11",40.8,,
+"SIM-001","SIM-001-S01-0018","SCOREA","Score A",6,"Month 6","2025-08-13",57.4,,
+"SIM-001","SIM-001-S01-0019","SCOREA","Score A",0,"Baseline","2025-02-08",51.6,,"Y"
+"SIM-001","SIM-001-S01-0019","SCOREA","Score A",3,"Month 3","2025-05-09",53.7,,
+"SIM-001","SIM-001-S01-0019","SCOREA","Score A",6,"Month 6","2025-08-16",57.7,,
+"SIM-001","SIM-001-S01-0020","SCOREA","Score A",0,"Baseline","2025-02-08",39,,"Y"
+"SIM-001","SIM-001-S01-0020","SCOREA","Score A",3,"Month 3","2025-05-20",41.2,,
+"SIM-001","SIM-001-S01-0020","SCOREA","Score A",6,"Month 6","2025-08-10",38.9,,
+"SIM-001","SIM-001-S02-0001","SCOREA","Score A",0,"Baseline","2025-02-08",49.3,,"Y"
+"SIM-001","SIM-001-S02-0001","SCOREA","Score A",3,"Month 3","2025-05-08",51.6,,
+"SIM-001","SIM-001-S02-0001","SCOREA","Score A",6,"Month 6","2025-08-12",43.1,,
+"SIM-001","SIM-001-S01-0021","SCOREA","Score A",0,"Baseline","2025-02-09",46.5,,"Y"
+"SIM-001","SIM-001-S01-0021","SCOREA","Score A",3,"Month 3","2025-05-12",50.9,,
+"SIM-001","SIM-001-S01-0021","SCOREA","Score A",6,"Month 6","2025-08-14",49.5,,
+"SIM-001","SIM-001-S01-0022","SCOREA","Score A",0,"Baseline","2025-02-09",50.5,,"Y"
+"SIM-001","SIM-001-S01-0022","SCOREA","Score A",3,"Month 3","2025-05-16",51.2,,
+"SIM-001","SIM-001-S01-0022","SCOREA","Score A",6,"Month 6","2025-08-09",49.5,,
+"SIM-001","SIM-001-S01-0023","SCOREA","Score A",0,"Baseline","2025-02-09",60.4,,"Y"
+"SIM-001","SIM-001-S01-0023","SCOREA","Score A",3,"Month 3","2025-05-16",67.7,,
+"SIM-001","SIM-001-S01-0023","SCOREA","Score A",6,"Month 6","2025-08-08",59.6,,
+"SIM-001","SIM-001-S01-0024","SCOREA","Score A",0,"Baseline","2025-02-10",43.6,,"Y"
+"SIM-001","SIM-001-S01-0024","SCOREA","Score A",3,"Month 3","2025-05-14",45,,
+"SIM-001","SIM-001-S01-0024","SCOREA","Score A",6,"Month 6","2025-08-07",63.1,,
+"SIM-001","SIM-001-S01-0025","SCOREA","Score A",0,"Baseline","2025-02-11",48.2,,"Y"
+"SIM-001","SIM-001-S01-0025","SCOREA","Score A",3,"Month 3","2025-05-09",55.6,,
+"SIM-001","SIM-001-S01-0025","SCOREA","Score A",6,"Month 6","2025-08-11",55.7,,
+"SIM-001","SIM-001-S01-0026","SCOREA","Score A",0,"Baseline","2025-02-11",53.9,,"Y"
+"SIM-001","SIM-001-S01-0026","SCOREA","Score A",3,"Month 3","2025-05-20",47.6,,
+"SIM-001","SIM-001-S01-0026","SCOREA","Score A",6,"Month 6","2025-08-22",61.8,,
+"SIM-001","SIM-001-S01-0027","SCOREA","Score A",0,"Baseline","2025-02-12",53.9,,"Y"
+"SIM-001","SIM-001-S01-0027","SCOREA","Score A",3,"Month 3","2025-05-15",56.8,,
+"SIM-001","SIM-001-S01-0027","SCOREA","Score A",6,"Month 6","2025-08-14",46.1,,
+"SIM-001","SIM-001-S01-0028","SCOREA","Score A",0,"Baseline","2025-02-12",44.2,,"Y"
+"SIM-001","SIM-001-S01-0028","SCOREA","Score A",3,"Month 3","2025-05-15",44.7,,
+"SIM-001","SIM-001-S01-0028","SCOREA","Score A",6,"Month 6","2025-07-30",49.8,,
+"SIM-001","SIM-001-S02-0002","SCOREA","Score A",0,"Baseline","2025-02-13",53.3,,"Y"
+"SIM-001","SIM-001-S02-0002","SCOREA","Score A",3,"Month 3","2025-05-25",54.9,,
+"SIM-001","SIM-001-S02-0002","SCOREA","Score A",6,"Month 6","2025-08-18",63.2,,
+"SIM-001","SIM-001-S02-0003","SCOREA","Score A",0,"Baseline","2025-02-13",55.9,,"Y"
+"SIM-001","SIM-001-S02-0003","SCOREA","Score A",3,"Month 3","2025-05-15",62.8,,
+"SIM-001","SIM-001-S02-0003","SCOREA","Score A",6,"Month 6","2025-08-09",56.2,,
+"SIM-001","SIM-001-S01-0029","SCOREA","Score A",0,"Baseline","2025-02-14",61.3,,"Y"
+"SIM-001","SIM-001-S01-0029","SCOREA","Score A",3,"Month 3","2025-05-02",63.2,,
+"SIM-001","SIM-001-S01-0029","SCOREA","Score A",6,"Month 6","2025-08-15",58.1,,
+"SIM-001","SIM-001-S01-0030","SCOREA","Score A",0,"Baseline","2025-02-14",53.2,,"Y"
+"SIM-001","SIM-001-S01-0030","SCOREA","Score A",3,"Month 3","2025-05-18",58.1,,
+"SIM-001","SIM-001-S01-0030","SCOREA","Score A",6,"Month 6","2025-08-11",47.7,,
+"SIM-001","SIM-001-S01-0031","SCOREA","Score A",0,"Baseline","2025-02-14",38.3,,"Y"
+"SIM-001","SIM-001-S01-0031","SCOREA","Score A",3,"Month 3","2025-05-13",35.1,,
+"SIM-001","SIM-001-S01-0031","SCOREA","Score A",6,"Month 6","2025-08-09",30.9,,
+"SIM-001","SIM-001-S02-0004","SCOREA","Score A",0,"Baseline","2025-02-14",33,,"Y"
+"SIM-001","SIM-001-S02-0004","SCOREA","Score A",3,"Month 3","2025-05-16",29.1,,
+"SIM-001","SIM-001-S02-0004","SCOREA","Score A",6,"Month 6","2025-08-13",34.8,,
+"SIM-001","SIM-001-S01-0032","SCOREA","Score A",0,"Baseline","2025-02-15",51,,"Y"
+"SIM-001","SIM-001-S01-0032","SCOREA","Score A",3,"Month 3","2025-05-17",47.8,,
+"SIM-001","SIM-001-S01-0032","SCOREA","Score A",6,"Month 6","2025-08-19",50.4,,
+"SIM-001","SIM-001-S02-0005","SCOREA","Score A",0,"Baseline","2025-02-15",46.7,,"Y"
+"SIM-001","SIM-001-S02-0005","SCOREA","Score A",3,"Month 3","2025-05-16",52.9,,
+"SIM-001","SIM-001-S02-0005","SCOREA","Score A",6,"Month 6","2025-08-21",42,,
+"SIM-001","SIM-001-S02-0006","SCOREA","Score A",0,"Baseline","2025-02-15",64.5,,"Y"
+"SIM-001","SIM-001-S02-0006","SCOREA","Score A",3,"Month 3","2025-05-12",74.7,,
+"SIM-001","SIM-001-S02-0006","SCOREA","Score A",6,"Month 6","2025-08-22",69.8,,
+"SIM-001","SIM-001-S01-0033","SCOREA","Score A",0,"Baseline","2025-02-16",35.2,,"Y"
+"SIM-001","SIM-001-S01-0033","SCOREA","Score A",3,"Month 3","2025-05-08",37.3,,
+"SIM-001","SIM-001-S01-0033","SCOREA","Score A",6,"Month 6","2025-08-14",35.1,,
+"SIM-001","SIM-001-S01-0034","SCOREA","Score A",0,"Baseline","2025-02-16",79.3,,"Y"
+"SIM-001","SIM-001-S01-0034","SCOREA","Score A",3,"Month 3","2025-05-20",81.3,,
+"SIM-001","SIM-001-S01-0034","SCOREA","Score A",6,"Month 6","2025-08-23",70.6,,
+"SIM-001","SIM-001-S01-0035","SCOREA","Score A",0,"Baseline","2025-02-16",53.9,,"Y"
+"SIM-001","SIM-001-S01-0035","SCOREA","Score A",3,"Month 3","2025-05-17",55.5,,
+"SIM-001","SIM-001-S01-0035","SCOREA","Score A",6,"Month 6","2025-08-19",58.7,,
+"SIM-001","SIM-001-S01-0036","SCOREA","Score A",0,"Baseline","2025-02-17",53.3,,"Y"
+"SIM-001","SIM-001-S01-0036","SCOREA","Score A",3,"Month 3","2025-05-22",49.1,,
+"SIM-001","SIM-001-S01-0036","SCOREA","Score A",6,"Month 6","2025-08-19",51.3,,
+"SIM-001","SIM-001-S02-0007","SCOREA","Score A",0,"Baseline","2025-02-18",38.2,,"Y"
+"SIM-001","SIM-001-S02-0007","SCOREA","Score A",3,"Month 3","2025-05-24",46.5,,
+"SIM-001","SIM-001-S02-0007","SCOREA","Score A",6,"Month 6","2025-08-18",45,,
+"SIM-001","SIM-001-S01-0037","SCOREA","Score A",0,"Baseline","2025-02-20",51.5,,"Y"
+"SIM-001","SIM-001-S01-0037","SCOREA","Score A",6,"Month 6","2025-08-26",57.1,,
+"SIM-001","SIM-001-S01-0038","SCOREA","Score A",0,"Baseline","2025-02-20",40.6,,"Y"
+"SIM-001","SIM-001-S01-0038","SCOREA","Score A",3,"Month 3","2025-05-28",39.4,,
+"SIM-001","SIM-001-S01-0038","SCOREA","Score A",6,"Month 6","2025-08-19",41,,
+"SIM-001","SIM-001-S02-0008","SCOREA","Score A",0,"Baseline","2025-02-20",32.7,,"Y"
+"SIM-001","SIM-001-S02-0008","SCOREA","Score A",3,"Month 3","2025-05-21",33.6,,
+"SIM-001","SIM-001-S02-0008","SCOREA","Score A",6,"Month 6","2025-08-27",21.6,,
+"SIM-001","SIM-001-S01-0039","SCOREA","Score A",0,"Baseline","2025-02-22",51.1,,"Y"
+"SIM-001","SIM-001-S01-0039","SCOREA","Score A",3,"Month 3","2025-05-24",58.9,,
+"SIM-001","SIM-001-S01-0039","SCOREA","Score A",6,"Month 6","2025-08-27",50.3,,
+"SIM-001","SIM-001-S02-0009","SCOREA","Score A",0,"Baseline","2025-02-22",47.7,,"Y"
+"SIM-001","SIM-001-S02-0009","SCOREA","Score A",6,"Month 6","2025-08-18",41.1,,
+"SIM-001","SIM-001-S01-0040","SCOREA","Score A",0,"Baseline","2025-02-23",54,,"Y"
+"SIM-001","SIM-001-S01-0040","SCOREA","Score A",3,"Month 3","2025-05-18",52.1,,
+"SIM-001","SIM-001-S01-0040","SCOREA","Score A",6,"Month 6","2025-08-28",48.5,,
+"SIM-001","SIM-001-S01-0041","SCOREA","Score A",0,"Baseline","2025-02-24",53.5,,"Y"
+"SIM-001","SIM-001-S01-0041","SCOREA","Score A",3,"Month 3","2025-05-18",44.7,,
+"SIM-001","SIM-001-S01-0041","SCOREA","Score A",6,"Month 6","2025-08-25",52,,
+"SIM-001","SIM-001-S01-0042","SCOREA","Score A",0,"Baseline","2025-02-25",61.1,,"Y"
+"SIM-001","SIM-001-S01-0042","SCOREA","Score A",3,"Month 3","2025-05-29",57.3,,
+"SIM-001","SIM-001-S01-0042","SCOREA","Score A",6,"Month 6","2025-08-26",60.3,,
+"SIM-001","SIM-001-S01-0043","SCOREA","Score A",0,"Baseline","2025-02-26",51,,"Y"
+"SIM-001","SIM-001-S01-0043","SCOREA","Score A",6,"Month 6","2025-09-07",53.3,,
+"SIM-001","SIM-001-S01-0044","SCOREA","Score A",0,"Baseline","2025-02-27",71.7,,"Y"
+"SIM-001","SIM-001-S01-0044","SCOREA","Score A",3,"Month 3","2025-06-01",67.7,,
+"SIM-001","SIM-001-S01-0044","SCOREA","Score A",6,"Month 6","2025-09-02",71.6,,
+"SIM-001","SIM-001-S01-0045","SCOREA","Score A",0,"Baseline","2025-02-27",57,,"Y"
+"SIM-001","SIM-001-S01-0045","SCOREA","Score A",3,"Month 3","2025-06-04",69.8,,
+"SIM-001","SIM-001-S01-0045","SCOREA","Score A",6,"Month 6","2025-08-27",52.9,,
+"SIM-001","SIM-001-S01-0046","SCOREA","Score A",0,"Baseline","2025-02-27",39.9,,"Y"
+"SIM-001","SIM-001-S01-0046","SCOREA","Score A",3,"Month 3","2025-06-04",49.4,,
+"SIM-001","SIM-001-S01-0046","SCOREA","Score A",6,"Month 6","2025-08-27",35.8,,
+"SIM-001","SIM-001-S02-0010","SCOREA","Score A",0,"Baseline","2025-02-28",46.1,,"Y"
+"SIM-001","SIM-001-S02-0010","SCOREA","Score A",3,"Month 3","2025-06-04",47.3,,
+"SIM-001","SIM-001-S02-0010","SCOREA","Score A",6,"Month 6","2025-08-21",42.3,,
+"SIM-001","SIM-001-S01-0047","SCOREA","Score A",0,"Baseline","2025-03-01",50.6,,"Y"
+"SIM-001","SIM-001-S01-0047","SCOREA","Score A",3,"Month 3","2025-05-22",60.2,,
+"SIM-001","SIM-001-S01-0047","SCOREA","Score A",6,"Month 6","2025-08-24",58.3,,
+"SIM-001","SIM-001-S01-0048","SCOREA","Score A",0,"Baseline","2025-03-01",59.2,,"Y"
+"SIM-001","SIM-001-S01-0048","SCOREA","Score A",3,"Month 3","2025-05-31",61.9,,
+"SIM-001","SIM-001-S01-0048","SCOREA","Score A",6,"Month 6","2025-09-05",66.2,,
+"SIM-001","SIM-001-S03-0001","SCOREA","Score A",0,"Baseline","2025-03-02",34.5,,"Y"
+"SIM-001","SIM-001-S03-0001","SCOREA","Score A",3,"Month 3","2025-06-01",34.8,,
+"SIM-001","SIM-001-S03-0001","SCOREA","Score A",6,"Month 6","2025-09-09",35.9,,
+"SIM-001","SIM-001-S01-0049","SCOREA","Score A",0,"Baseline","2025-03-03",60.2,,"Y"
+"SIM-001","SIM-001-S01-0049","SCOREA","Score A",3,"Month 3","2025-06-10",61.4,,
+"SIM-001","SIM-001-S01-0049","SCOREA","Score A",6,"Month 6","2025-08-26",75.2,,
+"SIM-001","SIM-001-S01-0050","SCOREA","Score A",0,"Baseline","2025-03-04",54.4,,"Y"
+"SIM-001","SIM-001-S01-0050","SCOREA","Score A",3,"Month 3","2025-06-10",56,,
+"SIM-001","SIM-001-S01-0050","SCOREA","Score A",6,"Month 6","2025-09-05",47.1,,
+"SIM-001","SIM-001-S02-0011","SCOREA","Score A",0,"Baseline","2025-03-04",50.6,,"Y"
+"SIM-001","SIM-001-S02-0011","SCOREA","Score A",3,"Month 3","2025-05-23",53.9,,
+"SIM-001","SIM-001-S02-0011","SCOREA","Score A",6,"Month 6","2025-09-06",49.4,,
+"SIM-001","SIM-001-S02-0012","SCOREA","Score A",0,"Baseline","2025-03-04",47.6,,"Y"
+"SIM-001","SIM-001-S02-0012","SCOREA","Score A",3,"Month 3","2025-06-06",48.2,,
+"SIM-001","SIM-001-S02-0012","SCOREA","Score A",6,"Month 6","2025-09-11",41.8,,
+"SIM-001","SIM-001-S01-0051","SCOREA","Score A",0,"Baseline","2025-03-06",55.2,,"Y"
+"SIM-001","SIM-001-S01-0051","SCOREA","Score A",3,"Month 3","2025-06-05",53.4,,
+"SIM-001","SIM-001-S01-0051","SCOREA","Score A",6,"Month 6","2025-09-01",61,,
+"SIM-001","SIM-001-S01-0052","SCOREA","Score A",0,"Baseline","2025-03-06",68.6,,"Y"
+"SIM-001","SIM-001-S01-0052","SCOREA","Score A",3,"Month 3","2025-06-02",64.7,,
+"SIM-001","SIM-001-S01-0052","SCOREA","Score A",6,"Month 6","2025-09-06",70.5,,
+"SIM-001","SIM-001-S02-0013","SCOREA","Score A",0,"Baseline","2025-03-07",43.7,,"Y"
+"SIM-001","SIM-001-S02-0013","SCOREA","Score A",3,"Month 3","2025-06-06",43.6,,
+"SIM-001","SIM-001-S02-0013","SCOREA","Score A",6,"Month 6","2025-09-08",48.1,,
+"SIM-001","SIM-001-S01-0053","SCOREA","Score A",0,"Baseline","2025-03-09",55.8,,"Y"
+"SIM-001","SIM-001-S01-0053","SCOREA","Score A",3,"Month 3","2025-06-04",65.8,,
+"SIM-001","SIM-001-S01-0053","SCOREA","Score A",6,"Month 6","2025-09-17",60.6,,
+"SIM-001","SIM-001-S02-0014","SCOREA","Score A",0,"Baseline","2025-03-09",59.6,,"Y"
+"SIM-001","SIM-001-S02-0014","SCOREA","Score A",3,"Month 3","2025-06-09",61.4,,
+"SIM-001","SIM-001-S02-0014","SCOREA","Score A",6,"Month 6","2025-09-06",60.9,,
+"SIM-001","SIM-001-S02-0015","SCOREA","Score A",0,"Baseline","2025-03-09",59.7,,"Y"
+"SIM-001","SIM-001-S02-0016","SCOREA","Score A",0,"Baseline","2025-03-09",51.3,,"Y"
+"SIM-001","SIM-001-S02-0016","SCOREA","Score A",3,"Month 3","2025-06-05",60.9,,
+"SIM-001","SIM-001-S02-0016","SCOREA","Score A",6,"Month 6","2025-09-01",64.4,,
+"SIM-001","SIM-001-S01-0054","SCOREA","Score A",0,"Baseline","2025-03-10",54.2,,"Y"
+"SIM-001","SIM-001-S01-0054","SCOREA","Score A",3,"Month 3","2025-06-06",49.7,,
+"SIM-001","SIM-001-S01-0054","SCOREA","Score A",6,"Month 6","2025-09-07",61.5,,
+"SIM-001","SIM-001-S01-0055","SCOREA","Score A",0,"Baseline","2025-03-11",41.1,,"Y"
+"SIM-001","SIM-001-S01-0055","SCOREA","Score A",3,"Month 3","2025-06-10",48,,
+"SIM-001","SIM-001-S01-0056","SCOREA","Score A",0,"Baseline","2025-03-12",59.2,,"Y"
+"SIM-001","SIM-001-S01-0056","SCOREA","Score A",3,"Month 3","2025-06-12",55.6,,
+"SIM-001","SIM-001-S01-0056","SCOREA","Score A",6,"Month 6","2025-09-13",53.4,,
+"SIM-001","SIM-001-S02-0017","SCOREA","Score A",0,"Baseline","2025-03-12",69,,"Y"
+"SIM-001","SIM-001-S02-0017","SCOREA","Score A",3,"Month 3","2025-06-14",71.4,,
+"SIM-001","SIM-001-S02-0017","SCOREA","Score A",6,"Month 6","2025-09-08",70.5,,
+"SIM-001","SIM-001-S02-0018","SCOREA","Score A",0,"Baseline","2025-03-12",62.2,,"Y"
+"SIM-001","SIM-001-S02-0018","SCOREA","Score A",3,"Month 3","2025-06-10",71.2,,
+"SIM-001","SIM-001-S02-0018","SCOREA","Score A",6,"Month 6","2025-09-02",60.7,,
+"SIM-001","SIM-001-S01-0057","SCOREA","Score A",0,"Baseline","2025-03-14",46.7,,"Y"
+"SIM-001","SIM-001-S01-0057","SCOREA","Score A",6,"Month 6","2025-09-14",52.6,,
+"SIM-001","SIM-001-S01-0058","SCOREA","Score A",0,"Baseline","2025-03-14",51.6,,"Y"
+"SIM-001","SIM-001-S01-0058","SCOREA","Score A",3,"Month 3","2025-06-11",49.6,,
+"SIM-001","SIM-001-S01-0058","SCOREA","Score A",6,"Month 6","2025-09-10",44.1,,
+"SIM-001","SIM-001-S02-0019","SCOREA","Score A",0,"Baseline","2025-03-14",61.4,,"Y"
+"SIM-001","SIM-001-S02-0020","SCOREA","Score A",0,"Baseline","2025-03-14",74.9,,"Y"
+"SIM-001","SIM-001-S02-0020","SCOREA","Score A",3,"Month 3","2025-06-14",76.2,,
+"SIM-001","SIM-001-S01-0059","SCOREA","Score A",0,"Baseline","2025-03-15",48.8,,"Y"
+"SIM-001","SIM-001-S01-0059","SCOREA","Score A",3,"Month 3","2025-06-18",45.9,,
+"SIM-001","SIM-001-S01-0059","SCOREA","Score A",6,"Month 6","2025-09-07",40.9,,
+"SIM-001","SIM-001-S02-0021","SCOREA","Score A",0,"Baseline","2025-03-15",59,,"Y"
+"SIM-001","SIM-001-S02-0021","SCOREA","Score A",6,"Month 6","2025-09-16",56.2,,
+"SIM-001","SIM-001-S01-0060","SCOREA","Score A",0,"Baseline","2025-03-16",75.1,,"Y"
+"SIM-001","SIM-001-S01-0060","SCOREA","Score A",3,"Month 3","2025-06-12",72,,
+"SIM-001","SIM-001-S01-0060","SCOREA","Score A",6,"Month 6","2025-09-13",78.4,,
+"SIM-001","SIM-001-S01-0061","SCOREA","Score A",0,"Baseline","2025-03-16",50.2,,"Y"
+"SIM-001","SIM-001-S01-0061","SCOREA","Score A",3,"Month 3","2025-06-10",55.9,,
+"SIM-001","SIM-001-S02-0022","SCOREA","Score A",0,"Baseline","2025-03-16",52.9,,"Y"
+"SIM-001","SIM-001-S02-0022","SCOREA","Score A",3,"Month 3","2025-06-14",52,,
+"SIM-001","SIM-001-S02-0022","SCOREA","Score A",6,"Month 6","2025-09-11",57.9,,
+"SIM-001","SIM-001-S02-0023","SCOREA","Score A",0,"Baseline","2025-03-17",50.9,,"Y"
+"SIM-001","SIM-001-S03-0002","SCOREA","Score A",0,"Baseline","2025-03-17",48.4,,"Y"
+"SIM-001","SIM-001-S03-0002","SCOREA","Score A",3,"Month 3","2025-06-23",48.9,,
+"SIM-001","SIM-001-S03-0002","SCOREA","Score A",6,"Month 6","2025-09-16",47.5,,
+"SIM-001","SIM-001-S01-0062","SCOREA","Score A",0,"Baseline","2025-03-18",58.8,,"Y"
+"SIM-001","SIM-001-S01-0062","SCOREA","Score A",3,"Month 3","2025-06-16",57.8,,
+"SIM-001","SIM-001-S01-0062","SCOREA","Score A",6,"Month 6","2025-09-18",52.9,,
+"SIM-001","SIM-001-S01-0063","SCOREA","Score A",0,"Baseline","2025-03-18",54.6,,"Y"
+"SIM-001","SIM-001-S01-0063","SCOREA","Score A",3,"Month 3","2025-06-18",44.9,,
+"SIM-001","SIM-001-S01-0063","SCOREA","Score A",6,"Month 6","2025-09-14",58,,
+"SIM-001","SIM-001-S01-0064","SCOREA","Score A",0,"Baseline","2025-03-18",64.3,,"Y"
+"SIM-001","SIM-001-S01-0064","SCOREA","Score A",3,"Month 3","2025-06-09",57.6,,
+"SIM-001","SIM-001-S01-0064","SCOREA","Score A",6,"Month 6","2025-09-16",75.2,,
+"SIM-001","SIM-001-S01-0065","SCOREA","Score A",0,"Baseline","2025-03-19",47.6,,"Y"
+"SIM-001","SIM-001-S01-0065","SCOREA","Score A",3,"Month 3","2025-06-10",60.2,,
+"SIM-001","SIM-001-S01-0065","SCOREA","Score A",6,"Month 6","2025-09-16",46.9,,
+"SIM-001","SIM-001-S02-0024","SCOREA","Score A",0,"Baseline","2025-03-19",41.4,,"Y"
+"SIM-001","SIM-001-S02-0024","SCOREA","Score A",3,"Month 3","2025-06-22",32.6,,
+"SIM-001","SIM-001-S02-0024","SCOREA","Score A",6,"Month 6","2025-09-20",31.9,,
+"SIM-001","SIM-001-S02-0025","SCOREA","Score A",0,"Baseline","2025-03-19",35.6,,"Y"
+"SIM-001","SIM-001-S02-0025","SCOREA","Score A",3,"Month 3","2025-06-12",36.3,,
+"SIM-001","SIM-001-S02-0025","SCOREA","Score A",6,"Month 6","2025-09-12",25.2,,
+"SIM-001","SIM-001-S03-0003","SCOREA","Score A",0,"Baseline","2025-03-19",49.8,,"Y"
+"SIM-001","SIM-001-S03-0003","SCOREA","Score A",3,"Month 3","2025-06-23",53,,
+"SIM-001","SIM-001-S03-0003","SCOREA","Score A",6,"Month 6","2025-09-15",46.4,,
+"SIM-001","SIM-001-S01-0066","SCOREA","Score A",0,"Baseline","2025-03-20",63.4,,"Y"
+"SIM-001","SIM-001-S01-0066","SCOREA","Score A",3,"Month 3","2025-06-23",59.9,,
+"SIM-001","SIM-001-S01-0066","SCOREA","Score A",6,"Month 6","2025-09-17",68.2,,
+"SIM-001","SIM-001-S01-0067","SCOREA","Score A",0,"Baseline","2025-03-20",39.3,,"Y"
+"SIM-001","SIM-001-S01-0067","SCOREA","Score A",3,"Month 3","2025-06-18",44.8,,
+"SIM-001","SIM-001-S01-0067","SCOREA","Score A",6,"Month 6","2025-09-22",42.8,,
+"SIM-001","SIM-001-S02-0026","SCOREA","Score A",0,"Baseline","2025-03-20",42.1,,"Y"
+"SIM-001","SIM-001-S02-0026","SCOREA","Score A",3,"Month 3","2025-06-24",39,,
+"SIM-001","SIM-001-S02-0027","SCOREA","Score A",0,"Baseline","2025-03-20",24.1,,"Y"
+"SIM-001","SIM-001-S02-0027","SCOREA","Score A",3,"Month 3","2025-06-15",32.8,,
+"SIM-001","SIM-001-S02-0027","SCOREA","Score A",6,"Month 6","2025-09-12",27.1,,
+"SIM-001","SIM-001-S01-0068","SCOREA","Score A",0,"Baseline","2025-03-21",42.5,,"Y"
+"SIM-001","SIM-001-S01-0068","SCOREA","Score A",3,"Month 3","2025-06-15",37.4,,
+"SIM-001","SIM-001-S01-0068","SCOREA","Score A",6,"Month 6","2025-09-21",48.5,,
+"SIM-001","SIM-001-S01-0069","SCOREA","Score A",0,"Baseline","2025-03-21",44.1,,"Y"
+"SIM-001","SIM-001-S01-0069","SCOREA","Score A",3,"Month 3","2025-06-15",48.7,,
+"SIM-001","SIM-001-S01-0069","SCOREA","Score A",6,"Month 6","2025-09-20",34.3,,
+"SIM-001","SIM-001-S01-0070","SCOREA","Score A",0,"Baseline","2025-03-24",46.6,,"Y"
+"SIM-001","SIM-001-S01-0070","SCOREA","Score A",3,"Month 3","2025-06-19",44.8,,
+"SIM-001","SIM-001-S01-0070","SCOREA","Score A",6,"Month 6","2025-10-03",42.3,,
+"SIM-001","SIM-001-S02-0028","SCOREA","Score A",0,"Baseline","2025-03-24",48.2,,"Y"
+"SIM-001","SIM-001-S02-0028","SCOREA","Score A",3,"Month 3","2025-06-18",49.8,,
+"SIM-001","SIM-001-S02-0028","SCOREA","Score A",6,"Month 6","2025-09-14",55.2,,
+"SIM-001","SIM-001-S03-0004","SCOREA","Score A",0,"Baseline","2025-03-25",65.4,,"Y"
+"SIM-001","SIM-001-S03-0004","SCOREA","Score A",3,"Month 3","2025-06-24",68.2,,
+"SIM-001","SIM-001-S03-0004","SCOREA","Score A",6,"Month 6","2025-09-18",72.5,,
+"SIM-001","SIM-001-S02-0029","SCOREA","Score A",0,"Baseline","2025-03-27",61.1,,"Y"
+"SIM-001","SIM-001-S02-0029","SCOREA","Score A",3,"Month 3","2025-06-29",64.1,,
+"SIM-001","SIM-001-S02-0029","SCOREA","Score A",6,"Month 6","2025-09-28",67.6,,
+"SIM-001","SIM-001-S03-0005","SCOREA","Score A",0,"Baseline","2025-03-27",39.1,,"Y"
+"SIM-001","SIM-001-S03-0005","SCOREA","Score A",3,"Month 3","2025-07-10",41.6,,
+"SIM-001","SIM-001-S03-0005","SCOREA","Score A",6,"Month 6","2025-09-16",35.7,,
+"SIM-001","SIM-001-S02-0030","SCOREA","Score A",0,"Baseline","2025-03-28",54,,"Y"
+"SIM-001","SIM-001-S02-0030","SCOREA","Score A",3,"Month 3","2025-07-01",46.8,,
+"SIM-001","SIM-001-S02-0030","SCOREA","Score A",6,"Month 6","2025-10-03",43.4,,
+"SIM-001","SIM-001-S01-0071","SCOREA","Score A",0,"Baseline","2025-03-29",53.1,,"Y"
+"SIM-001","SIM-001-S01-0071","SCOREA","Score A",3,"Month 3","2025-07-01",56.8,,
+"SIM-001","SIM-001-S01-0071","SCOREA","Score A",6,"Month 6","2025-09-29",48.2,,
+"SIM-001","SIM-001-S02-0031","SCOREA","Score A",0,"Baseline","2025-03-29",52.5,,"Y"
+"SIM-001","SIM-001-S02-0031","SCOREA","Score A",3,"Month 3","2025-07-04",49.5,,
+"SIM-001","SIM-001-S02-0032","SCOREA","Score A",0,"Baseline","2025-03-29",43,,"Y"
+"SIM-001","SIM-001-S02-0032","SCOREA","Score A",3,"Month 3","2025-06-25",44.7,,
+"SIM-001","SIM-001-S02-0032","SCOREA","Score A",6,"Month 6","2025-09-21",37.7,,
+"SIM-001","SIM-001-S03-0006","SCOREA","Score A",0,"Baseline","2025-03-29",35.7,,"Y"
+"SIM-001","SIM-001-S03-0006","SCOREA","Score A",3,"Month 3","2025-06-23",33.7,,
+"SIM-001","SIM-001-S03-0006","SCOREA","Score A",6,"Month 6","2025-10-02",37.2,,
+"SIM-001","SIM-001-S01-0072","SCOREA","Score A",0,"Baseline","2025-03-30",56.1,,"Y"
+"SIM-001","SIM-001-S01-0072","SCOREA","Score A",3,"Month 3","2025-06-23",51.8,,
+"SIM-001","SIM-001-S01-0072","SCOREA","Score A",6,"Month 6","2025-10-03",53.7,,
+"SIM-001","SIM-001-S02-0033","SCOREA","Score A",0,"Baseline","2025-03-30",76.6,,"Y"
+"SIM-001","SIM-001-S02-0033","SCOREA","Score A",6,"Month 6","2025-09-28",81.1,,
+"SIM-001","SIM-001-S03-0007","SCOREA","Score A",0,"Baseline","2025-03-30",43.7,,"Y"
+"SIM-001","SIM-001-S03-0007","SCOREA","Score A",3,"Month 3","2025-06-30",43.3,,
+"SIM-001","SIM-001-S03-0007","SCOREA","Score A",6,"Month 6","2025-09-22",47.8,,
+"SIM-001","SIM-001-S01-0073","SCOREA","Score A",0,"Baseline","2025-03-31",37.1,,"Y"
+"SIM-001","SIM-001-S01-0073","SCOREA","Score A",3,"Month 3","2025-06-30",32.5,,
+"SIM-001","SIM-001-S01-0073","SCOREA","Score A",6,"Month 6","2025-09-24",41.2,,
+"SIM-001","SIM-001-S02-0034","SCOREA","Score A",0,"Baseline","2025-03-31",32.7,,"Y"
+"SIM-001","SIM-001-S02-0034","SCOREA","Score A",3,"Month 3","2025-07-02",22.1,,
+"SIM-001","SIM-001-S02-0034","SCOREA","Score A",6,"Month 6","2025-09-21",33.7,,
+"SIM-001","SIM-001-S02-0035","SCOREA","Score A",0,"Baseline","2025-03-31",57.5,,"Y"
+"SIM-001","SIM-001-S02-0035","SCOREA","Score A",3,"Month 3","2025-06-21",52.7,,
+"SIM-001","SIM-001-S02-0035","SCOREA","Score A",6,"Month 6","2025-10-02",62.4,,
+"SIM-001","SIM-001-S03-0008","SCOREA","Score A",0,"Baseline","2025-03-31",41,,"Y"
+"SIM-001","SIM-001-S03-0008","SCOREA","Score A",3,"Month 3","2025-06-25",35.2,,
+"SIM-001","SIM-001-S03-0008","SCOREA","Score A",6,"Month 6","2025-10-03",46.8,,
+"SIM-001","SIM-001-S01-0074","SCOREA","Score A",0,"Baseline","2025-04-01",44.1,,"Y"
+"SIM-001","SIM-001-S01-0074","SCOREA","Score A",3,"Month 3","2025-06-29",42.4,,
+"SIM-001","SIM-001-S01-0074","SCOREA","Score A",6,"Month 6","2025-10-02",42.4,,
+"SIM-001","SIM-001-S02-0036","SCOREA","Score A",0,"Baseline","2025-04-01",54,,"Y"
+"SIM-001","SIM-001-S02-0036","SCOREA","Score A",3,"Month 3","2025-06-30",51.9,,
+"SIM-001","SIM-001-S02-0036","SCOREA","Score A",6,"Month 6","2025-09-22",48,,
+"SIM-001","SIM-001-S02-0037","SCOREA","Score A",0,"Baseline","2025-04-01",61.1,,"Y"
+"SIM-001","SIM-001-S02-0037","SCOREA","Score A",3,"Month 3","2025-07-03",75.1,,
+"SIM-001","SIM-001-S02-0037","SCOREA","Score A",6,"Month 6","2025-10-06",66.6,,
+"SIM-001","SIM-001-S01-0075","SCOREA","Score A",0,"Baseline","2025-04-02",58.4,,"Y"
+"SIM-001","SIM-001-S01-0075","SCOREA","Score A",3,"Month 3","2025-07-05",60.4,,
+"SIM-001","SIM-001-S01-0075","SCOREA","Score A",6,"Month 6","2025-09-24",58.5,,
+"SIM-001","SIM-001-S01-0076","SCOREA","Score A",0,"Baseline","2025-04-02",55.3,,"Y"
+"SIM-001","SIM-001-S01-0076","SCOREA","Score A",3,"Month 3","2025-07-07",57.5,,
+"SIM-001","SIM-001-S01-0076","SCOREA","Score A",6,"Month 6","2025-09-28",55.9,,
+"SIM-001","SIM-001-S02-0038","SCOREA","Score A",0,"Baseline","2025-04-03",60.7,,"Y"
+"SIM-001","SIM-001-S02-0038","SCOREA","Score A",3,"Month 3","2025-06-29",62.4,,
+"SIM-001","SIM-001-S02-0038","SCOREA","Score A",6,"Month 6","2025-09-28",58.9,,
+"SIM-001","SIM-001-S03-0009","SCOREA","Score A",0,"Baseline","2025-04-03",50.6,,"Y"
+"SIM-001","SIM-001-S03-0009","SCOREA","Score A",3,"Month 3","2025-06-26",46.9,,
+"SIM-001","SIM-001-S03-0009","SCOREA","Score A",6,"Month 6","2025-10-02",47.5,,
+"SIM-001","SIM-001-S03-0010","SCOREA","Score A",0,"Baseline","2025-04-03",48.9,,"Y"
+"SIM-001","SIM-001-S03-0010","SCOREA","Score A",3,"Month 3","2025-07-06",47.9,,
+"SIM-001","SIM-001-S01-0077","SCOREA","Score A",0,"Baseline","2025-04-04",29.8,,"Y"
+"SIM-001","SIM-001-S01-0077","SCOREA","Score A",3,"Month 3","2025-07-12",25.3,,
+"SIM-001","SIM-001-S01-0077","SCOREA","Score A",6,"Month 6","2025-09-28",34.5,,
+"SIM-001","SIM-001-S02-0039","SCOREA","Score A",0,"Baseline","2025-04-04",52,,"Y"
+"SIM-001","SIM-001-S02-0039","SCOREA","Score A",3,"Month 3","2025-06-27",51.6,,
+"SIM-001","SIM-001-S02-0039","SCOREA","Score A",6,"Month 6","2025-10-06",50.7,,
+"SIM-001","SIM-001-S01-0078","SCOREA","Score A",0,"Baseline","2025-04-05",38.9,,"Y"
+"SIM-001","SIM-001-S01-0078","SCOREA","Score A",6,"Month 6","2025-09-21",25.9,,
+"SIM-001","SIM-001-S02-0040","SCOREA","Score A",0,"Baseline","2025-04-05",62.8,,"Y"
+"SIM-001","SIM-001-S02-0040","SCOREA","Score A",3,"Month 3","2025-06-30",60.4,,
+"SIM-001","SIM-001-S02-0040","SCOREA","Score A",6,"Month 6","2025-10-17",63.8,,
+"SIM-001","SIM-001-S02-0041","SCOREA","Score A",0,"Baseline","2025-04-05",50.1,,"Y"
+"SIM-001","SIM-001-S02-0041","SCOREA","Score A",3,"Month 3","2025-07-07",47.5,,
+"SIM-001","SIM-001-S02-0042","SCOREA","Score A",0,"Baseline","2025-04-05",57.4,,"Y"
+"SIM-001","SIM-001-S02-0042","SCOREA","Score A",3,"Month 3","2025-07-10",55.5,,
+"SIM-001","SIM-001-S02-0042","SCOREA","Score A",6,"Month 6","2025-10-02",60.7,,
+"SIM-001","SIM-001-S03-0011","SCOREA","Score A",0,"Baseline","2025-04-05",42.5,,"Y"
+"SIM-001","SIM-001-S03-0011","SCOREA","Score A",3,"Month 3","2025-07-04",46.4,,
+"SIM-001","SIM-001-S03-0011","SCOREA","Score A",6,"Month 6","2025-09-25",48.9,,
+"SIM-001","SIM-001-S01-0079","SCOREA","Score A",0,"Baseline","2025-04-06",48.1,,"Y"
+"SIM-001","SIM-001-S01-0079","SCOREA","Score A",3,"Month 3","2025-07-20",52.5,,
+"SIM-001","SIM-001-S01-0079","SCOREA","Score A",6,"Month 6","2025-10-05",34.6,,
+"SIM-001","SIM-001-S02-0043","SCOREA","Score A",0,"Baseline","2025-04-06",59.1,,"Y"
+"SIM-001","SIM-001-S02-0043","SCOREA","Score A",3,"Month 3","2025-07-06",62.7,,
+"SIM-001","SIM-001-S02-0043","SCOREA","Score A",6,"Month 6","2025-09-30",49.2,,
+"SIM-001","SIM-001-S02-0044","SCOREA","Score A",0,"Baseline","2025-04-06",52.4,,"Y"
+"SIM-001","SIM-001-S02-0044","SCOREA","Score A",3,"Month 3","2025-07-05",38.3,,
+"SIM-001","SIM-001-S02-0044","SCOREA","Score A",6,"Month 6","2025-10-07",60.3,,
+"SIM-001","SIM-001-S02-0045","SCOREA","Score A",0,"Baseline","2025-04-07",45.9,,"Y"
+"SIM-001","SIM-001-S02-0045","SCOREA","Score A",3,"Month 3","2025-07-05",45.2,,
+"SIM-001","SIM-001-S02-0045","SCOREA","Score A",6,"Month 6","2025-10-07",38.4,,
+"SIM-001","SIM-001-S03-0012","SCOREA","Score A",0,"Baseline","2025-04-07",66.9,,"Y"
+"SIM-001","SIM-001-S03-0012","SCOREA","Score A",3,"Month 3","2025-07-13",58.1,,
+"SIM-001","SIM-001-S01-0080","SCOREA","Score A",0,"Baseline","2025-04-08",62.2,,"Y"
+"SIM-001","SIM-001-S01-0080","SCOREA","Score A",3,"Month 3","2025-07-06",68.8,,
+"SIM-001","SIM-001-S01-0080","SCOREA","Score A",6,"Month 6","2025-10-10",63.8,,
+"SIM-001","SIM-001-S01-0081","SCOREA","Score A",0,"Baseline","2025-04-08",56.5,,"Y"
+"SIM-001","SIM-001-S01-0081","SCOREA","Score A",3,"Month 3","2025-07-12",59.4,,
+"SIM-001","SIM-001-S01-0081","SCOREA","Score A",6,"Month 6","2025-10-04",58.3,,
+"SIM-001","SIM-001-S01-0082","SCOREA","Score A",0,"Baseline","2025-04-08",51,,"Y"
+"SIM-001","SIM-001-S01-0082","SCOREA","Score A",3,"Month 3","2025-07-08",45.8,,
+"SIM-001","SIM-001-S01-0082","SCOREA","Score A",6,"Month 6","2025-10-09",50.2,,
+"SIM-001","SIM-001-S02-0046","SCOREA","Score A",0,"Baseline","2025-04-08",67.1,,"Y"
+"SIM-001","SIM-001-S02-0046","SCOREA","Score A",3,"Month 3","2025-07-12",69.3,,
+"SIM-001","SIM-001-S02-0046","SCOREA","Score A",6,"Month 6","2025-10-07",69.7,,
+"SIM-001","SIM-001-S01-0083","SCOREA","Score A",0,"Baseline","2025-04-09",35.5,,"Y"
+"SIM-001","SIM-001-S01-0083","SCOREA","Score A",3,"Month 3","2025-07-08",37,,
+"SIM-001","SIM-001-S01-0083","SCOREA","Score A",6,"Month 6","2025-10-14",33.9,,
+"SIM-001","SIM-001-S01-0084","SCOREA","Score A",0,"Baseline","2025-04-09",62.8,,"Y"
+"SIM-001","SIM-001-S01-0084","SCOREA","Score A",3,"Month 3","2025-07-13",64.9,,
+"SIM-001","SIM-001-S01-0084","SCOREA","Score A",6,"Month 6","2025-10-19",73,,
+"SIM-001","SIM-001-S01-0085","SCOREA","Score A",0,"Baseline","2025-04-09",46.6,,"Y"
+"SIM-001","SIM-001-S01-0085","SCOREA","Score A",3,"Month 3","2025-07-13",49.9,,
+"SIM-001","SIM-001-S01-0085","SCOREA","Score A",6,"Month 6","2025-10-06",35.5,,
+"SIM-001","SIM-001-S01-0086","SCOREA","Score A",0,"Baseline","2025-04-09",49.3,,"Y"
+"SIM-001","SIM-001-S01-0086","SCOREA","Score A",3,"Month 3","2025-07-02",35,,
+"SIM-001","SIM-001-S01-0086","SCOREA","Score A",6,"Month 6","2025-09-29",46.3,,
+"SIM-001","SIM-001-S02-0047","SCOREA","Score A",0,"Baseline","2025-04-09",51.6,,"Y"
+"SIM-001","SIM-001-S02-0047","SCOREA","Score A",3,"Month 3","2025-07-16",51.6,,
+"SIM-001","SIM-001-S02-0047","SCOREA","Score A",6,"Month 6","2025-10-05",52.7,,
+"SIM-001","SIM-001-S02-0048","SCOREA","Score A",0,"Baseline","2025-04-09",44.5,,"Y"
+"SIM-001","SIM-001-S02-0048","SCOREA","Score A",6,"Month 6","2025-10-06",56,,
+"SIM-001","SIM-001-S02-0049","SCOREA","Score A",0,"Baseline","2025-04-11",56.9,,"Y"
+"SIM-001","SIM-001-S02-0049","SCOREA","Score A",3,"Month 3","2025-07-20",51.9,,
+"SIM-001","SIM-001-S02-0049","SCOREA","Score A",6,"Month 6","2025-10-16",57.3,,
+"SIM-001","SIM-001-S01-0087","SCOREA","Score A",0,"Baseline","2025-04-12",50.6,,"Y"
+"SIM-001","SIM-001-S01-0087","SCOREA","Score A",3,"Month 3","2025-07-14",48.2,,
+"SIM-001","SIM-001-S03-0013","SCOREA","Score A",0,"Baseline","2025-04-12",51.6,,"Y"
+"SIM-001","SIM-001-S03-0013","SCOREA","Score A",3,"Month 3","2025-07-23",50.7,,
+"SIM-001","SIM-001-S03-0013","SCOREA","Score A",6,"Month 6","2025-10-11",44.6,,
+"SIM-001","SIM-001-S01-0088","SCOREA","Score A",0,"Baseline","2025-04-13",59.7,,"Y"
+"SIM-001","SIM-001-S01-0088","SCOREA","Score A",3,"Month 3","2025-07-19",58.9,,
+"SIM-001","SIM-001-S01-0088","SCOREA","Score A",6,"Month 6","2025-10-11",59.7,,
+"SIM-001","SIM-001-S01-0089","SCOREA","Score A",0,"Baseline","2025-04-13",49.1,,"Y"
+"SIM-001","SIM-001-S01-0089","SCOREA","Score A",3,"Month 3","2025-07-15",47.8,,
+"SIM-001","SIM-001-S01-0089","SCOREA","Score A",6,"Month 6","2025-10-04",44.5,,
+"SIM-001","SIM-001-S03-0014","SCOREA","Score A",0,"Baseline","2025-04-13",58,,"Y"
+"SIM-001","SIM-001-S03-0014","SCOREA","Score A",3,"Month 3","2025-07-25",58.2,,
+"SIM-001","SIM-001-S03-0014","SCOREA","Score A",6,"Month 6","2025-10-18",49.9,,
+"SIM-001","SIM-001-S01-0090","SCOREA","Score A",0,"Baseline","2025-04-14",53,,"Y"
+"SIM-001","SIM-001-S01-0090","SCOREA","Score A",3,"Month 3","2025-07-14",48.2,,
+"SIM-001","SIM-001-S01-0090","SCOREA","Score A",6,"Month 6","2025-10-17",50.2,,
+"SIM-001","SIM-001-S01-0091","SCOREA","Score A",0,"Baseline","2025-04-15",57,,"Y"
+"SIM-001","SIM-001-S01-0091","SCOREA","Score A",3,"Month 3","2025-07-12",57.2,,
+"SIM-001","SIM-001-S01-0091","SCOREA","Score A",6,"Month 6","2025-10-15",68.5,,
+"SIM-001","SIM-001-S01-0092","SCOREA","Score A",0,"Baseline","2025-04-15",45.4,,"Y"
+"SIM-001","SIM-001-S01-0092","SCOREA","Score A",3,"Month 3","2025-07-13",41.8,,
+"SIM-001","SIM-001-S01-0092","SCOREA","Score A",6,"Month 6","2025-10-15",42.4,,
+"SIM-001","SIM-001-S01-0093","SCOREA","Score A",0,"Baseline","2025-04-15",58.5,,"Y"
+"SIM-001","SIM-001-S01-0093","SCOREA","Score A",3,"Month 3","2025-07-17",59.6,,
+"SIM-001","SIM-001-S01-0093","SCOREA","Score A",6,"Month 6","2025-10-15",59.9,,
+"SIM-001","SIM-001-S02-0050","SCOREA","Score A",0,"Baseline","2025-04-15",24.8,,"Y"
+"SIM-001","SIM-001-S02-0050","SCOREA","Score A",3,"Month 3","2025-07-20",29.3,,
+"SIM-001","SIM-001-S02-0050","SCOREA","Score A",6,"Month 6","2025-10-13",19.7,,
+"SIM-001","SIM-001-S01-0094","SCOREA","Score A",0,"Baseline","2025-04-16",31.3,,"Y"
+"SIM-001","SIM-001-S01-0094","SCOREA","Score A",3,"Month 3","2025-07-15",24.3,,
+"SIM-001","SIM-001-S01-0094","SCOREA","Score A",6,"Month 6","2025-10-08",34.1,,
+"SIM-001","SIM-001-S02-0051","SCOREA","Score A",0,"Baseline","2025-04-16",46.4,,"Y"
+"SIM-001","SIM-001-S02-0051","SCOREA","Score A",3,"Month 3","2025-07-16",54.8,,
+"SIM-001","SIM-001-S02-0051","SCOREA","Score A",6,"Month 6","2025-10-18",50.5,,
+"SIM-001","SIM-001-S03-0015","SCOREA","Score A",0,"Baseline","2025-04-16",52.7,,"Y"
+"SIM-001","SIM-001-S03-0015","SCOREA","Score A",3,"Month 3","2025-07-16",59.2,,
+"SIM-001","SIM-001-S03-0015","SCOREA","Score A",6,"Month 6","2025-10-15",50.2,,
+"SIM-001","SIM-001-S03-0016","SCOREA","Score A",0,"Baseline","2025-04-16",51.3,,"Y"
+"SIM-001","SIM-001-S03-0016","SCOREA","Score A",3,"Month 3","2025-07-10",52.2,,
+"SIM-001","SIM-001-S03-0016","SCOREA","Score A",6,"Month 6","2025-10-13",44.2,,
+"SIM-001","SIM-001-S01-0095","SCOREA","Score A",0,"Baseline","2025-04-17",50,,"Y"
+"SIM-001","SIM-001-S01-0095","SCOREA","Score A",3,"Month 3","2025-07-18",51.6,,
+"SIM-001","SIM-001-S01-0095","SCOREA","Score A",6,"Month 6","2025-10-18",57.3,,
+"SIM-001","SIM-001-S02-0052","SCOREA","Score A",0,"Baseline","2025-04-17",54.7,,"Y"
+"SIM-001","SIM-001-S02-0052","SCOREA","Score A",3,"Month 3","2025-07-21",56.7,,
+"SIM-001","SIM-001-S02-0052","SCOREA","Score A",6,"Month 6","2025-10-13",52.9,,
+"SIM-001","SIM-001-S03-0017","SCOREA","Score A",0,"Baseline","2025-04-17",59.8,,"Y"
+"SIM-001","SIM-001-S03-0017","SCOREA","Score A",3,"Month 3","2025-07-25",61.8,,
+"SIM-001","SIM-001-S03-0017","SCOREA","Score A",6,"Month 6","2025-10-17",54.7,,
+"SIM-001","SIM-001-S01-0096","SCOREA","Score A",0,"Baseline","2025-04-18",40.8,,"Y"
+"SIM-001","SIM-001-S01-0096","SCOREA","Score A",3,"Month 3","2025-07-15",44.3,,
+"SIM-001","SIM-001-S01-0096","SCOREA","Score A",6,"Month 6","2025-10-15",49.2,,
+"SIM-001","SIM-001-S01-0097","SCOREA","Score A",0,"Baseline","2025-04-19",34.7,,"Y"
+"SIM-001","SIM-001-S01-0097","SCOREA","Score A",3,"Month 3","2025-07-17",26.1,,
+"SIM-001","SIM-001-S01-0097","SCOREA","Score A",6,"Month 6","2025-10-14",35.1,,
+"SIM-001","SIM-001-S01-0098","SCOREA","Score A",0,"Baseline","2025-04-20",60.3,,"Y"
+"SIM-001","SIM-001-S01-0098","SCOREA","Score A",3,"Month 3","2025-07-28",60.4,,
+"SIM-001","SIM-001-S01-0098","SCOREA","Score A",6,"Month 6","2025-10-29",59.9,,
+"SIM-001","SIM-001-S02-0053","SCOREA","Score A",0,"Baseline","2025-04-20",32.6,,"Y"
+"SIM-001","SIM-001-S02-0053","SCOREA","Score A",3,"Month 3","2025-07-18",18.3,,
+"SIM-001","SIM-001-S02-0053","SCOREA","Score A",6,"Month 6","2025-10-15",34,,
+"SIM-001","SIM-001-S03-0018","SCOREA","Score A",0,"Baseline","2025-04-20",29.1,,"Y"
+"SIM-001","SIM-001-S03-0018","SCOREA","Score A",3,"Month 3","2025-07-30",30.5,,
+"SIM-001","SIM-001-S03-0018","SCOREA","Score A",6,"Month 6","2025-10-16",27.2,,
+"SIM-001","SIM-001-S01-0099","SCOREA","Score A",0,"Baseline","2025-04-21",45.2,,"Y"
+"SIM-001","SIM-001-S01-0099","SCOREA","Score A",3,"Month 3","2025-07-16",38,,
+"SIM-001","SIM-001-S01-0099","SCOREA","Score A",6,"Month 6","2025-10-15",38.4,,
+"SIM-001","SIM-001-S01-0100","SCOREA","Score A",0,"Baseline","2025-04-21",53.4,,"Y"
+"SIM-001","SIM-001-S01-0100","SCOREA","Score A",3,"Month 3","2025-07-16",52,,
+"SIM-001","SIM-001-S01-0100","SCOREA","Score A",6,"Month 6","2025-10-13",56.7,,
+"SIM-001","SIM-001-S02-0054","SCOREA","Score A",0,"Baseline","2025-04-21",48.1,,"Y"
+"SIM-001","SIM-001-S02-0054","SCOREA","Score A",3,"Month 3","2025-07-22",52.2,,
+"SIM-001","SIM-001-S02-0054","SCOREA","Score A",6,"Month 6","2025-10-21",50.8,,
+"SIM-001","SIM-001-S03-0019","SCOREA","Score A",0,"Baseline","2025-04-21",61.4,,"Y"
+"SIM-001","SIM-001-S03-0019","SCOREA","Score A",3,"Month 3","2025-07-12",60.7,,
+"SIM-001","SIM-001-S03-0019","SCOREA","Score A",6,"Month 6","2025-10-13",65,,
+"SIM-001","SIM-001-S01-0101","SCOREA","Score A",0,"Baseline","2025-04-22",53.3,,"Y"
+"SIM-001","SIM-001-S01-0101","SCOREA","Score A",3,"Month 3","2025-07-28",52.6,,
+"SIM-001","SIM-001-S01-0101","SCOREA","Score A",6,"Month 6","2025-10-28",55,,
+"SIM-001","SIM-001-S01-0102","SCOREA","Score A",0,"Baseline","2025-04-22",51.3,,"Y"
+"SIM-001","SIM-001-S01-0102","SCOREA","Score A",3,"Month 3","2025-07-23",50.6,,
+"SIM-001","SIM-001-S01-0102","SCOREA","Score A",6,"Month 6","2025-10-19",44.7,,
+"SIM-001","SIM-001-S01-0103","SCOREA","Score A",0,"Baseline","2025-04-22",52.2,,"Y"
+"SIM-001","SIM-001-S01-0103","SCOREA","Score A",3,"Month 3","2025-07-25",56.6,,
+"SIM-001","SIM-001-S02-0055","SCOREA","Score A",0,"Baseline","2025-04-24",40.4,,"Y"
+"SIM-001","SIM-001-S02-0055","SCOREA","Score A",3,"Month 3","2025-07-28",44.9,,
+"SIM-001","SIM-001-S02-0055","SCOREA","Score A",6,"Month 6","2025-10-17",35.1,,
+"SIM-001","SIM-001-S01-0104","SCOREA","Score A",0,"Baseline","2025-04-25",64.6,,"Y"
+"SIM-001","SIM-001-S01-0104","SCOREA","Score A",3,"Month 3","2025-07-13",64.9,,
+"SIM-001","SIM-001-S01-0104","SCOREA","Score A",6,"Month 6","2025-10-25",59.2,,
+"SIM-001","SIM-001-S01-0105","SCOREA","Score A",0,"Baseline","2025-04-25",46.6,,"Y"
+"SIM-001","SIM-001-S01-0105","SCOREA","Score A",3,"Month 3","2025-08-01",43.9,,
+"SIM-001","SIM-001-S01-0105","SCOREA","Score A",6,"Month 6","2025-10-31",49,,
+"SIM-001","SIM-001-S02-0056","SCOREA","Score A",0,"Baseline","2025-04-26",38.2,,"Y"
+"SIM-001","SIM-001-S02-0056","SCOREA","Score A",3,"Month 3","2025-07-18",36.7,,
+"SIM-001","SIM-001-S02-0056","SCOREA","Score A",6,"Month 6","2025-10-21",34.8,,
+"SIM-001","SIM-001-S02-0057","SCOREA","Score A",0,"Baseline","2025-04-26",68.8,,"Y"
+"SIM-001","SIM-001-S02-0057","SCOREA","Score A",3,"Month 3","2025-07-26",73,,
+"SIM-001","SIM-001-S02-0058","SCOREA","Score A",0,"Baseline","2025-04-26",30.9,,"Y"
+"SIM-001","SIM-001-S02-0058","SCOREA","Score A",3,"Month 3","2025-07-18",28.8,,
+"SIM-001","SIM-001-S02-0058","SCOREA","Score A",6,"Month 6","2025-11-04",39.9,,
+"SIM-001","SIM-001-S03-0020","SCOREA","Score A",0,"Baseline","2025-04-27",59,,"Y"
+"SIM-001","SIM-001-S03-0020","SCOREA","Score A",3,"Month 3","2025-07-26",60.2,,
+"SIM-001","SIM-001-S03-0020","SCOREA","Score A",6,"Month 6","2025-11-04",57.3,,
+"SIM-001","SIM-001-S01-0106","SCOREA","Score A",0,"Baseline","2025-04-28",46.8,,"Y"
+"SIM-001","SIM-001-S01-0106","SCOREA","Score A",3,"Month 3","2025-07-28",49.5,,
+"SIM-001","SIM-001-S01-0106","SCOREA","Score A",6,"Month 6","2025-10-30",49.3,,
+"SIM-001","SIM-001-S03-0021","SCOREA","Score A",0,"Baseline","2025-04-28",55.4,,"Y"
+"SIM-001","SIM-001-S03-0021","SCOREA","Score A",3,"Month 3","2025-07-25",46.3,,
+"SIM-001","SIM-001-S03-0021","SCOREA","Score A",6,"Month 6","2025-10-25",50.3,,
+"SIM-001","SIM-001-S01-0107","SCOREA","Score A",0,"Baseline","2025-04-29",36.9,,"Y"
+"SIM-001","SIM-001-S01-0107","SCOREA","Score A",3,"Month 3","2025-07-27",31.4,,
+"SIM-001","SIM-001-S01-0107","SCOREA","Score A",6,"Month 6","2025-11-07",41.7,,
+"SIM-001","SIM-001-S03-0022","SCOREA","Score A",0,"Baseline","2025-04-29",57,,"Y"
+"SIM-001","SIM-001-S03-0022","SCOREA","Score A",3,"Month 3","2025-07-19",50,,
+"SIM-001","SIM-001-S03-0022","SCOREA","Score A",6,"Month 6","2025-10-19",66.1,,
+"SIM-001","SIM-001-S02-0059","SCOREA","Score A",0,"Baseline","2025-04-30",47,,"Y"
+"SIM-001","SIM-001-S02-0059","SCOREA","Score A",3,"Month 3","2025-07-24",39.6,,
+"SIM-001","SIM-001-S02-0059","SCOREA","Score A",6,"Month 6","2025-10-28",43.4,,
+"SIM-001","SIM-001-S03-0023","SCOREA","Score A",0,"Baseline","2025-04-30",52.8,,"Y"
+"SIM-001","SIM-001-S03-0023","SCOREA","Score A",3,"Month 3","2025-08-10",48.1,,
+"SIM-001","SIM-001-S03-0023","SCOREA","Score A",6,"Month 6","2025-11-03",57.6,,
+"SIM-001","SIM-001-S02-0060","SCOREA","Score A",0,"Baseline","2025-05-01",51.5,,"Y"
+"SIM-001","SIM-001-S02-0060","SCOREA","Score A",3,"Month 3","2025-08-03",45.9,,
+"SIM-001","SIM-001-S02-0060","SCOREA","Score A",6,"Month 6","2025-11-05",45.3,,
+"SIM-001","SIM-001-S01-0108","SCOREA","Score A",0,"Baseline","2025-05-02",40.9,,"Y"
+"SIM-001","SIM-001-S01-0108","SCOREA","Score A",3,"Month 3","2025-07-24",38.7,,
+"SIM-001","SIM-001-S01-0108","SCOREA","Score A",6,"Month 6","2025-10-22",43,,
+"SIM-001","SIM-001-S01-0109","SCOREA","Score A",0,"Baseline","2025-05-02",41.1,,"Y"
+"SIM-001","SIM-001-S02-0061","SCOREA","Score A",0,"Baseline","2025-05-02",59.1,,"Y"
+"SIM-001","SIM-001-S02-0061","SCOREA","Score A",3,"Month 3","2025-07-30",69.3,,
+"SIM-001","SIM-001-S02-0061","SCOREA","Score A",6,"Month 6","2025-10-24",57,,
+"SIM-001","SIM-001-S03-0024","SCOREA","Score A",0,"Baseline","2025-05-02",32.5,,"Y"
+"SIM-001","SIM-001-S03-0024","SCOREA","Score A",3,"Month 3","2025-07-27",39.4,,
+"SIM-001","SIM-001-S03-0024","SCOREA","Score A",6,"Month 6","2025-10-26",31,,
+"SIM-001","SIM-001-S01-0110","SCOREA","Score A",0,"Baseline","2025-05-03",51.8,,"Y"
+"SIM-001","SIM-001-S01-0110","SCOREA","Score A",3,"Month 3","2025-08-04",51.3,,
+"SIM-001","SIM-001-S01-0110","SCOREA","Score A",6,"Month 6","2025-10-31",59.7,,
+"SIM-001","SIM-001-S03-0025","SCOREA","Score A",0,"Baseline","2025-05-03",54.3,,"Y"
+"SIM-001","SIM-001-S03-0025","SCOREA","Score A",3,"Month 3","2025-07-29",58.3,,
+"SIM-001","SIM-001-S03-0025","SCOREA","Score A",6,"Month 6","2025-10-27",54.2,,
+"SIM-001","SIM-001-S01-0111","SCOREA","Score A",0,"Baseline","2025-05-04",56.7,,"Y"
+"SIM-001","SIM-001-S01-0111","SCOREA","Score A",3,"Month 3","2025-08-04",56.4,,
+"SIM-001","SIM-001-S02-0062","SCOREA","Score A",0,"Baseline","2025-05-04",40.4,,"Y"
+"SIM-001","SIM-001-S02-0062","SCOREA","Score A",3,"Month 3","2025-07-29",40.8,,
+"SIM-001","SIM-001-S02-0062","SCOREA","Score A",6,"Month 6","2025-11-07",39.3,,
+"SIM-001","SIM-001-S02-0063","SCOREA","Score A",0,"Baseline","2025-05-04",45,,"Y"
+"SIM-001","SIM-001-S02-0063","SCOREA","Score A",3,"Month 3","2025-08-06",49.1,,
+"SIM-001","SIM-001-S02-0063","SCOREA","Score A",6,"Month 6","2025-11-03",49.9,,
+"SIM-001","SIM-001-S01-0112","SCOREA","Score A",0,"Baseline","2025-05-05",44.1,,"Y"
+"SIM-001","SIM-001-S01-0112","SCOREA","Score A",3,"Month 3","2025-07-31",38.2,,
+"SIM-001","SIM-001-S01-0112","SCOREA","Score A",6,"Month 6","2025-11-08",47.8,,
+"SIM-001","SIM-001-S01-0113","SCOREA","Score A",0,"Baseline","2025-05-05",50.3,,"Y"
+"SIM-001","SIM-001-S01-0113","SCOREA","Score A",3,"Month 3","2025-07-25",50.2,,
+"SIM-001","SIM-001-S01-0113","SCOREA","Score A",6,"Month 6","2025-11-11",53.5,,
+"SIM-001","SIM-001-S01-0114","SCOREA","Score A",0,"Baseline","2025-05-05",53.4,,"Y"
+"SIM-001","SIM-001-S01-0114","SCOREA","Score A",3,"Month 3","2025-08-03",49.9,,
+"SIM-001","SIM-001-S01-0115","SCOREA","Score A",0,"Baseline","2025-05-06",57.1,,"Y"
+"SIM-001","SIM-001-S01-0115","SCOREA","Score A",3,"Month 3","2025-08-07",64.5,,
+"SIM-001","SIM-001-S01-0115","SCOREA","Score A",6,"Month 6","2025-10-31",58.8,,
+"SIM-001","SIM-001-S01-0116","SCOREA","Score A",0,"Baseline","2025-05-06",59.6,,"Y"
+"SIM-001","SIM-001-S01-0116","SCOREA","Score A",3,"Month 3","2025-07-28",61.2,,
+"SIM-001","SIM-001-S01-0116","SCOREA","Score A",6,"Month 6","2025-11-10",61.2,,
+"SIM-001","SIM-001-S02-0064","SCOREA","Score A",0,"Baseline","2025-05-06",53.9,,"Y"
+"SIM-001","SIM-001-S02-0064","SCOREA","Score A",3,"Month 3","2025-08-18",60.7,,
+"SIM-001","SIM-001-S02-0064","SCOREA","Score A",6,"Month 6","2025-11-05",53.4,,
+"SIM-001","SIM-001-S03-0026","SCOREA","Score A",0,"Baseline","2025-05-06",56.7,,"Y"
+"SIM-001","SIM-001-S03-0026","SCOREA","Score A",3,"Month 3","2025-08-05",54.1,,
+"SIM-001","SIM-001-S03-0026","SCOREA","Score A",6,"Month 6","2025-11-11",56.1,,
+"SIM-001","SIM-001-S03-0027","SCOREA","Score A",0,"Baseline","2025-05-06",56.8,,"Y"
+"SIM-001","SIM-001-S03-0027","SCOREA","Score A",3,"Month 3","2025-08-13",62,,
+"SIM-001","SIM-001-S01-0117","SCOREA","Score A",0,"Baseline","2025-05-07",41.9,,"Y"
+"SIM-001","SIM-001-S01-0117","SCOREA","Score A",3,"Month 3","2025-07-28",52.9,,
+"SIM-001","SIM-001-S01-0117","SCOREA","Score A",6,"Month 6","2025-11-09",47.2,,
+"SIM-001","SIM-001-S01-0118","SCOREA","Score A",0,"Baseline","2025-05-07",56.3,,"Y"
+"SIM-001","SIM-001-S01-0118","SCOREA","Score A",3,"Month 3","2025-08-12",54.3,,
+"SIM-001","SIM-001-S01-0118","SCOREA","Score A",6,"Month 6","2025-11-08",62.2,,
+"SIM-001","SIM-001-S01-0119","SCOREA","Score A",0,"Baseline","2025-05-08",60.5,,"Y"
+"SIM-001","SIM-001-S01-0119","SCOREA","Score A",3,"Month 3","2025-08-10",63.8,,
+"SIM-001","SIM-001-S01-0119","SCOREA","Score A",6,"Month 6","2025-11-08",59.5,,
+"SIM-001","SIM-001-S01-0120","SCOREA","Score A",0,"Baseline","2025-05-08",66.2,,"Y"
+"SIM-001","SIM-001-S01-0120","SCOREA","Score A",3,"Month 3","2025-08-07",70.9,,
+"SIM-001","SIM-001-S01-0120","SCOREA","Score A",6,"Month 6","2025-11-03",80.1,,
+"SIM-001","SIM-001-S03-0028","SCOREA","Score A",0,"Baseline","2025-05-08",44.1,,"Y"
+"SIM-001","SIM-001-S03-0028","SCOREA","Score A",3,"Month 3","2025-08-07",37.3,,
+"SIM-001","SIM-001-S03-0028","SCOREA","Score A",6,"Month 6","2025-11-09",45.5,,
+"SIM-001","SIM-001-S01-0121","SCOREA","Score A",0,"Baseline","2025-05-09",63.1,,"Y"
+"SIM-001","SIM-001-S01-0121","SCOREA","Score A",3,"Month 3","2025-08-04",63.7,,
+"SIM-001","SIM-001-S01-0121","SCOREA","Score A",6,"Month 6","2025-11-02",63.5,,
+"SIM-001","SIM-001-S03-0029","SCOREA","Score A",0,"Baseline","2025-05-09",53.1,,"Y"
+"SIM-001","SIM-001-S03-0029","SCOREA","Score A",3,"Month 3","2025-08-10",41,,
+"SIM-001","SIM-001-S03-0029","SCOREA","Score A",6,"Month 6","2025-11-12",49.8,,
+"SIM-001","SIM-001-S01-0122","SCOREA","Score A",0,"Baseline","2025-05-10",49.3,,"Y"
+"SIM-001","SIM-001-S01-0123","SCOREA","Score A",0,"Baseline","2025-05-10",50.7,,"Y"
+"SIM-001","SIM-001-S01-0123","SCOREA","Score A",3,"Month 3","2025-08-08",54.7,,
+"SIM-001","SIM-001-S01-0123","SCOREA","Score A",6,"Month 6","2025-11-08",50.9,,
+"SIM-001","SIM-001-S01-0124","SCOREA","Score A",0,"Baseline","2025-05-10",48.2,,"Y"
+"SIM-001","SIM-001-S01-0124","SCOREA","Score A",3,"Month 3","2025-08-08",49.3,,
+"SIM-001","SIM-001-S01-0124","SCOREA","Score A",6,"Month 6","2025-11-05",55.9,,
+"SIM-001","SIM-001-S02-0065","SCOREA","Score A",0,"Baseline","2025-05-10",46.5,,"Y"
+"SIM-001","SIM-001-S02-0065","SCOREA","Score A",3,"Month 3","2025-08-20",56.4,,
+"SIM-001","SIM-001-S02-0065","SCOREA","Score A",6,"Month 6","2025-10-31",43.7,,
+"SIM-001","SIM-001-S01-0125","SCOREA","Score A",0,"Baseline","2025-05-12",64.3,,"Y"
+"SIM-001","SIM-001-S01-0125","SCOREA","Score A",3,"Month 3","2025-08-05",61,,
+"SIM-001","SIM-001-S01-0126","SCOREA","Score A",0,"Baseline","2025-05-12",57.7,,"Y"
+"SIM-001","SIM-001-S01-0126","SCOREA","Score A",3,"Month 3","2025-08-16",55.4,,
+"SIM-001","SIM-001-S01-0126","SCOREA","Score A",6,"Month 6","2025-11-15",50.7,,
+"SIM-001","SIM-001-S01-0127","SCOREA","Score A",0,"Baseline","2025-05-12",56.5,,"Y"
+"SIM-001","SIM-001-S01-0127","SCOREA","Score A",3,"Month 3","2025-08-11",64.3,,
+"SIM-001","SIM-001-S01-0127","SCOREA","Score A",6,"Month 6","2025-11-13",56,,
+"SIM-001","SIM-001-S01-0128","SCOREA","Score A",0,"Baseline","2025-05-12",31.8,,"Y"
+"SIM-001","SIM-001-S01-0128","SCOREA","Score A",3,"Month 3","2025-08-18",32.6,,
+"SIM-001","SIM-001-S01-0128","SCOREA","Score A",6,"Month 6","2025-11-01",41.4,,
+"SIM-001","SIM-001-S02-0066","SCOREA","Score A",0,"Baseline","2025-05-12",30.8,,"Y"
+"SIM-001","SIM-001-S02-0066","SCOREA","Score A",3,"Month 3","2025-08-17",33.4,,
+"SIM-001","SIM-001-S02-0066","SCOREA","Score A",6,"Month 6","2025-11-04",37.3,,
+"SIM-001","SIM-001-S01-0129","SCOREA","Score A",0,"Baseline","2025-05-13",48.6,,"Y"
+"SIM-001","SIM-001-S01-0129","SCOREA","Score A",3,"Month 3","2025-08-15",55.8,,
+"SIM-001","SIM-001-S01-0129","SCOREA","Score A",6,"Month 6","2025-11-13",46.9,,
+"SIM-001","SIM-001-S02-0067","SCOREA","Score A",0,"Baseline","2025-05-13",35.4,,"Y"
+"SIM-001","SIM-001-S02-0067","SCOREA","Score A",3,"Month 3","2025-08-13",43.7,,
+"SIM-001","SIM-001-S02-0067","SCOREA","Score A",6,"Month 6","2025-11-09",29,,
+"SIM-001","SIM-001-S02-0068","SCOREA","Score A",0,"Baseline","2025-05-13",55.7,,"Y"
+"SIM-001","SIM-001-S02-0068","SCOREA","Score A",3,"Month 3","2025-08-10",55.3,,
+"SIM-001","SIM-001-S02-0068","SCOREA","Score A",6,"Month 6","2025-11-04",47.8,,
+"SIM-001","SIM-001-S02-0069","SCOREA","Score A",0,"Baseline","2025-05-13",48.4,,"Y"
+"SIM-001","SIM-001-S02-0069","SCOREA","Score A",3,"Month 3","2025-08-12",47.7,,
+"SIM-001","SIM-001-S02-0069","SCOREA","Score A",6,"Month 6","2025-11-18",48.2,,
+"SIM-001","SIM-001-S02-0070","SCOREA","Score A",0,"Baseline","2025-05-13",65.6,,"Y"
+"SIM-001","SIM-001-S02-0071","SCOREA","Score A",0,"Baseline","2025-05-16",60.2,,"Y"
+"SIM-001","SIM-001-S02-0071","SCOREA","Score A",3,"Month 3","2025-08-10",57.7,,
+"SIM-001","SIM-001-S02-0071","SCOREA","Score A",6,"Month 6","2025-11-15",50.5,,
+"SIM-001","SIM-001-S02-0072","SCOREA","Score A",0,"Baseline","2025-05-16",55.1,,"Y"
+"SIM-001","SIM-001-S02-0072","SCOREA","Score A",3,"Month 3","2025-08-20",50.4,,
+"SIM-001","SIM-001-S02-0072","SCOREA","Score A",6,"Month 6","2025-11-14",48.5,,
+"SIM-001","SIM-001-S02-0073","SCOREA","Score A",0,"Baseline","2025-05-16",58.2,,"Y"
+"SIM-001","SIM-001-S02-0073","SCOREA","Score A",3,"Month 3","2025-08-22",56.9,,
+"SIM-001","SIM-001-S01-0130","SCOREA","Score A",0,"Baseline","2025-05-18",64.1,,"Y"
+"SIM-001","SIM-001-S01-0130","SCOREA","Score A",3,"Month 3","2025-08-21",64.8,,
+"SIM-001","SIM-001-S01-0130","SCOREA","Score A",6,"Month 6","2025-11-19",67.6,,
+"SIM-001","SIM-001-S03-0030","SCOREA","Score A",0,"Baseline","2025-05-18",56.5,,"Y"
+"SIM-001","SIM-001-S03-0030","SCOREA","Score A",3,"Month 3","2025-08-11",56.6,,
+"SIM-001","SIM-001-S03-0030","SCOREA","Score A",6,"Month 6","2025-11-14",60.1,,
+"SIM-001","SIM-001-S03-0031","SCOREA","Score A",0,"Baseline","2025-05-18",49.2,,"Y"
+"SIM-001","SIM-001-S03-0031","SCOREA","Score A",3,"Month 3","2025-08-17",60.4,,
+"SIM-001","SIM-001-S03-0031","SCOREA","Score A",6,"Month 6","2025-11-06",43.3,,
+"SIM-001","SIM-001-S01-0131","SCOREA","Score A",0,"Baseline","2025-05-19",56.1,,"Y"
+"SIM-001","SIM-001-S01-0131","SCOREA","Score A",3,"Month 3","2025-08-14",50.5,,
+"SIM-001","SIM-001-S01-0131","SCOREA","Score A",6,"Month 6","2025-11-13",60.1,,
+"SIM-001","SIM-001-S01-0132","SCOREA","Score A",0,"Baseline","2025-05-19",60.7,,"Y"
+"SIM-001","SIM-001-S01-0132","SCOREA","Score A",6,"Month 6","2025-11-14",64,,
+"SIM-001","SIM-001-S02-0074","SCOREA","Score A",0,"Baseline","2025-05-19",35,,"Y"
+"SIM-001","SIM-001-S02-0074","SCOREA","Score A",3,"Month 3","2025-08-06",31.5,,
+"SIM-001","SIM-001-S02-0074","SCOREA","Score A",6,"Month 6","2025-11-21",40.7,,
+"SIM-001","SIM-001-S02-0075","SCOREA","Score A",0,"Baseline","2025-05-19",39.5,,"Y"
+"SIM-001","SIM-001-S02-0075","SCOREA","Score A",3,"Month 3","2025-08-21",41.7,,
+"SIM-001","SIM-001-S02-0075","SCOREA","Score A",6,"Month 6","2025-11-16",41.7,,
+"SIM-001","SIM-001-S01-0133","SCOREA","Score A",0,"Baseline","2025-05-20",51.3,,"Y"
+"SIM-001","SIM-001-S01-0133","SCOREA","Score A",3,"Month 3","2025-08-18",66.7,,
+"SIM-001","SIM-001-S01-0133","SCOREA","Score A",6,"Month 6","2025-11-21",57.2,,
+"SIM-001","SIM-001-S02-0076","SCOREA","Score A",0,"Baseline","2025-05-20",36.3,,"Y"
+"SIM-001","SIM-001-S02-0076","SCOREA","Score A",3,"Month 3","2025-08-18",36.4,,
+"SIM-001","SIM-001-S02-0076","SCOREA","Score A",6,"Month 6","2025-11-19",33.8,,
+"SIM-001","SIM-001-S03-0032","SCOREA","Score A",0,"Baseline","2025-05-20",60.9,,"Y"
+"SIM-001","SIM-001-S03-0032","SCOREA","Score A",6,"Month 6","2025-11-13",52.4,,
+"SIM-001","SIM-001-S03-0033","SCOREA","Score A",0,"Baseline","2025-05-20",71.7,,"Y"
+"SIM-001","SIM-001-S03-0033","SCOREA","Score A",3,"Month 3","2025-08-13",75.7,,
+"SIM-001","SIM-001-S03-0033","SCOREA","Score A",6,"Month 6","2025-11-20",65.3,,
+"SIM-001","SIM-001-S04-0001","SCOREA","Score A",0,"Baseline","2025-05-20",54.4,,"Y"
+"SIM-001","SIM-001-S02-0077","SCOREA","Score A",0,"Baseline","2025-05-21",48.9,,"Y"
+"SIM-001","SIM-001-S02-0077","SCOREA","Score A",3,"Month 3","2025-08-15",55,,
+"SIM-001","SIM-001-S02-0077","SCOREA","Score A",6,"Month 6","2025-11-15",53.4,,
+"SIM-001","SIM-001-S03-0034","SCOREA","Score A",0,"Baseline","2025-05-21",35.2,,"Y"
+"SIM-001","SIM-001-S03-0034","SCOREA","Score A",3,"Month 3","2025-08-23",27.2,,
+"SIM-001","SIM-001-S03-0034","SCOREA","Score A",6,"Month 6","2025-11-15",37.3,,
+"SIM-001","SIM-001-S01-0134","SCOREA","Score A",0,"Baseline","2025-05-22",61.4,,"Y"
+"SIM-001","SIM-001-S01-0134","SCOREA","Score A",3,"Month 3","2025-08-26",58.9,,
+"SIM-001","SIM-001-S02-0078","SCOREA","Score A",0,"Baseline","2025-05-22",55.6,,"Y"
+"SIM-001","SIM-001-S02-0078","SCOREA","Score A",3,"Month 3","2025-08-25",48.1,,
+"SIM-001","SIM-001-S02-0078","SCOREA","Score A",6,"Month 6","2025-11-11",53.5,,
+"SIM-001","SIM-001-S02-0079","SCOREA","Score A",0,"Baseline","2025-05-22",54.8,,"Y"
+"SIM-001","SIM-001-S02-0079","SCOREA","Score A",3,"Month 3","2025-08-25",55.4,,
+"SIM-001","SIM-001-S01-0135","SCOREA","Score A",0,"Baseline","2025-05-24",51.1,,"Y"
+"SIM-001","SIM-001-S01-0135","SCOREA","Score A",3,"Month 3","2025-08-30",50.9,,
+"SIM-001","SIM-001-S01-0135","SCOREA","Score A",6,"Month 6","2025-11-25",51.2,,
+"SIM-001","SIM-001-S01-0136","SCOREA","Score A",0,"Baseline","2025-05-24",45,,"Y"
+"SIM-001","SIM-001-S01-0136","SCOREA","Score A",3,"Month 3","2025-08-22",44,,
+"SIM-001","SIM-001-S01-0136","SCOREA","Score A",6,"Month 6","2025-11-22",53.1,,
+"SIM-001","SIM-001-S01-0137","SCOREA","Score A",0,"Baseline","2025-05-25",55.9,,"Y"
+"SIM-001","SIM-001-S01-0137","SCOREA","Score A",3,"Month 3","2025-08-21",49.4,,
+"SIM-001","SIM-001-S01-0137","SCOREA","Score A",6,"Month 6","2025-11-24",54.8,,
+"SIM-001","SIM-001-S02-0080","SCOREA","Score A",0,"Baseline","2025-05-25",38.2,,"Y"
+"SIM-001","SIM-001-S02-0080","SCOREA","Score A",3,"Month 3","2025-08-21",30.9,,
+"SIM-001","SIM-001-S02-0080","SCOREA","Score A",6,"Month 6","2025-11-20",30.4,,
+"SIM-001","SIM-001-S02-0081","SCOREA","Score A",0,"Baseline","2025-05-25",31.2,,"Y"
+"SIM-001","SIM-001-S02-0081","SCOREA","Score A",6,"Month 6","2025-11-20",36.5,,
+"SIM-001","SIM-001-S01-0138","SCOREA","Score A",0,"Baseline","2025-05-26",43.4,,"Y"
+"SIM-001","SIM-001-S02-0082","SCOREA","Score A",0,"Baseline","2025-05-26",40.2,,"Y"
+"SIM-001","SIM-001-S02-0082","SCOREA","Score A",3,"Month 3","2025-08-16",41.8,,
+"SIM-001","SIM-001-S02-0082","SCOREA","Score A",6,"Month 6","2025-11-22",42.9,,
+"SIM-001","SIM-001-S04-0002","SCOREA","Score A",0,"Baseline","2025-05-26",30.5,,"Y"
+"SIM-001","SIM-001-S04-0002","SCOREA","Score A",3,"Month 3","2025-08-29",28.7,,
+"SIM-001","SIM-001-S04-0002","SCOREA","Score A",6,"Month 6","2025-11-26",43.6,,
+"SIM-001","SIM-001-S01-0139","SCOREA","Score A",0,"Baseline","2025-05-27",60.6,,"Y"
+"SIM-001","SIM-001-S01-0139","SCOREA","Score A",3,"Month 3","2025-08-23",63.4,,
+"SIM-001","SIM-001-S01-0139","SCOREA","Score A",6,"Month 6","2025-11-25",65.2,,
+"SIM-001","SIM-001-S02-0083","SCOREA","Score A",0,"Baseline","2025-05-27",45.2,,"Y"
+"SIM-001","SIM-001-S02-0083","SCOREA","Score A",3,"Month 3","2025-08-24",47.6,,
+"SIM-001","SIM-001-S02-0083","SCOREA","Score A",6,"Month 6","2025-11-26",49.6,,
+"SIM-001","SIM-001-S03-0035","SCOREA","Score A",0,"Baseline","2025-05-27",58.5,,"Y"
+"SIM-001","SIM-001-S03-0035","SCOREA","Score A",3,"Month 3","2025-09-06",49.7,,
+"SIM-001","SIM-001-S03-0035","SCOREA","Score A",6,"Month 6","2025-12-03",56.9,,
+"SIM-001","SIM-001-S03-0036","SCOREA","Score A",0,"Baseline","2025-05-27",67.7,,"Y"
+"SIM-001","SIM-001-S03-0036","SCOREA","Score A",6,"Month 6","2025-11-27",74.4,,
+"SIM-001","SIM-001-S04-0003","SCOREA","Score A",0,"Baseline","2025-05-27",42.1,,"Y"
+"SIM-001","SIM-001-S04-0003","SCOREA","Score A",3,"Month 3","2025-08-24",38.6,,
+"SIM-001","SIM-001-S04-0003","SCOREA","Score A",6,"Month 6","2025-12-01",37.8,,
+"SIM-001","SIM-001-S01-0140","SCOREA","Score A",0,"Baseline","2025-05-28",26.3,,"Y"
+"SIM-001","SIM-001-S01-0140","SCOREA","Score A",3,"Month 3","2025-09-04",32,,
+"SIM-001","SIM-001-S01-0140","SCOREA","Score A",6,"Month 6","2025-11-15",23.7,,
+"SIM-001","SIM-001-S01-0141","SCOREA","Score A",0,"Baseline","2025-05-28",57.5,,"Y"
+"SIM-001","SIM-001-S01-0141","SCOREA","Score A",6,"Month 6","2025-11-27",49.5,,
+"SIM-001","SIM-001-S02-0084","SCOREA","Score A",0,"Baseline","2025-05-28",55.3,,"Y"
+"SIM-001","SIM-001-S02-0084","SCOREA","Score A",3,"Month 3","2025-08-26",60,,
+"SIM-001","SIM-001-S02-0084","SCOREA","Score A",6,"Month 6","2025-11-24",57.5,,
+"SIM-001","SIM-001-S04-0004","SCOREA","Score A",0,"Baseline","2025-05-28",42.4,,"Y"
+"SIM-001","SIM-001-S04-0004","SCOREA","Score A",3,"Month 3","2025-08-25",44.3,,
+"SIM-001","SIM-001-S04-0004","SCOREA","Score A",6,"Month 6","2025-11-28",46.5,,
+"SIM-001","SIM-001-S04-0005","SCOREA","Score A",0,"Baseline","2025-05-28",46.2,,"Y"
+"SIM-001","SIM-001-S04-0005","SCOREA","Score A",3,"Month 3","2025-09-01",44.1,,
+"SIM-001","SIM-001-S03-0037","SCOREA","Score A",0,"Baseline","2025-05-29",39.2,,"Y"
+"SIM-001","SIM-001-S03-0037","SCOREA","Score A",3,"Month 3","2025-08-26",35.7,,
+"SIM-001","SIM-001-S03-0037","SCOREA","Score A",6,"Month 6","2025-11-27",52.1,,
+"SIM-001","SIM-001-S01-0142","SCOREA","Score A",0,"Baseline","2025-05-30",47.1,,"Y"
+"SIM-001","SIM-001-S01-0142","SCOREA","Score A",3,"Month 3","2025-08-19",41.9,,
+"SIM-001","SIM-001-S01-0142","SCOREA","Score A",6,"Month 6","2025-11-20",44.8,,
+"SIM-001","SIM-001-S01-0143","SCOREA","Score A",0,"Baseline","2025-05-30",48.4,,"Y"
+"SIM-001","SIM-001-S01-0143","SCOREA","Score A",3,"Month 3","2025-09-08",42.3,,
+"SIM-001","SIM-001-S04-0006","SCOREA","Score A",0,"Baseline","2025-05-30",22.3,,"Y"
+"SIM-001","SIM-001-S04-0006","SCOREA","Score A",3,"Month 3","2025-09-06",21,,
+"SIM-001","SIM-001-S04-0006","SCOREA","Score A",6,"Month 6","2025-11-30",32,,
+"SIM-001","SIM-001-S01-0144","SCOREA","Score A",0,"Baseline","2025-06-01",58.7,,"Y"
+"SIM-001","SIM-001-S01-0144","SCOREA","Score A",3,"Month 3","2025-08-27",61.5,,
+"SIM-001","SIM-001-S01-0144","SCOREA","Score A",6,"Month 6","2025-11-25",57.7,,
+"SIM-001","SIM-001-S02-0085","SCOREA","Score A",0,"Baseline","2025-06-01",37.2,,"Y"
+"SIM-001","SIM-001-S02-0085","SCOREA","Score A",3,"Month 3","2025-09-06",40.8,,
+"SIM-001","SIM-001-S02-0085","SCOREA","Score A",6,"Month 6","2025-12-07",41.5,,
+"SIM-001","SIM-001-S03-0038","SCOREA","Score A",0,"Baseline","2025-06-01",54.1,,"Y"
+"SIM-001","SIM-001-S03-0038","SCOREA","Score A",3,"Month 3","2025-08-28",61.7,,
+"SIM-001","SIM-001-S03-0038","SCOREA","Score A",6,"Month 6","2025-11-28",49.1,,
+"SIM-001","SIM-001-S01-0145","SCOREA","Score A",0,"Baseline","2025-06-02",56,,"Y"
+"SIM-001","SIM-001-S01-0145","SCOREA","Score A",3,"Month 3","2025-08-24",48,,
+"SIM-001","SIM-001-S01-0145","SCOREA","Score A",6,"Month 6","2025-12-12",64.5,,
+"SIM-001","SIM-001-S02-0086","SCOREA","Score A",0,"Baseline","2025-06-02",37,,"Y"
+"SIM-001","SIM-001-S02-0086","SCOREA","Score A",3,"Month 3","2025-08-22",35.6,,
+"SIM-001","SIM-001-S02-0086","SCOREA","Score A",6,"Month 6","2025-11-28",30.8,,
+"SIM-001","SIM-001-S02-0087","SCOREA","Score A",0,"Baseline","2025-06-02",39.8,,"Y"
+"SIM-001","SIM-001-S02-0087","SCOREA","Score A",3,"Month 3","2025-09-02",37.7,,
+"SIM-001","SIM-001-S02-0087","SCOREA","Score A",6,"Month 6","2025-12-06",34.4,,
+"SIM-001","SIM-001-S01-0146","SCOREA","Score A",0,"Baseline","2025-06-03",56.3,,"Y"
+"SIM-001","SIM-001-S01-0146","SCOREA","Score A",3,"Month 3","2025-09-05",56.6,,
+"SIM-001","SIM-001-S01-0146","SCOREA","Score A",6,"Month 6","2025-11-29",63.2,,
+"SIM-001","SIM-001-S02-0088","SCOREA","Score A",0,"Baseline","2025-06-03",38.3,,"Y"
+"SIM-001","SIM-001-S02-0088","SCOREA","Score A",3,"Month 3","2025-08-22",41.7,,
+"SIM-001","SIM-001-S02-0088","SCOREA","Score A",6,"Month 6","2025-12-04",32,,
+"SIM-001","SIM-001-S02-0089","SCOREA","Score A",0,"Baseline","2025-06-03",32.7,,"Y"
+"SIM-001","SIM-001-S02-0089","SCOREA","Score A",3,"Month 3","2025-08-25",32.7,,
+"SIM-001","SIM-001-S02-0089","SCOREA","Score A",6,"Month 6","2025-12-06",31.3,,
+"SIM-001","SIM-001-S04-0007","SCOREA","Score A",0,"Baseline","2025-06-03",50,,"Y"
+"SIM-001","SIM-001-S04-0007","SCOREA","Score A",3,"Month 3","2025-08-30",54.8,,
+"SIM-001","SIM-001-S04-0007","SCOREA","Score A",6,"Month 6","2025-11-25",48.8,,
+"SIM-001","SIM-001-S04-0008","SCOREA","Score A",0,"Baseline","2025-06-04",50.2,,"Y"
+"SIM-001","SIM-001-S04-0008","SCOREA","Score A",3,"Month 3","2025-09-02",53.7,,
+"SIM-001","SIM-001-S04-0008","SCOREA","Score A",6,"Month 6","2025-12-03",53.7,,
+"SIM-001","SIM-001-S02-0090","SCOREA","Score A",0,"Baseline","2025-06-05",45.3,,"Y"
+"SIM-001","SIM-001-S02-0090","SCOREA","Score A",3,"Month 3","2025-09-03",46.2,,
+"SIM-001","SIM-001-S04-0009","SCOREA","Score A",0,"Baseline","2025-06-05",35.5,,"Y"
+"SIM-001","SIM-001-S04-0009","SCOREA","Score A",3,"Month 3","2025-09-06",32.8,,
+"SIM-001","SIM-001-S04-0009","SCOREA","Score A",6,"Month 6","2025-12-09",35.1,,
+"SIM-001","SIM-001-S01-0147","SCOREA","Score A",0,"Baseline","2025-06-06",82.7,,"Y"
+"SIM-001","SIM-001-S01-0147","SCOREA","Score A",3,"Month 3","2025-09-05",79.9,,
+"SIM-001","SIM-001-S01-0147","SCOREA","Score A",6,"Month 6","2025-12-01",82,,
+"SIM-001","SIM-001-S01-0148","SCOREA","Score A",0,"Baseline","2025-06-06",52.6,,"Y"
+"SIM-001","SIM-001-S01-0148","SCOREA","Score A",3,"Month 3","2025-09-01",56.5,,
+"SIM-001","SIM-001-S01-0148","SCOREA","Score A",6,"Month 6","2025-11-27",55.9,,
+"SIM-001","SIM-001-S02-0091","SCOREA","Score A",0,"Baseline","2025-06-06",69.2,,"Y"
+"SIM-001","SIM-001-S02-0091","SCOREA","Score A",3,"Month 3","2025-09-06",79.7,,
+"SIM-001","SIM-001-S02-0091","SCOREA","Score A",6,"Month 6","2025-12-08",69.2,,
+"SIM-001","SIM-001-S02-0092","SCOREA","Score A",0,"Baseline","2025-06-06",39.8,,"Y"
+"SIM-001","SIM-001-S02-0092","SCOREA","Score A",3,"Month 3","2025-09-09",40.3,,
+"SIM-001","SIM-001-S02-0092","SCOREA","Score A",6,"Month 6","2025-12-02",43.8,,
+"SIM-001","SIM-001-S02-0093","SCOREA","Score A",0,"Baseline","2025-06-06",42.8,,"Y"
+"SIM-001","SIM-001-S02-0093","SCOREA","Score A",3,"Month 3","2025-09-04",53.9,,
+"SIM-001","SIM-001-S02-0093","SCOREA","Score A",6,"Month 6","2025-12-01",35.7,,
+"SIM-001","SIM-001-S04-0010","SCOREA","Score A",0,"Baseline","2025-06-06",48.4,,"Y"
+"SIM-001","SIM-001-S04-0010","SCOREA","Score A",3,"Month 3","2025-09-03",45.7,,
+"SIM-001","SIM-001-S04-0010","SCOREA","Score A",6,"Month 6","2025-12-09",46.9,,
+"SIM-001","SIM-001-S04-0011","SCOREA","Score A",0,"Baseline","2025-06-06",53.6,,"Y"
+"SIM-001","SIM-001-S04-0011","SCOREA","Score A",3,"Month 3","2025-09-12",53.5,,
+"SIM-001","SIM-001-S04-0011","SCOREA","Score A",6,"Month 6","2025-12-07",56,,
+"SIM-001","SIM-001-S04-0012","SCOREA","Score A",0,"Baseline","2025-06-06",38.2,,"Y"
+"SIM-001","SIM-001-S04-0012","SCOREA","Score A",3,"Month 3","2025-09-03",35.8,,
+"SIM-001","SIM-001-S04-0012","SCOREA","Score A",6,"Month 6","2025-12-02",42.1,,
+"SIM-001","SIM-001-S01-0149","SCOREA","Score A",0,"Baseline","2025-06-07",47.2,,"Y"
+"SIM-001","SIM-001-S01-0149","SCOREA","Score A",3,"Month 3","2025-09-01",50.6,,
+"SIM-001","SIM-001-S02-0094","SCOREA","Score A",0,"Baseline","2025-06-07",68.5,,"Y"
+"SIM-001","SIM-001-S02-0094","SCOREA","Score A",3,"Month 3","2025-09-01",69.1,,
+"SIM-001","SIM-001-S02-0094","SCOREA","Score A",6,"Month 6","2025-12-04",72.1,,
+"SIM-001","SIM-001-S03-0039","SCOREA","Score A",0,"Baseline","2025-06-07",57.3,,"Y"
+"SIM-001","SIM-001-S03-0039","SCOREA","Score A",3,"Month 3","2025-09-04",57,,
+"SIM-001","SIM-001-S03-0039","SCOREA","Score A",6,"Month 6","2025-12-10",55.9,,
+"SIM-001","SIM-001-S01-0150","SCOREA","Score A",0,"Baseline","2025-06-08",53.7,,"Y"
+"SIM-001","SIM-001-S01-0150","SCOREA","Score A",3,"Month 3","2025-09-07",51.4,,
+"SIM-001","SIM-001-S01-0150","SCOREA","Score A",6,"Month 6","2025-12-08",55.8,,
+"SIM-001","SIM-001-S02-0095","SCOREA","Score A",0,"Baseline","2025-06-08",60.9,,"Y"
+"SIM-001","SIM-001-S02-0095","SCOREA","Score A",3,"Month 3","2025-09-15",61.4,,
+"SIM-001","SIM-001-S03-0040","SCOREA","Score A",0,"Baseline","2025-06-08",48.6,,"Y"
+"SIM-001","SIM-001-S03-0040","SCOREA","Score A",3,"Month 3","2025-09-07",56.7,,
+"SIM-001","SIM-001-S03-0040","SCOREA","Score A",6,"Month 6","2025-12-14",55.1,,
+"SIM-001","SIM-001-S01-0151","SCOREA","Score A",0,"Baseline","2025-06-10",45.9,,"Y"
+"SIM-001","SIM-001-S01-0151","SCOREA","Score A",3,"Month 3","2025-09-05",47.5,,
+"SIM-001","SIM-001-S01-0151","SCOREA","Score A",6,"Month 6","2025-12-09",60.3,,
+"SIM-001","SIM-001-S04-0013","SCOREA","Score A",0,"Baseline","2025-06-10",37.4,,"Y"
+"SIM-001","SIM-001-S04-0013","SCOREA","Score A",3,"Month 3","2025-09-06",38.8,,
+"SIM-001","SIM-001-S04-0013","SCOREA","Score A",6,"Month 6","2025-12-12",46.5,,
+"SIM-001","SIM-001-S01-0152","SCOREA","Score A",0,"Baseline","2025-06-11",46.8,,"Y"
+"SIM-001","SIM-001-S01-0152","SCOREA","Score A",3,"Month 3","2025-09-10",38.8,,
+"SIM-001","SIM-001-S01-0152","SCOREA","Score A",6,"Month 6","2025-12-07",45.5,,
+"SIM-001","SIM-001-S01-0153","SCOREA","Score A",0,"Baseline","2025-06-11",53.7,,"Y"
+"SIM-001","SIM-001-S01-0153","SCOREA","Score A",3,"Month 3","2025-09-05",52.8,,
+"SIM-001","SIM-001-S01-0153","SCOREA","Score A",6,"Month 6","2025-12-11",54.9,,
+"SIM-001","SIM-001-S01-0154","SCOREA","Score A",0,"Baseline","2025-06-11",52.6,,"Y"
+"SIM-001","SIM-001-S01-0154","SCOREA","Score A",3,"Month 3","2025-09-10",56.7,,
+"SIM-001","SIM-001-S01-0154","SCOREA","Score A",6,"Month 6","2025-12-11",60,,
+"SIM-001","SIM-001-S03-0041","SCOREA","Score A",0,"Baseline","2025-06-11",38.6,,"Y"
+"SIM-001","SIM-001-S03-0041","SCOREA","Score A",3,"Month 3","2025-09-12",36.4,,
+"SIM-001","SIM-001-S03-0041","SCOREA","Score A",6,"Month 6","2025-12-07",43,,
+"SIM-001","SIM-001-S04-0014","SCOREA","Score A",0,"Baseline","2025-06-11",52.7,,"Y"
+"SIM-001","SIM-001-S04-0014","SCOREA","Score A",3,"Month 3","2025-09-08",52.4,,
+"SIM-001","SIM-001-S04-0014","SCOREA","Score A",6,"Month 6","2025-12-12",62.8,,
+"SIM-001","SIM-001-S01-0155","SCOREA","Score A",0,"Baseline","2025-06-12",34.8,,"Y"
+"SIM-001","SIM-001-S01-0155","SCOREA","Score A",3,"Month 3","2025-09-11",32,,
+"SIM-001","SIM-001-S01-0155","SCOREA","Score A",6,"Month 6","2025-12-07",42.7,,
+"SIM-001","SIM-001-S02-0096","SCOREA","Score A",0,"Baseline","2025-06-12",55.3,,"Y"
+"SIM-001","SIM-001-S02-0096","SCOREA","Score A",3,"Month 3","2025-09-09",57,,
+"SIM-001","SIM-001-S02-0096","SCOREA","Score A",6,"Month 6","2025-12-12",71.3,,
+"SIM-001","SIM-001-S02-0097","SCOREA","Score A",0,"Baseline","2025-06-14",42.3,,"Y"
+"SIM-001","SIM-001-S02-0097","SCOREA","Score A",3,"Month 3","2025-09-16",42.1,,
+"SIM-001","SIM-001-S02-0097","SCOREA","Score A",6,"Month 6","2025-12-13",44.1,,
+"SIM-001","SIM-001-S03-0042","SCOREA","Score A",0,"Baseline","2025-06-14",57.4,,"Y"
+"SIM-001","SIM-001-S03-0042","SCOREA","Score A",3,"Month 3","2025-09-19",63.4,,
+"SIM-001","SIM-001-S03-0042","SCOREA","Score A",6,"Month 6","2025-12-08",70,,
+"SIM-001","SIM-001-S01-0156","SCOREA","Score A",0,"Baseline","2025-06-15",45.2,,"Y"
+"SIM-001","SIM-001-S01-0156","SCOREA","Score A",3,"Month 3","2025-09-17",36.8,,
+"SIM-001","SIM-001-S01-0156","SCOREA","Score A",6,"Month 6","2025-12-15",46.6,,
+"SIM-001","SIM-001-S04-0015","SCOREA","Score A",0,"Baseline","2025-06-15",47.7,,"Y"
+"SIM-001","SIM-001-S04-0015","SCOREA","Score A",3,"Month 3","2025-09-19",50.2,,
+"SIM-001","SIM-001-S04-0015","SCOREA","Score A",6,"Month 6","2025-12-17",51,,
+"SIM-001","SIM-001-S01-0157","SCOREA","Score A",0,"Baseline","2025-06-16",52.6,,"Y"
+"SIM-001","SIM-001-S01-0157","SCOREA","Score A",3,"Month 3","2025-09-11",51.8,,
+"SIM-001","SIM-001-S01-0157","SCOREA","Score A",6,"Month 6","2025-12-15",53.7,,
+"SIM-001","SIM-001-S01-0158","SCOREA","Score A",0,"Baseline","2025-06-16",50.7,,"Y"
+"SIM-001","SIM-001-S01-0158","SCOREA","Score A",3,"Month 3","2025-09-14",49.2,,
+"SIM-001","SIM-001-S01-0158","SCOREA","Score A",6,"Month 6","2025-12-12",51.5,,
+"SIM-001","SIM-001-S01-0159","SCOREA","Score A",0,"Baseline","2025-06-16",50.5,,"Y"
+"SIM-001","SIM-001-S01-0159","SCOREA","Score A",3,"Month 3","2025-09-19",55.6,,
+"SIM-001","SIM-001-S01-0159","SCOREA","Score A",6,"Month 6","2025-12-04",59.6,,
+"SIM-001","SIM-001-S02-0098","SCOREA","Score A",0,"Baseline","2025-06-16",42,,"Y"
+"SIM-001","SIM-001-S02-0098","SCOREA","Score A",3,"Month 3","2025-09-13",40.5,,
+"SIM-001","SIM-001-S02-0098","SCOREA","Score A",6,"Month 6","2025-12-23",57.7,,
+"SIM-001","SIM-001-S04-0016","SCOREA","Score A",0,"Baseline","2025-06-16",53,,"Y"
+"SIM-001","SIM-001-S04-0016","SCOREA","Score A",3,"Month 3","2025-09-19",48.3,,
+"SIM-001","SIM-001-S04-0016","SCOREA","Score A",6,"Month 6","2025-12-07",46.6,,
+"SIM-001","SIM-001-S02-0099","SCOREA","Score A",0,"Baseline","2025-06-17",55.2,,"Y"
+"SIM-001","SIM-001-S02-0099","SCOREA","Score A",3,"Month 3","2025-09-15",61,,
+"SIM-001","SIM-001-S02-0099","SCOREA","Score A",6,"Month 6","2025-12-12",54.2,,
+"SIM-001","SIM-001-S04-0017","SCOREA","Score A",0,"Baseline","2025-06-17",44.1,,"Y"
+"SIM-001","SIM-001-S04-0017","SCOREA","Score A",3,"Month 3","2025-09-14",34.1,,
+"SIM-001","SIM-001-S04-0017","SCOREA","Score A",6,"Month 6","2025-12-18",37.3,,
+"SIM-001","SIM-001-S04-0018","SCOREA","Score A",0,"Baseline","2025-06-17",66.7,,"Y"
+"SIM-001","SIM-001-S04-0018","SCOREA","Score A",3,"Month 3","2025-09-20",68.2,,
+"SIM-001","SIM-001-S04-0018","SCOREA","Score A",6,"Month 6","2025-12-22",73.2,,
+"SIM-001","SIM-001-S01-0160","SCOREA","Score A",0,"Baseline","2025-06-18",50.8,,"Y"
+"SIM-001","SIM-001-S01-0160","SCOREA","Score A",3,"Month 3","2025-09-17",44.1,,
+"SIM-001","SIM-001-S01-0160","SCOREA","Score A",6,"Month 6","2025-12-20",43.6,,
+"SIM-001","SIM-001-S02-0100","SCOREA","Score A",0,"Baseline","2025-06-18",54.6,,"Y"
+"SIM-001","SIM-001-S02-0100","SCOREA","Score A",3,"Month 3","2025-09-17",42.5,,
+"SIM-001","SIM-001-S02-0100","SCOREA","Score A",6,"Month 6","2025-12-13",57.9,,
+"SIM-001","SIM-001-S04-0019","SCOREA","Score A",0,"Baseline","2025-06-18",52.7,,"Y"
+"SIM-001","SIM-001-S01-0161","SCOREA","Score A",0,"Baseline","2025-06-19",58.8,,"Y"
+"SIM-001","SIM-001-S01-0161","SCOREA","Score A",3,"Month 3","2025-09-21",65.4,,
+"SIM-001","SIM-001-S01-0161","SCOREA","Score A",6,"Month 6","2025-12-22",67.3,,
+"SIM-001","SIM-001-S01-0162","SCOREA","Score A",0,"Baseline","2025-06-19",54.5,,"Y"
+"SIM-001","SIM-001-S01-0162","SCOREA","Score A",3,"Month 3","2025-09-14",53,,
+"SIM-001","SIM-001-S01-0162","SCOREA","Score A",6,"Month 6","2025-12-26",58.3,,
+"SIM-001","SIM-001-S04-0020","SCOREA","Score A",0,"Baseline","2025-06-19",32.9,,"Y"
+"SIM-001","SIM-001-S04-0020","SCOREA","Score A",3,"Month 3","2025-09-16",35,,
+"SIM-001","SIM-001-S04-0020","SCOREA","Score A",6,"Month 6","2025-12-18",26.9,,
+"SIM-001","SIM-001-S04-0021","SCOREA","Score A",0,"Baseline","2025-06-19",54.1,,"Y"
+"SIM-001","SIM-001-S04-0021","SCOREA","Score A",3,"Month 3","2025-09-17",62,,
+"SIM-001","SIM-001-S04-0021","SCOREA","Score A",6,"Month 6","2025-12-21",64.1,,
+"SIM-001","SIM-001-S04-0022","SCOREA","Score A",0,"Baseline","2025-06-19",47.1,,"Y"
+"SIM-001","SIM-001-S04-0022","SCOREA","Score A",3,"Month 3","2025-09-18",53.1,,
+"SIM-001","SIM-001-S04-0022","SCOREA","Score A",6,"Month 6","2025-12-21",53.2,,
+"SIM-001","SIM-001-S01-0163","SCOREA","Score A",0,"Baseline","2025-06-20",31,,"Y"
+"SIM-001","SIM-001-S01-0163","SCOREA","Score A",3,"Month 3","2025-09-22",29.3,,
+"SIM-001","SIM-001-S01-0163","SCOREA","Score A",6,"Month 6","2025-12-24",29.2,,
+"SIM-001","SIM-001-S02-0101","SCOREA","Score A",0,"Baseline","2025-06-20",40.4,,"Y"
+"SIM-001","SIM-001-S02-0101","SCOREA","Score A",3,"Month 3","2025-09-22",42.9,,
+"SIM-001","SIM-001-S03-0043","SCOREA","Score A",0,"Baseline","2025-06-20",41.6,,"Y"
+"SIM-001","SIM-001-S03-0043","SCOREA","Score A",3,"Month 3","2025-09-15",38.2,,
+"SIM-001","SIM-001-S03-0043","SCOREA","Score A",6,"Month 6","2025-12-21",46.8,,
+"SIM-001","SIM-001-S02-0102","SCOREA","Score A",0,"Baseline","2025-06-21",47.7,,"Y"
+"SIM-001","SIM-001-S02-0102","SCOREA","Score A",3,"Month 3","2025-09-29",49.1,,
+"SIM-001","SIM-001-S02-0102","SCOREA","Score A",6,"Month 6","2025-12-22",43.6,,
+"SIM-001","SIM-001-S03-0044","SCOREA","Score A",0,"Baseline","2025-06-21",38,,"Y"
+"SIM-001","SIM-001-S03-0044","SCOREA","Score A",3,"Month 3","2025-09-19",32.4,,
+"SIM-001","SIM-001-S03-0044","SCOREA","Score A",6,"Month 6","2025-12-17",34.8,,
+"SIM-001","SIM-001-S04-0023","SCOREA","Score A",0,"Baseline","2025-06-21",30,,"Y"
+"SIM-001","SIM-001-S04-0023","SCOREA","Score A",3,"Month 3","2025-09-22",39.6,,
+"SIM-001","SIM-001-S04-0023","SCOREA","Score A",6,"Month 6","2025-12-24",26.8,,
+"SIM-001","SIM-001-S01-0164","SCOREA","Score A",0,"Baseline","2025-06-22",66,,"Y"
+"SIM-001","SIM-001-S01-0164","SCOREA","Score A",3,"Month 3","2025-09-14",70.4,,
+"SIM-001","SIM-001-S01-0164","SCOREA","Score A",6,"Month 6","2025-12-26",64.5,,
+"SIM-001","SIM-001-S01-0165","SCOREA","Score A",0,"Baseline","2025-06-22",24.8,,"Y"
+"SIM-001","SIM-001-S02-0103","SCOREA","Score A",0,"Baseline","2025-06-22",56.9,,"Y"
+"SIM-001","SIM-001-S02-0103","SCOREA","Score A",3,"Month 3","2025-09-22",64.1,,
+"SIM-001","SIM-001-S04-0024","SCOREA","Score A",0,"Baseline","2025-06-22",54.6,,"Y"
+"SIM-001","SIM-001-S04-0024","SCOREA","Score A",3,"Month 3","2025-09-19",52.1,,
+"SIM-001","SIM-001-S04-0024","SCOREA","Score A",6,"Month 6","2025-12-11",49.7,,
+"SIM-001","SIM-001-S02-0104","SCOREA","Score A",0,"Baseline","2025-06-23",56.7,,"Y"
+"SIM-001","SIM-001-S02-0104","SCOREA","Score A",3,"Month 3","2025-09-26",66.8,,
+"SIM-001","SIM-001-S02-0104","SCOREA","Score A",6,"Month 6","2025-12-20",54.7,,
+"SIM-001","SIM-001-S04-0025","SCOREA","Score A",0,"Baseline","2025-06-23",53.1,,"Y"
+"SIM-001","SIM-001-S04-0025","SCOREA","Score A",3,"Month 3","2025-09-29",52.9,,
+"SIM-001","SIM-001-S04-0025","SCOREA","Score A",6,"Month 6","2025-12-21",52.8,,
+"SIM-001","SIM-001-S04-0026","SCOREA","Score A",0,"Baseline","2025-06-23",32.3,,"Y"
+"SIM-001","SIM-001-S04-0026","SCOREA","Score A",3,"Month 3","2025-09-28",36.6,,
+"SIM-001","SIM-001-S04-0026","SCOREA","Score A",6,"Month 6","2025-12-23",37.9,,
+"SIM-001","SIM-001-S04-0027","SCOREA","Score A",0,"Baseline","2025-06-23",61.2,,"Y"
+"SIM-001","SIM-001-S04-0027","SCOREA","Score A",3,"Month 3","2025-09-28",59.4,,
+"SIM-001","SIM-001-S04-0027","SCOREA","Score A",6,"Month 6","2025-12-23",60.2,,
+"SIM-001","SIM-001-S01-0166","SCOREA","Score A",0,"Baseline","2025-06-24",51.9,,"Y"
+"SIM-001","SIM-001-S01-0166","SCOREA","Score A",3,"Month 3","2025-09-25",55.1,,
+"SIM-001","SIM-001-S01-0166","SCOREA","Score A",6,"Month 6","2025-12-19",55.9,,
+"SIM-001","SIM-001-S01-0167","SCOREA","Score A",0,"Baseline","2025-06-24",53.1,,"Y"
+"SIM-001","SIM-001-S01-0167","SCOREA","Score A",3,"Month 3","2025-09-25",48.7,,
+"SIM-001","SIM-001-S01-0167","SCOREA","Score A",6,"Month 6","2025-12-26",54.5,,
+"SIM-001","SIM-001-S02-0105","SCOREA","Score A",0,"Baseline","2025-06-24",56.5,,"Y"
+"SIM-001","SIM-001-S02-0105","SCOREA","Score A",3,"Month 3","2025-09-24",53.4,,
+"SIM-001","SIM-001-S02-0105","SCOREA","Score A",6,"Month 6","2025-12-11",59.3,,
+"SIM-001","SIM-001-S02-0106","SCOREA","Score A",0,"Baseline","2025-06-24",70.9,,"Y"
+"SIM-001","SIM-001-S02-0106","SCOREA","Score A",3,"Month 3","2025-09-27",80.7,,
+"SIM-001","SIM-001-S02-0106","SCOREA","Score A",6,"Month 6","2025-12-24",74.2,,
+"SIM-001","SIM-001-S04-0028","SCOREA","Score A",0,"Baseline","2025-06-24",49.2,,"Y"
+"SIM-001","SIM-001-S04-0028","SCOREA","Score A",3,"Month 3","2025-09-19",43.8,,
+"SIM-001","SIM-001-S04-0028","SCOREA","Score A",6,"Month 6","2025-12-13",47.8,,
+"SIM-001","SIM-001-S04-0029","SCOREA","Score A",0,"Baseline","2025-06-24",61.5,,"Y"
+"SIM-001","SIM-001-S04-0029","SCOREA","Score A",3,"Month 3","2025-09-27",60.2,,
+"SIM-001","SIM-001-S01-0168","SCOREA","Score A",0,"Baseline","2025-06-25",47.4,,"Y"
+"SIM-001","SIM-001-S01-0168","SCOREA","Score A",3,"Month 3","2025-10-01",40.6,,
+"SIM-001","SIM-001-S01-0168","SCOREA","Score A",6,"Month 6","2025-12-26",46.9,,
+"SIM-001","SIM-001-S01-0169","SCOREA","Score A",0,"Baseline","2025-06-25",60.5,,"Y"
+"SIM-001","SIM-001-S01-0169","SCOREA","Score A",3,"Month 3","2025-09-25",57.1,,
+"SIM-001","SIM-001-S01-0169","SCOREA","Score A",6,"Month 6","2025-12-20",66.4,,
+"SIM-001","SIM-001-S01-0170","SCOREA","Score A",0,"Baseline","2025-06-25",61.4,,"Y"
+"SIM-001","SIM-001-S01-0170","SCOREA","Score A",3,"Month 3","2025-09-23",54.9,,
+"SIM-001","SIM-001-S01-0170","SCOREA","Score A",6,"Month 6","2025-12-21",69.3,,
+"SIM-001","SIM-001-S01-0171","SCOREA","Score A",0,"Baseline","2025-06-25",44.3,,"Y"
+"SIM-001","SIM-001-S01-0171","SCOREA","Score A",3,"Month 3","2025-09-23",41.1,,
+"SIM-001","SIM-001-S01-0171","SCOREA","Score A",6,"Month 6","2025-12-26",44.7,,
+"SIM-001","SIM-001-S02-0107","SCOREA","Score A",0,"Baseline","2025-06-25",67.8,,"Y"
+"SIM-001","SIM-001-S02-0107","SCOREA","Score A",3,"Month 3","2025-09-25",73,,
+"SIM-001","SIM-001-S02-0107","SCOREA","Score A",6,"Month 6","2025-12-28",76.9,,
+"SIM-001","SIM-001-S02-0108","SCOREA","Score A",0,"Baseline","2025-06-25",53.1,,"Y"
+"SIM-001","SIM-001-S02-0108","SCOREA","Score A",3,"Month 3","2025-09-27",53,,
+"SIM-001","SIM-001-S02-0108","SCOREA","Score A",6,"Month 6","2025-12-23",61.1,,
+"SIM-001","SIM-001-S03-0045","SCOREA","Score A",0,"Baseline","2025-06-25",46.2,,"Y"
+"SIM-001","SIM-001-S03-0045","SCOREA","Score A",3,"Month 3","2025-09-26",48.7,,
+"SIM-001","SIM-001-S03-0045","SCOREA","Score A",6,"Month 6","2025-12-26",44.3,,
+"SIM-001","SIM-001-S01-0172","SCOREA","Score A",0,"Baseline","2025-06-26",50.1,,"Y"
+"SIM-001","SIM-001-S01-0172","SCOREA","Score A",3,"Month 3","2025-09-26",53,,
+"SIM-001","SIM-001-S02-0109","SCOREA","Score A",0,"Baseline","2025-06-26",43.6,,"Y"
+"SIM-001","SIM-001-S02-0109","SCOREA","Score A",3,"Month 3","2025-09-27",45.9,,
+"SIM-001","SIM-001-S02-0109","SCOREA","Score A",6,"Month 6","2025-12-29",42.9,,
+"SIM-001","SIM-001-S01-0173","SCOREA","Score A",0,"Baseline","2025-06-27",41.7,,"Y"
+"SIM-001","SIM-001-S01-0173","SCOREA","Score A",3,"Month 3","2025-09-23",33.4,,
+"SIM-001","SIM-001-S01-0173","SCOREA","Score A",6,"Month 6","2026-01-01",46,,
+"SIM-001","SIM-001-S02-0110","SCOREA","Score A",0,"Baseline","2025-06-27",61.4,,"Y"
+"SIM-001","SIM-001-S04-0030","SCOREA","Score A",0,"Baseline","2025-06-27",43.9,,"Y"
+"SIM-001","SIM-001-S04-0030","SCOREA","Score A",3,"Month 3","2025-09-15",37.7,,
+"SIM-001","SIM-001-S04-0030","SCOREA","Score A",6,"Month 6","2025-12-22",39.9,,
+"SIM-001","SIM-001-S04-0031","SCOREA","Score A",0,"Baseline","2025-06-27",34.4,,"Y"
+"SIM-001","SIM-001-S04-0031","SCOREA","Score A",3,"Month 3","2025-09-20",27.5,,
+"SIM-001","SIM-001-S04-0031","SCOREA","Score A",6,"Month 6","2025-12-28",24,,
+"SIM-001","SIM-001-S04-0032","SCOREA","Score A",0,"Baseline","2025-06-27",62.5,,"Y"
+"SIM-001","SIM-001-S04-0032","SCOREA","Score A",3,"Month 3","2025-10-08",65.6,,
+"SIM-001","SIM-001-S04-0032","SCOREA","Score A",6,"Month 6","2025-12-26",58.3,,
+"SIM-001","SIM-001-S04-0033","SCOREA","Score A",0,"Baseline","2025-06-27",52.9,,"Y"
+"SIM-001","SIM-001-S04-0033","SCOREA","Score A",3,"Month 3","2025-09-25",58.9,,
+"SIM-001","SIM-001-S04-0033","SCOREA","Score A",6,"Month 6","2025-12-23",68,,
+"SIM-001","SIM-001-S01-0174","SCOREA","Score A",0,"Baseline","2025-06-28",61,,"Y"
+"SIM-001","SIM-001-S01-0174","SCOREA","Score A",3,"Month 3","2025-09-23",66.2,,
+"SIM-001","SIM-001-S01-0174","SCOREA","Score A",6,"Month 6","2025-12-30",64.7,,
+"SIM-001","SIM-001-S02-0111","SCOREA","Score A",0,"Baseline","2025-06-28",34.4,,"Y"
+"SIM-001","SIM-001-S02-0111","SCOREA","Score A",3,"Month 3","2025-09-19",35.3,,
+"SIM-001","SIM-001-S02-0111","SCOREA","Score A",6,"Month 6","2025-12-28",31.1,,
+"SIM-001","SIM-001-S02-0112","SCOREA","Score A",0,"Baseline","2025-06-28",51.6,,"Y"
+"SIM-001","SIM-001-S02-0112","SCOREA","Score A",3,"Month 3","2025-09-21",54.8,,
+"SIM-001","SIM-001-S02-0112","SCOREA","Score A",6,"Month 6","2025-12-31",52.6,,
+"SIM-001","SIM-001-S03-0046","SCOREA","Score A",0,"Baseline","2025-06-28",37.2,,"Y"
+"SIM-001","SIM-001-S03-0046","SCOREA","Score A",3,"Month 3","2025-10-03",38.9,,
+"SIM-001","SIM-001-S03-0046","SCOREA","Score A",6,"Month 6","2026-01-02",44.3,,
+"SIM-001","SIM-001-S04-0034","SCOREA","Score A",0,"Baseline","2025-06-28",48.3,,"Y"
+"SIM-001","SIM-001-S04-0034","SCOREA","Score A",3,"Month 3","2025-10-08",52.3,,
+"SIM-001","SIM-001-S04-0034","SCOREA","Score A",6,"Month 6","2025-12-25",49.6,,
+"SIM-001","SIM-001-S01-0175","SCOREA","Score A",0,"Baseline","2025-06-29",41,,"Y"
+"SIM-001","SIM-001-S01-0175","SCOREA","Score A",3,"Month 3","2025-10-04",36.2,,
+"SIM-001","SIM-001-S01-0175","SCOREA","Score A",6,"Month 6","2025-12-26",32.3,,
+"SIM-001","SIM-001-S01-0176","SCOREA","Score A",0,"Baseline","2025-06-29",49.2,,"Y"
+"SIM-001","SIM-001-S01-0176","SCOREA","Score A",3,"Month 3","2025-09-26",55.3,,
+"SIM-001","SIM-001-S01-0176","SCOREA","Score A",6,"Month 6","2025-12-27",55.4,,
+"SIM-001","SIM-001-S01-0177","SCOREA","Score A",0,"Baseline","2025-06-29",35.3,,"Y"
+"SIM-001","SIM-001-S01-0177","SCOREA","Score A",3,"Month 3","2025-09-29",40.7,,
+"SIM-001","SIM-001-S01-0177","SCOREA","Score A",6,"Month 6","2025-12-26",40.7,,
+"SIM-001","SIM-001-S02-0113","SCOREA","Score A",0,"Baseline","2025-06-29",48,,"Y"
+"SIM-001","SIM-001-S02-0113","SCOREA","Score A",3,"Month 3","2025-09-26",42.4,,
+"SIM-001","SIM-001-S02-0113","SCOREA","Score A",6,"Month 6","2026-01-05",48.6,,
+"SIM-001","SIM-001-S03-0047","SCOREA","Score A",0,"Baseline","2025-06-29",58.6,,"Y"
+"SIM-001","SIM-001-S03-0047","SCOREA","Score A",3,"Month 3","2025-09-26",64.4,,
+"SIM-001","SIM-001-S03-0047","SCOREA","Score A",6,"Month 6","2026-01-02",74.9,,
+"SIM-001","SIM-001-S04-0035","SCOREA","Score A",0,"Baseline","2025-06-29",57.2,,"Y"
+"SIM-001","SIM-001-S04-0035","SCOREA","Score A",3,"Month 3","2025-10-05",61.1,,
+"SIM-001","SIM-001-S04-0035","SCOREA","Score A",6,"Month 6","2025-12-29",57.1,,
+"SIM-001","SIM-001-S01-0178","SCOREA","Score A",0,"Baseline","2025-06-30",53.8,,"Y"
+"SIM-001","SIM-001-S01-0178","SCOREA","Score A",3,"Month 3","2025-09-24",63.4,,
+"SIM-001","SIM-001-S01-0178","SCOREA","Score A",6,"Month 6","2025-12-25",60.4,,
+"SIM-001","SIM-001-S04-0036","SCOREA","Score A",0,"Baseline","2025-06-30",30.4,,"Y"
+"SIM-001","SIM-001-S04-0036","SCOREA","Score A",3,"Month 3","2025-09-25",41.6,,
+"SIM-001","SIM-001-S04-0036","SCOREA","Score A",6,"Month 6","2025-12-28",29.9,,
+"SIM-001","SIM-001-S01-0179","SCOREA","Score A",0,"Baseline","2025-07-01",61,,"Y"
+"SIM-001","SIM-001-S01-0179","SCOREA","Score A",3,"Month 3","2025-10-02",70.3,,
+"SIM-001","SIM-001-S01-0179","SCOREA","Score A",6,"Month 6","2026-01-01",74.4,,
+"SIM-001","SIM-001-S02-0114","SCOREA","Score A",0,"Baseline","2025-07-01",59.7,,"Y"
+"SIM-001","SIM-001-S02-0114","SCOREA","Score A",3,"Month 3","2025-09-29",66.5,,
+"SIM-001","SIM-001-S01-0180","SCOREA","Score A",0,"Baseline","2025-07-02",44.7,,"Y"
+"SIM-001","SIM-001-S01-0180","SCOREA","Score A",3,"Month 3","2025-10-11",49.4,,
+"SIM-001","SIM-001-S01-0180","SCOREA","Score A",6,"Month 6","2026-01-03",44.1,,
+"SIM-001","SIM-001-S01-0181","SCOREA","Score A",0,"Baseline","2025-07-02",59,,"Y"
+"SIM-001","SIM-001-S01-0181","SCOREA","Score A",3,"Month 3","2025-10-04",61.4,,
+"SIM-001","SIM-001-S01-0181","SCOREA","Score A",6,"Month 6","2026-01-02",64,,
+"SIM-001","SIM-001-S01-0182","SCOREA","Score A",0,"Baseline","2025-07-02",51.1,,"Y"
+"SIM-001","SIM-001-S01-0182","SCOREA","Score A",3,"Month 3","2025-10-07",44.8,,
+"SIM-001","SIM-001-S01-0182","SCOREA","Score A",6,"Month 6","2026-01-02",49.4,,
+"SIM-001","SIM-001-S01-0183","SCOREA","Score A",0,"Baseline","2025-07-02",50.8,,"Y"
+"SIM-001","SIM-001-S01-0183","SCOREA","Score A",3,"Month 3","2025-10-03",48.6,,
+"SIM-001","SIM-001-S01-0183","SCOREA","Score A",6,"Month 6","2025-12-27",59.3,,
+"SIM-001","SIM-001-S04-0037","SCOREA","Score A",0,"Baseline","2025-07-02",54.1,,"Y"
+"SIM-001","SIM-001-S04-0037","SCOREA","Score A",3,"Month 3","2025-09-25",52.4,,
+"SIM-001","SIM-001-S04-0037","SCOREA","Score A",6,"Month 6","2026-01-01",55.8,,
+"SIM-001","SIM-001-S01-0184","SCOREA","Score A",0,"Baseline","2025-07-03",33.1,,"Y"
+"SIM-001","SIM-001-S01-0184","SCOREA","Score A",3,"Month 3","2025-09-28",37.9,,
+"SIM-001","SIM-001-S01-0184","SCOREA","Score A",6,"Month 6","2026-01-02",25.2,,
+"SIM-001","SIM-001-S03-0048","SCOREA","Score A",0,"Baseline","2025-07-03",57.2,,"Y"
+"SIM-001","SIM-001-S03-0048","SCOREA","Score A",3,"Month 3","2025-09-20",65.9,,
+"SIM-001","SIM-001-S03-0048","SCOREA","Score A",6,"Month 6","2025-12-29",52.8,,
+"SIM-001","SIM-001-S03-0049","SCOREA","Score A",0,"Baseline","2025-07-03",63.5,,"Y"
+"SIM-001","SIM-001-S03-0049","SCOREA","Score A",3,"Month 3","2025-10-07",62,,
+"SIM-001","SIM-001-S02-0115","SCOREA","Score A",0,"Baseline","2025-07-04",45.2,,"Y"
+"SIM-001","SIM-001-S02-0115","SCOREA","Score A",3,"Month 3","2025-09-29",39.9,,
+"SIM-001","SIM-001-S02-0115","SCOREA","Score A",6,"Month 6","2025-12-21",49.2,,
+"SIM-001","SIM-001-S02-0116","SCOREA","Score A",0,"Baseline","2025-07-04",61.4,,"Y"
+"SIM-001","SIM-001-S02-0116","SCOREA","Score A",3,"Month 3","2025-10-02",64,,
+"SIM-001","SIM-001-S02-0116","SCOREA","Score A",6,"Month 6","2026-01-06",61.1,,
+"SIM-001","SIM-001-S04-0038","SCOREA","Score A",0,"Baseline","2025-07-04",66.2,,"Y"
+"SIM-001","SIM-001-S04-0038","SCOREA","Score A",3,"Month 3","2025-10-04",65,,
+"SIM-001","SIM-001-S04-0038","SCOREA","Score A",6,"Month 6","2025-12-25",65,,
+"SIM-001","SIM-001-S01-0185","SCOREA","Score A",0,"Baseline","2025-07-05",48.9,,"Y"
+"SIM-001","SIM-001-S01-0185","SCOREA","Score A",3,"Month 3","2025-10-05",46,,
+"SIM-001","SIM-001-S01-0185","SCOREA","Score A",6,"Month 6","2026-01-06",54,,
+"SIM-001","SIM-001-S02-0117","SCOREA","Score A",0,"Baseline","2025-07-05",40.2,,"Y"
+"SIM-001","SIM-001-S02-0117","SCOREA","Score A",3,"Month 3","2025-10-18",42.4,,
+"SIM-001","SIM-001-S02-0117","SCOREA","Score A",6,"Month 6","2026-01-03",49.5,,
+"SIM-001","SIM-001-S04-0039","SCOREA","Score A",0,"Baseline","2025-07-05",40.7,,"Y"
+"SIM-001","SIM-001-S04-0039","SCOREA","Score A",3,"Month 3","2025-09-29",45.4,,
+"SIM-001","SIM-001-S04-0039","SCOREA","Score A",6,"Month 6","2026-01-01",38.2,,
+"SIM-001","SIM-001-S02-0118","SCOREA","Score A",0,"Baseline","2025-07-06",60.6,,"Y"
+"SIM-001","SIM-001-S02-0118","SCOREA","Score A",3,"Month 3","2025-09-25",63.5,,
+"SIM-001","SIM-001-S02-0118","SCOREA","Score A",6,"Month 6","2025-12-26",66.7,,
+"SIM-001","SIM-001-S03-0050","SCOREA","Score A",0,"Baseline","2025-07-06",51.7,,"Y"
+"SIM-001","SIM-001-S03-0050","SCOREA","Score A",3,"Month 3","2025-10-02",51.1,,
+"SIM-001","SIM-001-S03-0050","SCOREA","Score A",6,"Month 6","2025-12-31",53.2,,
+"SIM-001","SIM-001-S03-0051","SCOREA","Score A",0,"Baseline","2025-07-06",49.8,,"Y"
+"SIM-001","SIM-001-S03-0051","SCOREA","Score A",3,"Month 3","2025-10-02",40.3,,
+"SIM-001","SIM-001-S04-0040","SCOREA","Score A",0,"Baseline","2025-07-06",30.6,,"Y"
+"SIM-001","SIM-001-S04-0040","SCOREA","Score A",3,"Month 3","2025-10-10",30.3,,
+"SIM-001","SIM-001-S04-0041","SCOREA","Score A",0,"Baseline","2025-07-06",48.3,,"Y"
+"SIM-001","SIM-001-S04-0041","SCOREA","Score A",3,"Month 3","2025-10-02",49.8,,
+"SIM-001","SIM-001-S04-0041","SCOREA","Score A",6,"Month 6","2026-01-01",49.5,,
+"SIM-001","SIM-001-S01-0186","SCOREA","Score A",0,"Baseline","2025-07-07",50.6,,"Y"
+"SIM-001","SIM-001-S01-0186","SCOREA","Score A",3,"Month 3","2025-10-02",44.7,,
+"SIM-001","SIM-001-S01-0187","SCOREA","Score A",0,"Baseline","2025-07-07",59.9,,"Y"
+"SIM-001","SIM-001-S01-0187","SCOREA","Score A",3,"Month 3","2025-10-04",65.1,,
+"SIM-001","SIM-001-S01-0188","SCOREA","Score A",0,"Baseline","2025-07-07",49.2,,"Y"
+"SIM-001","SIM-001-S01-0188","SCOREA","Score A",3,"Month 3","2025-10-09",62.6,,
+"SIM-001","SIM-001-S01-0188","SCOREA","Score A",6,"Month 6","2026-01-04",50.3,,
+"SIM-001","SIM-001-S02-0119","SCOREA","Score A",0,"Baseline","2025-07-07",55.7,,"Y"
+"SIM-001","SIM-001-S02-0119","SCOREA","Score A",3,"Month 3","2025-10-04",69.2,,
+"SIM-001","SIM-001-S02-0119","SCOREA","Score A",6,"Month 6","2026-01-04",56.7,,
+"SIM-001","SIM-001-S02-0120","SCOREA","Score A",0,"Baseline","2025-07-07",65.1,,"Y"
+"SIM-001","SIM-001-S02-0120","SCOREA","Score A",3,"Month 3","2025-10-10",64.4,,
+"SIM-001","SIM-001-S03-0052","SCOREA","Score A",0,"Baseline","2025-07-07",55.7,,"Y"
+"SIM-001","SIM-001-S03-0052","SCOREA","Score A",3,"Month 3","2025-10-06",51,,
+"SIM-001","SIM-001-S04-0042","SCOREA","Score A",0,"Baseline","2025-07-07",68.5,,"Y"
+"SIM-001","SIM-001-S04-0042","SCOREA","Score A",3,"Month 3","2025-10-09",74.4,,
+"SIM-001","SIM-001-S04-0042","SCOREA","Score A",6,"Month 6","2026-01-04",70.6,,
+"SIM-001","SIM-001-S02-0121","SCOREA","Score A",0,"Baseline","2025-07-08",41.9,,"Y"
+"SIM-001","SIM-001-S02-0121","SCOREA","Score A",3,"Month 3","2025-10-11",41.6,,
+"SIM-001","SIM-001-S01-0189","SCOREA","Score A",0,"Baseline","2025-07-09",59.3,,"Y"
+"SIM-001","SIM-001-S01-0189","SCOREA","Score A",3,"Month 3","2025-10-08",56.4,,
+"SIM-001","SIM-001-S01-0189","SCOREA","Score A",6,"Month 6","2025-12-30",61.2,,
+"SIM-001","SIM-001-S02-0122","SCOREA","Score A",0,"Baseline","2025-07-09",50.8,,"Y"
+"SIM-001","SIM-001-S02-0122","SCOREA","Score A",3,"Month 3","2025-10-08",64.5,,
+"SIM-001","SIM-001-S02-0122","SCOREA","Score A",6,"Month 6","2026-01-04",60.6,,
+"SIM-001","SIM-001-S04-0043","SCOREA","Score A",0,"Baseline","2025-07-09",65.4,,"Y"
+"SIM-001","SIM-001-S04-0043","SCOREA","Score A",3,"Month 3","2025-10-02",62.4,,
+"SIM-001","SIM-001-S04-0044","SCOREA","Score A",0,"Baseline","2025-07-10",57.7,,"Y"
+"SIM-001","SIM-001-S04-0044","SCOREA","Score A",3,"Month 3","2025-10-05",54.7,,
+"SIM-001","SIM-001-S04-0045","SCOREA","Score A",0,"Baseline","2025-07-10",54.2,,"Y"
+"SIM-001","SIM-001-S04-0045","SCOREA","Score A",3,"Month 3","2025-10-11",52.2,,
+"SIM-001","SIM-001-S04-0045","SCOREA","Score A",6,"Month 6","2026-01-06",48,,
+"SIM-001","SIM-001-S04-0046","SCOREA","Score A",0,"Baseline","2025-07-10",48.9,,"Y"
+"SIM-001","SIM-001-S04-0047","SCOREA","Score A",0,"Baseline","2025-07-11",65.1,,"Y"
+"SIM-001","SIM-001-S04-0047","SCOREA","Score A",3,"Month 3","2025-10-08",66.2,,
+"SIM-001","SIM-001-S02-0123","SCOREA","Score A",0,"Baseline","2025-07-12",52.8,,"Y"
+"SIM-001","SIM-001-S02-0123","SCOREA","Score A",3,"Month 3","2025-10-10",56.3,,
+"SIM-001","SIM-001-S04-0048","SCOREA","Score A",0,"Baseline","2025-07-12",51.2,,"Y"
+"SIM-001","SIM-001-S04-0048","SCOREA","Score A",3,"Month 3","2025-10-04",52.5,,
+"SIM-001","SIM-001-S01-0190","SCOREA","Score A",0,"Baseline","2025-07-13",52.6,,"Y"
+"SIM-001","SIM-001-S01-0190","SCOREA","Score A",3,"Month 3","2025-10-21",52.4,,
+"SIM-001","SIM-001-S02-0124","SCOREA","Score A",0,"Baseline","2025-07-13",62.9,,"Y"
+"SIM-001","SIM-001-S02-0124","SCOREA","Score A",3,"Month 3","2025-10-11",60.4,,
+"SIM-001","SIM-001-S01-0191","SCOREA","Score A",0,"Baseline","2025-07-14",49.3,,"Y"
+"SIM-001","SIM-001-S01-0191","SCOREA","Score A",3,"Month 3","2025-10-15",52.7,,
+"SIM-001","SIM-001-S01-0192","SCOREA","Score A",0,"Baseline","2025-07-14",45.8,,"Y"
+"SIM-001","SIM-001-S01-0192","SCOREA","Score A",3,"Month 3","2025-10-22",38,,
+"SIM-001","SIM-001-S01-0193","SCOREA","Score A",0,"Baseline","2025-07-15",52.3,,"Y"
+"SIM-001","SIM-001-S01-0193","SCOREA","Score A",3,"Month 3","2025-10-16",56,,
+"SIM-001","SIM-001-S01-0193","SCOREA","Score A",6,"Month 6","2026-01-06",54.5,,
+"SIM-001","SIM-001-S01-0194","SCOREA","Score A",0,"Baseline","2025-07-15",56.9,,"Y"
+"SIM-001","SIM-001-S01-0194","SCOREA","Score A",3,"Month 3","2025-10-17",59.1,,
+"SIM-001","SIM-001-S01-0195","SCOREA","Score A",0,"Baseline","2025-07-15",43.4,,"Y"
+"SIM-001","SIM-001-S01-0195","SCOREA","Score A",3,"Month 3","2025-10-08",44,,
+"SIM-001","SIM-001-S02-0125","SCOREA","Score A",0,"Baseline","2025-07-15",55,,"Y"
+"SIM-001","SIM-001-S02-0125","SCOREA","Score A",3,"Month 3","2025-10-15",58,,
+"SIM-001","SIM-001-S04-0049","SCOREA","Score A",0,"Baseline","2025-07-15",43.6,,"Y"
+"SIM-001","SIM-001-S04-0049","SCOREA","Score A",3,"Month 3","2025-10-13",48.3,,
+"SIM-001","SIM-001-S01-0196","SCOREA","Score A",0,"Baseline","2025-07-16",68.4,,"Y"
+"SIM-001","SIM-001-S01-0196","SCOREA","Score A",3,"Month 3","2025-10-14",70.1,,
+"SIM-001","SIM-001-S01-0197","SCOREA","Score A",0,"Baseline","2025-07-16",43.2,,"Y"
+"SIM-001","SIM-001-S04-0050","SCOREA","Score A",0,"Baseline","2025-07-16",54.1,,"Y"
+"SIM-001","SIM-001-S04-0050","SCOREA","Score A",3,"Month 3","2025-10-22",54.5,,
+"SIM-001","SIM-001-S02-0126","SCOREA","Score A",0,"Baseline","2025-07-17",63.3,,"Y"
+"SIM-001","SIM-001-S02-0126","SCOREA","Score A",3,"Month 3","2025-10-12",60.9,,
+"SIM-001","SIM-001-S02-0127","SCOREA","Score A",0,"Baseline","2025-07-17",53.3,,"Y"
+"SIM-001","SIM-001-S02-0127","SCOREA","Score A",3,"Month 3","2025-10-30",50.3,,
+"SIM-001","SIM-001-S04-0051","SCOREA","Score A",0,"Baseline","2025-07-17",31.2,,"Y"
+"SIM-001","SIM-001-S04-0051","SCOREA","Score A",3,"Month 3","2025-10-06",28,,
+"SIM-001","SIM-001-S04-0052","SCOREA","Score A",0,"Baseline","2025-07-17",69.9,,"Y"
+"SIM-001","SIM-001-S04-0052","SCOREA","Score A",3,"Month 3","2025-10-16",68.2,,
+"SIM-001","SIM-001-S04-0053","SCOREA","Score A",0,"Baseline","2025-07-18",61.7,,"Y"
+"SIM-001","SIM-001-S04-0053","SCOREA","Score A",3,"Month 3","2025-10-17",68.9,,
+"SIM-001","SIM-001-S01-0198","SCOREA","Score A",0,"Baseline","2025-07-19",56.7,,"Y"
+"SIM-001","SIM-001-S01-0198","SCOREA","Score A",3,"Month 3","2025-10-26",66.1,,
+"SIM-001","SIM-001-S01-0199","SCOREA","Score A",0,"Baseline","2025-07-19",69.5,,"Y"
+"SIM-001","SIM-001-S01-0199","SCOREA","Score A",3,"Month 3","2025-10-18",72.7,,
+"SIM-001","SIM-001-S01-0200","SCOREA","Score A",0,"Baseline","2025-07-19",62.2,,"Y"
+"SIM-001","SIM-001-S01-0200","SCOREA","Score A",3,"Month 3","2025-10-18",65,,
+"SIM-001","SIM-001-S02-0128","SCOREA","Score A",0,"Baseline","2025-07-19",64.5,,"Y"
+"SIM-001","SIM-001-S02-0128","SCOREA","Score A",3,"Month 3","2025-10-09",66.3,,
+"SIM-001","SIM-001-S03-0053","SCOREA","Score A",0,"Baseline","2025-07-19",50.4,,"Y"
+"SIM-001","SIM-001-S03-0053","SCOREA","Score A",3,"Month 3","2025-10-19",47.8,,
+"SIM-001","SIM-001-S04-0054","SCOREA","Score A",0,"Baseline","2025-07-19",53.1,,"Y"
+"SIM-001","SIM-001-S04-0054","SCOREA","Score A",3,"Month 3","2025-10-12",53.9,,
+"SIM-001","SIM-001-S04-0055","SCOREA","Score A",0,"Baseline","2025-07-19",67.8,,"Y"
+"SIM-001","SIM-001-S04-0055","SCOREA","Score A",3,"Month 3","2025-10-18",72.9,,
+"SIM-001","SIM-001-S01-0201","SCOREA","Score A",0,"Baseline","2025-07-20",49.2,,"Y"
+"SIM-001","SIM-001-S01-0201","SCOREA","Score A",3,"Month 3","2025-10-19",47.3,,
+"SIM-001","SIM-001-S02-0129","SCOREA","Score A",0,"Baseline","2025-07-20",40.5,,"Y"
+"SIM-001","SIM-001-S02-0129","SCOREA","Score A",3,"Month 3","2025-10-18",42,,
+"SIM-001","SIM-001-S04-0056","SCOREA","Score A",0,"Baseline","2025-07-20",48.7,,"Y"
+"SIM-001","SIM-001-S04-0056","SCOREA","Score A",3,"Month 3","2025-10-23",42.6,,
+"SIM-001","SIM-001-S01-0202","SCOREA","Score A",0,"Baseline","2025-07-21",54.3,,"Y"
+"SIM-001","SIM-001-S01-0202","SCOREA","Score A",3,"Month 3","2025-10-18",50.8,,
+"SIM-001","SIM-001-S02-0130","SCOREA","Score A",0,"Baseline","2025-07-21",39.5,,"Y"
+"SIM-001","SIM-001-S02-0130","SCOREA","Score A",3,"Month 3","2025-10-22",38.3,,
+"SIM-001","SIM-001-S03-0054","SCOREA","Score A",0,"Baseline","2025-07-21",19.4,,"Y"
+"SIM-001","SIM-001-S03-0054","SCOREA","Score A",3,"Month 3","2025-10-24",19,,
+"SIM-001","SIM-001-S04-0057","SCOREA","Score A",0,"Baseline","2025-07-21",57.7,,"Y"
+"SIM-001","SIM-001-S04-0057","SCOREA","Score A",3,"Month 3","2025-10-16",57.4,,
+"SIM-001","SIM-001-S01-0203","SCOREA","Score A",0,"Baseline","2025-07-22",49.8,,"Y"
+"SIM-001","SIM-001-S01-0203","SCOREA","Score A",3,"Month 3","2025-10-22",49.1,,
+"SIM-001","SIM-001-S01-0204","SCOREA","Score A",0,"Baseline","2025-07-22",51.6,,"Y"
+"SIM-001","SIM-001-S02-0131","SCOREA","Score A",0,"Baseline","2025-07-22",43.9,,"Y"
+"SIM-001","SIM-001-S02-0131","SCOREA","Score A",3,"Month 3","2025-10-18",37.3,,
+"SIM-001","SIM-001-S02-0132","SCOREA","Score A",0,"Baseline","2025-07-22",47.9,,"Y"
+"SIM-001","SIM-001-S02-0132","SCOREA","Score A",3,"Month 3","2025-10-22",48.7,,
+"SIM-001","SIM-001-S02-0133","SCOREA","Score A",0,"Baseline","2025-07-23",50,,"Y"
+"SIM-001","SIM-001-S02-0133","SCOREA","Score A",3,"Month 3","2025-10-23",54.5,,
+"SIM-001","SIM-001-S04-0058","SCOREA","Score A",0,"Baseline","2025-07-23",62.9,,"Y"
+"SIM-001","SIM-001-S04-0058","SCOREA","Score A",3,"Month 3","2025-10-29",68.9,,
+"SIM-001","SIM-001-S04-0059","SCOREA","Score A",0,"Baseline","2025-07-24",62.8,,"Y"
+"SIM-001","SIM-001-S04-0059","SCOREA","Score A",3,"Month 3","2025-10-21",60.8,,
+"SIM-001","SIM-001-S01-0205","SCOREA","Score A",0,"Baseline","2025-07-25",36.8,,"Y"
+"SIM-001","SIM-001-S01-0205","SCOREA","Score A",3,"Month 3","2025-10-31",42,,
+"SIM-001","SIM-001-S01-0206","SCOREA","Score A",0,"Baseline","2025-07-25",36.6,,"Y"
+"SIM-001","SIM-001-S01-0206","SCOREA","Score A",3,"Month 3","2025-10-29",44.6,,
+"SIM-001","SIM-001-S01-0207","SCOREA","Score A",0,"Baseline","2025-07-25",50.3,,"Y"
+"SIM-001","SIM-001-S01-0208","SCOREA","Score A",0,"Baseline","2025-07-25",42.2,,"Y"
+"SIM-001","SIM-001-S01-0208","SCOREA","Score A",3,"Month 3","2025-10-20",54.5,,
+"SIM-001","SIM-001-S02-0134","SCOREA","Score A",0,"Baseline","2025-07-25",32,,"Y"
+"SIM-001","SIM-001-S02-0134","SCOREA","Score A",3,"Month 3","2025-10-21",31.1,,
+"SIM-001","SIM-001-S04-0060","SCOREA","Score A",0,"Baseline","2025-07-25",56.8,,"Y"
+"SIM-001","SIM-001-S04-0060","SCOREA","Score A",3,"Month 3","2025-10-26",60.9,,
+"SIM-001","SIM-001-S04-0061","SCOREA","Score A",0,"Baseline","2025-07-25",50.1,,"Y"
+"SIM-001","SIM-001-S04-0061","SCOREA","Score A",3,"Month 3","2025-10-22",50,,
+"SIM-001","SIM-001-S01-0209","SCOREA","Score A",0,"Baseline","2025-07-26",35.7,,"Y"
+"SIM-001","SIM-001-S01-0209","SCOREA","Score A",3,"Month 3","2025-11-02",41.5,,
+"SIM-001","SIM-001-S04-0062","SCOREA","Score A",0,"Baseline","2025-07-26",57.9,,"Y"
+"SIM-001","SIM-001-S04-0062","SCOREA","Score A",3,"Month 3","2025-10-27",60.8,,
+"SIM-001","SIM-001-S01-0210","SCOREA","Score A",0,"Baseline","2025-07-27",46.4,,"Y"
+"SIM-001","SIM-001-S01-0210","SCOREA","Score A",3,"Month 3","2025-11-01",42.3,,
+"SIM-001","SIM-001-S04-0063","SCOREA","Score A",0,"Baseline","2025-07-27",58.8,,"Y"
+"SIM-001","SIM-001-S04-0063","SCOREA","Score A",3,"Month 3","2025-10-25",68.8,,
+"SIM-001","SIM-001-S01-0211","SCOREA","Score A",0,"Baseline","2025-07-28",42.2,,"Y"
+"SIM-001","SIM-001-S01-0211","SCOREA","Score A",3,"Month 3","2025-10-27",39.7,,
+"SIM-001","SIM-001-S01-0212","SCOREA","Score A",0,"Baseline","2025-07-28",46.8,,"Y"
+"SIM-001","SIM-001-S01-0212","SCOREA","Score A",3,"Month 3","2025-10-30",52.9,,
+"SIM-001","SIM-001-S02-0135","SCOREA","Score A",0,"Baseline","2025-07-28",48.6,,"Y"
+"SIM-001","SIM-001-S02-0135","SCOREA","Score A",3,"Month 3","2025-10-27",55.6,,
+"SIM-001","SIM-001-S04-0064","SCOREA","Score A",0,"Baseline","2025-07-28",63.4,,"Y"
+"SIM-001","SIM-001-S04-0064","SCOREA","Score A",3,"Month 3","2025-10-25",64.5,,
+"SIM-001","SIM-001-S01-0213","SCOREA","Score A",0,"Baseline","2025-07-29",50.7,,"Y"
+"SIM-001","SIM-001-S01-0213","SCOREA","Score A",3,"Month 3","2025-11-04",60.9,,
+"SIM-001","SIM-001-S04-0065","SCOREA","Score A",0,"Baseline","2025-07-29",44.5,,"Y"
+"SIM-001","SIM-001-S04-0065","SCOREA","Score A",3,"Month 3","2025-10-31",35.4,,
+"SIM-001","SIM-001-S01-0214","SCOREA","Score A",0,"Baseline","2025-07-30",64.9,,"Y"
+"SIM-001","SIM-001-S01-0214","SCOREA","Score A",3,"Month 3","2025-11-02",66.1,,
+"SIM-001","SIM-001-S01-0215","SCOREA","Score A",0,"Baseline","2025-07-30",34.3,,"Y"
+"SIM-001","SIM-001-S01-0215","SCOREA","Score A",3,"Month 3","2025-10-27",25.1,,
+"SIM-001","SIM-001-S02-0136","SCOREA","Score A",0,"Baseline","2025-07-30",44.7,,"Y"
+"SIM-001","SIM-001-S02-0136","SCOREA","Score A",3,"Month 3","2025-11-02",35.2,,
+"SIM-001","SIM-001-S01-0216","SCOREA","Score A",0,"Baseline","2025-07-31",34.6,,"Y"
+"SIM-001","SIM-001-S01-0217","SCOREA","Score A",0,"Baseline","2025-07-31",48.1,,"Y"
+"SIM-001","SIM-001-S01-0217","SCOREA","Score A",3,"Month 3","2025-11-01",48.3,,
+"SIM-001","SIM-001-S03-0055","SCOREA","Score A",0,"Baseline","2025-07-31",46,,"Y"
+"SIM-001","SIM-001-S03-0055","SCOREA","Score A",3,"Month 3","2025-11-02",51.7,,
+"SIM-001","SIM-001-S01-0218","SCOREA","Score A",0,"Baseline","2025-08-01",31.1,,"Y"
+"SIM-001","SIM-001-S01-0218","SCOREA","Score A",3,"Month 3","2025-11-02",32.3,,
+"SIM-001","SIM-001-S01-0219","SCOREA","Score A",0,"Baseline","2025-08-01",59.1,,"Y"
+"SIM-001","SIM-001-S01-0219","SCOREA","Score A",3,"Month 3","2025-11-09",63.7,,
+"SIM-001","SIM-001-S01-0220","SCOREA","Score A",0,"Baseline","2025-08-01",33.7,,"Y"
+"SIM-001","SIM-001-S01-0220","SCOREA","Score A",3,"Month 3","2025-11-10",32.2,,
+"SIM-001","SIM-001-S01-0221","SCOREA","Score A",0,"Baseline","2025-08-02",45.1,,"Y"
+"SIM-001","SIM-001-S01-0221","SCOREA","Score A",3,"Month 3","2025-11-02",45.8,,
+"SIM-001","SIM-001-S01-0222","SCOREA","Score A",0,"Baseline","2025-08-03",40.9,,"Y"
+"SIM-001","SIM-001-S01-0223","SCOREA","Score A",0,"Baseline","2025-08-03",41.2,,"Y"
+"SIM-001","SIM-001-S01-0223","SCOREA","Score A",3,"Month 3","2025-10-25",35.3,,
+"SIM-001","SIM-001-S02-0137","SCOREA","Score A",0,"Baseline","2025-08-03",59.7,,"Y"
+"SIM-001","SIM-001-S02-0137","SCOREA","Score A",3,"Month 3","2025-10-31",62.8,,
+"SIM-001","SIM-001-S03-0056","SCOREA","Score A",0,"Baseline","2025-08-03",55.4,,"Y"
+"SIM-001","SIM-001-S03-0056","SCOREA","Score A",3,"Month 3","2025-10-25",59.2,,
+"SIM-001","SIM-001-S04-0066","SCOREA","Score A",0,"Baseline","2025-08-03",55.1,,"Y"
+"SIM-001","SIM-001-S04-0066","SCOREA","Score A",3,"Month 3","2025-11-03",61.6,,
+"SIM-001","SIM-001-S01-0224","SCOREA","Score A",0,"Baseline","2025-08-04",48.9,,"Y"
+"SIM-001","SIM-001-S01-0224","SCOREA","Score A",3,"Month 3","2025-10-31",48.5,,
+"SIM-001","SIM-001-S01-0225","SCOREA","Score A",0,"Baseline","2025-08-04",59.8,,"Y"
+"SIM-001","SIM-001-S01-0225","SCOREA","Score A",3,"Month 3","2025-11-06",60,,
+"SIM-001","SIM-001-S04-0067","SCOREA","Score A",0,"Baseline","2025-08-04",49.2,,"Y"
+"SIM-001","SIM-001-S04-0067","SCOREA","Score A",3,"Month 3","2025-11-06",50.9,,
+"SIM-001","SIM-001-S04-0068","SCOREA","Score A",0,"Baseline","2025-08-05",54.7,,"Y"
+"SIM-001","SIM-001-S04-0068","SCOREA","Score A",3,"Month 3","2025-11-10",60.1,,
+"SIM-001","SIM-001-S01-0226","SCOREA","Score A",0,"Baseline","2025-08-06",58,,"Y"
+"SIM-001","SIM-001-S01-0226","SCOREA","Score A",3,"Month 3","2025-11-04",51.5,,
+"SIM-001","SIM-001-S03-0057","SCOREA","Score A",0,"Baseline","2025-08-06",67.6,,"Y"
+"SIM-001","SIM-001-S03-0057","SCOREA","Score A",3,"Month 3","2025-11-09",67.8,,
+"SIM-001","SIM-001-S02-0138","SCOREA","Score A",0,"Baseline","2025-08-07",51.1,,"Y"
+"SIM-001","SIM-001-S02-0138","SCOREA","Score A",3,"Month 3","2025-11-06",54.6,,
+"SIM-001","SIM-001-S03-0058","SCOREA","Score A",0,"Baseline","2025-08-07",44.9,,"Y"
+"SIM-001","SIM-001-S03-0058","SCOREA","Score A",3,"Month 3","2025-11-02",39.6,,
+"SIM-001","SIM-001-S04-0069","SCOREA","Score A",0,"Baseline","2025-08-07",49.6,,"Y"
+"SIM-001","SIM-001-S04-0069","SCOREA","Score A",3,"Month 3","2025-11-03",54.1,,
+"SIM-001","SIM-001-S01-0227","SCOREA","Score A",0,"Baseline","2025-08-08",50.6,,"Y"
+"SIM-001","SIM-001-S01-0227","SCOREA","Score A",3,"Month 3","2025-11-13",59,,
+"SIM-001","SIM-001-S01-0228","SCOREA","Score A",0,"Baseline","2025-08-08",53.3,,"Y"
+"SIM-001","SIM-001-S01-0228","SCOREA","Score A",3,"Month 3","2025-11-20",55.6,,
+"SIM-001","SIM-001-S01-0229","SCOREA","Score A",0,"Baseline","2025-08-08",48.9,,"Y"
+"SIM-001","SIM-001-S01-0229","SCOREA","Score A",3,"Month 3","2025-11-11",43.6,,
+"SIM-001","SIM-001-S02-0139","SCOREA","Score A",0,"Baseline","2025-08-08",50.4,,"Y"
+"SIM-001","SIM-001-S02-0139","SCOREA","Score A",3,"Month 3","2025-11-08",46.6,,
+"SIM-001","SIM-001-S01-0230","SCOREA","Score A",0,"Baseline","2025-08-09",44.6,,"Y"
+"SIM-001","SIM-001-S01-0230","SCOREA","Score A",3,"Month 3","2025-11-01",43.6,,
+"SIM-001","SIM-001-S01-0231","SCOREA","Score A",0,"Baseline","2025-08-09",56.1,,"Y"
+"SIM-001","SIM-001-S01-0231","SCOREA","Score A",3,"Month 3","2025-11-11",61,,
+"SIM-001","SIM-001-S04-0070","SCOREA","Score A",0,"Baseline","2025-08-09",35.6,,"Y"
+"SIM-001","SIM-001-S04-0070","SCOREA","Score A",3,"Month 3","2025-11-13",38.3,,
+"SIM-001","SIM-001-S04-0071","SCOREA","Score A",0,"Baseline","2025-08-09",57.9,,"Y"
+"SIM-001","SIM-001-S04-0071","SCOREA","Score A",3,"Month 3","2025-11-11",56.3,,
+"SIM-001","SIM-001-S01-0232","SCOREA","Score A",0,"Baseline","2025-08-10",52.6,,"Y"
+"SIM-001","SIM-001-S01-0232","SCOREA","Score A",3,"Month 3","2025-10-30",48.2,,
+"SIM-001","SIM-001-S03-0059","SCOREA","Score A",0,"Baseline","2025-08-10",43.5,,"Y"
+"SIM-001","SIM-001-S03-0059","SCOREA","Score A",3,"Month 3","2025-11-05",45.6,,
+"SIM-001","SIM-001-S03-0060","SCOREA","Score A",0,"Baseline","2025-08-10",34.3,,"Y"
+"SIM-001","SIM-001-S03-0060","SCOREA","Score A",3,"Month 3","2025-11-08",39.3,,
+"SIM-001","SIM-001-S04-0072","SCOREA","Score A",0,"Baseline","2025-08-10",60.1,,"Y"
+"SIM-001","SIM-001-S04-0072","SCOREA","Score A",3,"Month 3","2025-11-12",55.8,,
+"SIM-001","SIM-001-S04-0073","SCOREA","Score A",0,"Baseline","2025-08-11",56.7,,"Y"
+"SIM-001","SIM-001-S04-0073","SCOREA","Score A",3,"Month 3","2025-11-14",59.1,,
+"SIM-001","SIM-001-S02-0140","SCOREA","Score A",0,"Baseline","2025-08-12",32,,"Y"
+"SIM-001","SIM-001-S02-0140","SCOREA","Score A",3,"Month 3","2025-11-18",37,,
+"SIM-001","SIM-001-S04-0074","SCOREA","Score A",0,"Baseline","2025-08-12",46.4,,"Y"
+"SIM-001","SIM-001-S04-0074","SCOREA","Score A",3,"Month 3","2025-11-08",38.1,,
+"SIM-001","SIM-001-S01-0233","SCOREA","Score A",0,"Baseline","2025-08-13",59.2,,"Y"
+"SIM-001","SIM-001-S01-0233","SCOREA","Score A",3,"Month 3","2025-11-12",61.8,,
+"SIM-001","SIM-001-S02-0141","SCOREA","Score A",0,"Baseline","2025-08-13",46.9,,"Y"
+"SIM-001","SIM-001-S02-0141","SCOREA","Score A",3,"Month 3","2025-11-20",52.8,,
+"SIM-001","SIM-001-S02-0142","SCOREA","Score A",0,"Baseline","2025-08-14",53.4,,"Y"
+"SIM-001","SIM-001-S02-0142","SCOREA","Score A",3,"Month 3","2025-11-08",56.1,,
+"SIM-001","SIM-001-S04-0075","SCOREA","Score A",0,"Baseline","2025-08-14",71.2,,"Y"
+"SIM-001","SIM-001-S04-0075","SCOREA","Score A",3,"Month 3","2025-11-12",79.6,,
+"SIM-001","SIM-001-S04-0076","SCOREA","Score A",0,"Baseline","2025-08-14",41.4,,"Y"
+"SIM-001","SIM-001-S04-0076","SCOREA","Score A",3,"Month 3","2025-11-09",34.2,,
+"SIM-001","SIM-001-S01-0234","SCOREA","Score A",0,"Baseline","2025-08-15",52.9,,"Y"
+"SIM-001","SIM-001-S01-0234","SCOREA","Score A",3,"Month 3","2025-11-14",55.2,,
+"SIM-001","SIM-001-S01-0235","SCOREA","Score A",0,"Baseline","2025-08-15",43,,"Y"
+"SIM-001","SIM-001-S01-0235","SCOREA","Score A",3,"Month 3","2025-11-13",48.2,,
+"SIM-001","SIM-001-S03-0061","SCOREA","Score A",0,"Baseline","2025-08-15",57.9,,"Y"
+"SIM-001","SIM-001-S03-0061","SCOREA","Score A",3,"Month 3","2025-11-16",62.6,,
+"SIM-001","SIM-001-S03-0062","SCOREA","Score A",0,"Baseline","2025-08-15",43.5,,"Y"
+"SIM-001","SIM-001-S01-0236","SCOREA","Score A",0,"Baseline","2025-08-16",57.3,,"Y"
+"SIM-001","SIM-001-S01-0236","SCOREA","Score A",3,"Month 3","2025-11-19",53.2,,
+"SIM-001","SIM-001-S01-0237","SCOREA","Score A",0,"Baseline","2025-08-16",43.2,,"Y"
+"SIM-001","SIM-001-S01-0237","SCOREA","Score A",3,"Month 3","2025-11-22",45.6,,
+"SIM-001","SIM-001-S04-0077","SCOREA","Score A",0,"Baseline","2025-08-16",44.2,,"Y"
+"SIM-001","SIM-001-S04-0077","SCOREA","Score A",3,"Month 3","2025-11-05",51,,
+"SIM-001","SIM-001-S04-0078","SCOREA","Score A",0,"Baseline","2025-08-16",60.9,,"Y"
+"SIM-001","SIM-001-S04-0078","SCOREA","Score A",3,"Month 3","2025-11-17",63.1,,
+"SIM-001","SIM-001-S01-0238","SCOREA","Score A",0,"Baseline","2025-08-17",52.6,,"Y"
+"SIM-001","SIM-001-S01-0238","SCOREA","Score A",3,"Month 3","2025-11-10",52.5,,
+"SIM-001","SIM-001-S01-0239","SCOREA","Score A",0,"Baseline","2025-08-17",53.3,,"Y"
+"SIM-001","SIM-001-S01-0239","SCOREA","Score A",3,"Month 3","2025-11-12",62.7,,
+"SIM-001","SIM-001-S03-0063","SCOREA","Score A",0,"Baseline","2025-08-17",62.3,,"Y"
+"SIM-001","SIM-001-S03-0063","SCOREA","Score A",3,"Month 3","2025-11-20",62.6,,
+"SIM-001","SIM-001-S04-0079","SCOREA","Score A",0,"Baseline","2025-08-17",57.1,,"Y"
+"SIM-001","SIM-001-S04-0079","SCOREA","Score A",3,"Month 3","2025-11-12",58,,
+"SIM-001","SIM-001-S04-0080","SCOREA","Score A",0,"Baseline","2025-08-17",55.5,,"Y"
+"SIM-001","SIM-001-S04-0080","SCOREA","Score A",3,"Month 3","2025-11-05",64.9,,
+"SIM-001","SIM-001-S03-0064","SCOREA","Score A",0,"Baseline","2025-08-18",32.4,,"Y"
+"SIM-001","SIM-001-S03-0064","SCOREA","Score A",3,"Month 3","2025-11-16",31.5,,
+"SIM-001","SIM-001-S04-0081","SCOREA","Score A",0,"Baseline","2025-08-18",41.3,,"Y"
+"SIM-001","SIM-001-S04-0081","SCOREA","Score A",3,"Month 3","2025-11-29",37,,
+"SIM-001","SIM-001-S04-0082","SCOREA","Score A",0,"Baseline","2025-08-18",45.3,,"Y"
+"SIM-001","SIM-001-S04-0082","SCOREA","Score A",3,"Month 3","2025-11-18",46,,
+"SIM-001","SIM-001-S04-0083","SCOREA","Score A",0,"Baseline","2025-08-18",49.6,,"Y"
+"SIM-001","SIM-001-S04-0083","SCOREA","Score A",3,"Month 3","2025-11-18",48.2,,
+"SIM-001","SIM-001-S04-0084","SCOREA","Score A",0,"Baseline","2025-08-18",29.8,,"Y"
+"SIM-001","SIM-001-S04-0084","SCOREA","Score A",3,"Month 3","2025-11-21",35.3,,
+"SIM-001","SIM-001-S01-0240","SCOREA","Score A",0,"Baseline","2025-08-19",55.6,,"Y"
+"SIM-001","SIM-001-S01-0240","SCOREA","Score A",3,"Month 3","2025-11-16",60.8,,
+"SIM-001","SIM-001-S04-0085","SCOREA","Score A",0,"Baseline","2025-08-19",61.6,,"Y"
+"SIM-001","SIM-001-S01-0241","SCOREA","Score A",0,"Baseline","2025-08-20",65.5,,"Y"
+"SIM-001","SIM-001-S01-0241","SCOREA","Score A",3,"Month 3","2025-11-26",71.9,,
+"SIM-001","SIM-001-S02-0143","SCOREA","Score A",0,"Baseline","2025-08-20",52.3,,"Y"
+"SIM-001","SIM-001-S02-0143","SCOREA","Score A",3,"Month 3","2025-11-22",49.5,,
+"SIM-001","SIM-001-S02-0144","SCOREA","Score A",0,"Baseline","2025-08-20",44,,"Y"
+"SIM-001","SIM-001-S04-0086","SCOREA","Score A",0,"Baseline","2025-08-20",41.4,,"Y"
+"SIM-001","SIM-001-S04-0086","SCOREA","Score A",3,"Month 3","2025-11-22",39.9,,
+"SIM-001","SIM-001-S02-0145","SCOREA","Score A",0,"Baseline","2025-08-21",63.6,,"Y"
+"SIM-001","SIM-001-S02-0145","SCOREA","Score A",3,"Month 3","2025-11-22",65.8,,
+"SIM-001","SIM-001-S03-0065","SCOREA","Score A",0,"Baseline","2025-08-21",52,,"Y"
+"SIM-001","SIM-001-S03-0065","SCOREA","Score A",3,"Month 3","2025-11-27",58.6,,
+"SIM-001","SIM-001-S04-0087","SCOREA","Score A",0,"Baseline","2025-08-21",37.9,,"Y"
+"SIM-001","SIM-001-S04-0087","SCOREA","Score A",3,"Month 3","2025-11-23",30.8,,
+"SIM-001","SIM-001-S04-0088","SCOREA","Score A",0,"Baseline","2025-08-21",33.3,,"Y"
+"SIM-001","SIM-001-S04-0088","SCOREA","Score A",3,"Month 3","2025-11-25",31,,
+"SIM-001","SIM-001-S01-0242","SCOREA","Score A",0,"Baseline","2025-08-22",53.6,,"Y"
+"SIM-001","SIM-001-S01-0242","SCOREA","Score A",3,"Month 3","2025-11-27",54.4,,
+"SIM-001","SIM-001-S01-0243","SCOREA","Score A",0,"Baseline","2025-08-22",42.9,,"Y"
+"SIM-001","SIM-001-S01-0243","SCOREA","Score A",3,"Month 3","2025-11-25",45.1,,
+"SIM-001","SIM-001-S01-0244","SCOREA","Score A",0,"Baseline","2025-08-23",45.7,,"Y"
+"SIM-001","SIM-001-S01-0244","SCOREA","Score A",3,"Month 3","2025-11-26",41.2,,
+"SIM-001","SIM-001-S01-0245","SCOREA","Score A",0,"Baseline","2025-08-23",62.3,,"Y"
+"SIM-001","SIM-001-S01-0245","SCOREA","Score A",3,"Month 3","2025-11-25",58.7,,
+"SIM-001","SIM-001-S02-0146","SCOREA","Score A",0,"Baseline","2025-08-23",52,,"Y"
+"SIM-001","SIM-001-S02-0147","SCOREA","Score A",0,"Baseline","2025-08-23",46.4,,"Y"
+"SIM-001","SIM-001-S02-0147","SCOREA","Score A",3,"Month 3","2025-11-22",50.6,,
+"SIM-001","SIM-001-S02-0148","SCOREA","Score A",0,"Baseline","2025-08-23",43.1,,"Y"
+"SIM-001","SIM-001-S02-0149","SCOREA","Score A",0,"Baseline","2025-08-23",40.9,,"Y"
+"SIM-001","SIM-001-S02-0149","SCOREA","Score A",3,"Month 3","2025-11-22",44.6,,
+"SIM-001","SIM-001-S02-0150","SCOREA","Score A",0,"Baseline","2025-08-24",33.6,,"Y"
+"SIM-001","SIM-001-S02-0150","SCOREA","Score A",3,"Month 3","2025-11-25",37.5,,
+"SIM-001","SIM-001-S04-0089","SCOREA","Score A",0,"Baseline","2025-08-24",35.4,,"Y"
+"SIM-001","SIM-001-S04-0089","SCOREA","Score A",3,"Month 3","2025-11-28",32.7,,
+"SIM-001","SIM-001-S04-0090","SCOREA","Score A",0,"Baseline","2025-08-24",57.7,,"Y"
+"SIM-001","SIM-001-S04-0090","SCOREA","Score A",3,"Month 3","2025-11-24",65.1,,
+"SIM-001","SIM-001-S01-0246","SCOREA","Score A",0,"Baseline","2025-08-25",44.2,,"Y"
+"SIM-001","SIM-001-S01-0246","SCOREA","Score A",3,"Month 3","2025-11-18",54.9,,
+"SIM-001","SIM-001-S02-0151","SCOREA","Score A",0,"Baseline","2025-08-25",46.1,,"Y"
+"SIM-001","SIM-001-S02-0151","SCOREA","Score A",3,"Month 3","2025-11-20",40.2,,
+"SIM-001","SIM-001-S04-0091","SCOREA","Score A",0,"Baseline","2025-08-25",39.3,,"Y"
+"SIM-001","SIM-001-S04-0091","SCOREA","Score A",3,"Month 3","2025-11-14",30.5,,
+"SIM-001","SIM-001-S01-0247","SCOREA","Score A",0,"Baseline","2025-08-26",54.4,,"Y"
+"SIM-001","SIM-001-S01-0247","SCOREA","Score A",3,"Month 3","2025-11-30",49.8,,
+"SIM-001","SIM-001-S02-0152","SCOREA","Score A",0,"Baseline","2025-08-26",50.8,,"Y"
+"SIM-001","SIM-001-S02-0152","SCOREA","Score A",3,"Month 3","2025-11-25",52.5,,
+"SIM-001","SIM-001-S04-0092","SCOREA","Score A",0,"Baseline","2025-08-26",74.7,,"Y"
+"SIM-001","SIM-001-S04-0092","SCOREA","Score A",3,"Month 3","2025-11-26",75.5,,
+"SIM-001","SIM-001-S04-0093","SCOREA","Score A",0,"Baseline","2025-08-26",63.7,,"Y"
+"SIM-001","SIM-001-S04-0093","SCOREA","Score A",3,"Month 3","2025-11-21",67.5,,
+"SIM-001","SIM-001-S01-0248","SCOREA","Score A",0,"Baseline","2025-08-27",53.9,,"Y"
+"SIM-001","SIM-001-S01-0248","SCOREA","Score A",3,"Month 3","2025-11-28",57.9,,
+"SIM-001","SIM-001-S02-0153","SCOREA","Score A",0,"Baseline","2025-08-27",52.8,,"Y"
+"SIM-001","SIM-001-S02-0153","SCOREA","Score A",3,"Month 3","2025-11-26",54.3,,
+"SIM-001","SIM-001-S02-0154","SCOREA","Score A",0,"Baseline","2025-08-27",65.4,,"Y"
+"SIM-001","SIM-001-S02-0154","SCOREA","Score A",3,"Month 3","2025-11-26",78.8,,
+"SIM-001","SIM-001-S03-0066","SCOREA","Score A",0,"Baseline","2025-08-27",49.7,,"Y"
+"SIM-001","SIM-001-S03-0066","SCOREA","Score A",3,"Month 3","2025-11-28",56.6,,
+"SIM-001","SIM-001-S01-0249","SCOREA","Score A",0,"Baseline","2025-08-28",49.7,,"Y"
+"SIM-001","SIM-001-S01-0249","SCOREA","Score A",3,"Month 3","2025-11-21",55.4,,
+"SIM-001","SIM-001-S01-0250","SCOREA","Score A",0,"Baseline","2025-08-28",48.9,,"Y"
+"SIM-001","SIM-001-S01-0250","SCOREA","Score A",3,"Month 3","2025-11-22",55.7,,
+"SIM-001","SIM-001-S02-0155","SCOREA","Score A",0,"Baseline","2025-08-28",35.4,,"Y"
+"SIM-001","SIM-001-S02-0155","SCOREA","Score A",3,"Month 3","2025-11-15",38.6,,
+"SIM-001","SIM-001-S02-0156","SCOREA","Score A",0,"Baseline","2025-08-28",62.5,,"Y"
+"SIM-001","SIM-001-S02-0156","SCOREA","Score A",3,"Month 3","2025-11-30",67.4,,
+"SIM-001","SIM-001-S01-0251","SCOREA","Score A",0,"Baseline","2025-08-29",42.6,,"Y"
+"SIM-001","SIM-001-S01-0251","SCOREA","Score A",3,"Month 3","2025-11-30",45.6,,
+"SIM-001","SIM-001-S03-0067","SCOREA","Score A",0,"Baseline","2025-08-29",38.3,,"Y"
+"SIM-001","SIM-001-S03-0067","SCOREA","Score A",3,"Month 3","2025-11-26",31.2,,
+"SIM-001","SIM-001-S03-0068","SCOREA","Score A",0,"Baseline","2025-08-29",46.4,,"Y"
+"SIM-001","SIM-001-S03-0068","SCOREA","Score A",3,"Month 3","2025-11-25",42.2,,
+"SIM-001","SIM-001-S04-0094","SCOREA","Score A",0,"Baseline","2025-08-29",37.2,,"Y"
+"SIM-001","SIM-001-S04-0094","SCOREA","Score A",3,"Month 3","2025-12-01",34.3,,
+"SIM-001","SIM-001-S04-0095","SCOREA","Score A",0,"Baseline","2025-08-29",49.9,,"Y"
+"SIM-001","SIM-001-S04-0095","SCOREA","Score A",3,"Month 3","2025-11-25",54.1,,
+"SIM-001","SIM-001-S02-0157","SCOREA","Score A",0,"Baseline","2025-08-30",43,,"Y"
+"SIM-001","SIM-001-S02-0157","SCOREA","Score A",3,"Month 3","2025-11-30",37.1,,
+"SIM-001","SIM-001-S02-0158","SCOREA","Score A",0,"Baseline","2025-08-30",66.4,,"Y"
+"SIM-001","SIM-001-S02-0158","SCOREA","Score A",3,"Month 3","2025-12-02",70.3,,
+"SIM-001","SIM-001-S03-0069","SCOREA","Score A",0,"Baseline","2025-08-31",42.3,,"Y"
+"SIM-001","SIM-001-S03-0069","SCOREA","Score A",3,"Month 3","2025-11-25",37.2,,
+"SIM-001","SIM-001-S04-0096","SCOREA","Score A",0,"Baseline","2025-08-31",43.4,,"Y"
+"SIM-001","SIM-001-S04-0096","SCOREA","Score A",3,"Month 3","2025-12-10",43.5,,
+"SIM-001","SIM-001-S01-0252","SCOREA","Score A",0,"Baseline","2025-09-01",47.1,,"Y"
+"SIM-001","SIM-001-S01-0252","SCOREA","Score A",3,"Month 3","2025-12-08",53,,
+"SIM-001","SIM-001-S01-0253","SCOREA","Score A",0,"Baseline","2025-09-01",31.1,,"Y"
+"SIM-001","SIM-001-S01-0253","SCOREA","Score A",3,"Month 3","2025-11-28",37.6,,
+"SIM-001","SIM-001-S02-0159","SCOREA","Score A",0,"Baseline","2025-09-01",56.4,,"Y"
+"SIM-001","SIM-001-S02-0159","SCOREA","Score A",3,"Month 3","2025-12-01",58.7,,
+"SIM-001","SIM-001-S04-0097","SCOREA","Score A",0,"Baseline","2025-09-01",33.8,,"Y"
+"SIM-001","SIM-001-S04-0097","SCOREA","Score A",3,"Month 3","2025-12-04",29.7,,
+"SIM-001","SIM-001-S04-0098","SCOREA","Score A",0,"Baseline","2025-09-01",62.5,,"Y"
+"SIM-001","SIM-001-S04-0098","SCOREA","Score A",3,"Month 3","2025-12-05",56.1,,
+"SIM-001","SIM-001-S04-0099","SCOREA","Score A",0,"Baseline","2025-09-01",56.9,,"Y"
+"SIM-001","SIM-001-S01-0254","SCOREA","Score A",0,"Baseline","2025-09-02",56.3,,"Y"
+"SIM-001","SIM-001-S01-0254","SCOREA","Score A",3,"Month 3","2025-12-08",62.5,,
+"SIM-001","SIM-001-S03-0070","SCOREA","Score A",0,"Baseline","2025-09-02",42.2,,"Y"
+"SIM-001","SIM-001-S03-0070","SCOREA","Score A",3,"Month 3","2025-11-29",43,,
+"SIM-001","SIM-001-S02-0160","SCOREA","Score A",0,"Baseline","2025-09-03",43.5,,"Y"
+"SIM-001","SIM-001-S02-0160","SCOREA","Score A",3,"Month 3","2025-11-30",42.4,,
+"SIM-001","SIM-001-S03-0071","SCOREA","Score A",0,"Baseline","2025-09-03",48,,"Y"
+"SIM-001","SIM-001-S03-0071","SCOREA","Score A",3,"Month 3","2025-12-08",47.4,,
+"SIM-001","SIM-001-S04-0100","SCOREA","Score A",0,"Baseline","2025-09-03",35.3,,"Y"
+"SIM-001","SIM-001-S04-0100","SCOREA","Score A",3,"Month 3","2025-12-08",39,,
+"SIM-001","SIM-001-S04-0101","SCOREA","Score A",0,"Baseline","2025-09-03",42.8,,"Y"
+"SIM-001","SIM-001-S04-0101","SCOREA","Score A",3,"Month 3","2025-12-02",45.2,,
+"SIM-001","SIM-001-S01-0255","SCOREA","Score A",0,"Baseline","2025-09-04",46.5,,"Y"
+"SIM-001","SIM-001-S01-0255","SCOREA","Score A",3,"Month 3","2025-12-03",46.4,,
+"SIM-001","SIM-001-S02-0161","SCOREA","Score A",0,"Baseline","2025-09-04",55.7,,"Y"
+"SIM-001","SIM-001-S02-0161","SCOREA","Score A",3,"Month 3","2025-12-13",53,,
+"SIM-001","SIM-001-S02-0162","SCOREA","Score A",0,"Baseline","2025-09-04",51,,"Y"
+"SIM-001","SIM-001-S02-0162","SCOREA","Score A",3,"Month 3","2025-12-02",53.5,,
+"SIM-001","SIM-001-S04-0102","SCOREA","Score A",0,"Baseline","2025-09-04",61.8,,"Y"
+"SIM-001","SIM-001-S04-0102","SCOREA","Score A",3,"Month 3","2025-12-01",61.8,,
+"SIM-001","SIM-001-S02-0163","SCOREA","Score A",0,"Baseline","2025-09-05",44.9,,"Y"
+"SIM-001","SIM-001-S02-0163","SCOREA","Score A",3,"Month 3","2025-12-12",42.6,,
+"SIM-001","SIM-001-S02-0164","SCOREA","Score A",0,"Baseline","2025-09-06",57,,"Y"
+"SIM-001","SIM-001-S02-0164","SCOREA","Score A",3,"Month 3","2025-11-24",65.5,,
+"SIM-001","SIM-001-S02-0165","SCOREA","Score A",0,"Baseline","2025-09-06",59.5,,"Y"
+"SIM-001","SIM-001-S02-0165","SCOREA","Score A",3,"Month 3","2025-12-07",71.4,,
+"SIM-001","SIM-001-S04-0103","SCOREA","Score A",0,"Baseline","2025-09-06",43.2,,"Y"
+"SIM-001","SIM-001-S04-0103","SCOREA","Score A",3,"Month 3","2025-12-10",44.8,,
+"SIM-001","SIM-001-S01-0256","SCOREA","Score A",0,"Baseline","2025-09-07",60.2,,"Y"
+"SIM-001","SIM-001-S01-0256","SCOREA","Score A",3,"Month 3","2025-11-25",56.9,,
+"SIM-001","SIM-001-S01-0257","SCOREA","Score A",0,"Baseline","2025-09-07",52.1,,"Y"
+"SIM-001","SIM-001-S01-0257","SCOREA","Score A",3,"Month 3","2025-12-03",47.1,,
+"SIM-001","SIM-001-S02-0166","SCOREA","Score A",0,"Baseline","2025-09-07",50.4,,"Y"
+"SIM-001","SIM-001-S02-0166","SCOREA","Score A",3,"Month 3","2025-12-05",53.2,,
+"SIM-001","SIM-001-S02-0167","SCOREA","Score A",0,"Baseline","2025-09-07",37,,"Y"
+"SIM-001","SIM-001-S02-0167","SCOREA","Score A",3,"Month 3","2025-12-02",42.4,,
+"SIM-001","SIM-001-S02-0168","SCOREA","Score A",0,"Baseline","2025-09-07",49.5,,"Y"
+"SIM-001","SIM-001-S02-0168","SCOREA","Score A",3,"Month 3","2025-11-30",53.6,,
+"SIM-001","SIM-001-S02-0169","SCOREA","Score A",0,"Baseline","2025-09-07",52.8,,"Y"
+"SIM-001","SIM-001-S02-0169","SCOREA","Score A",3,"Month 3","2025-12-07",47.1,,
+"SIM-001","SIM-001-S04-0104","SCOREA","Score A",0,"Baseline","2025-09-07",31.6,,"Y"
+"SIM-001","SIM-001-S04-0104","SCOREA","Score A",3,"Month 3","2025-12-06",32.2,,
+"SIM-001","SIM-001-S01-0258","SCOREA","Score A",0,"Baseline","2025-09-08",47.3,,"Y"
+"SIM-001","SIM-001-S01-0258","SCOREA","Score A",3,"Month 3","2025-12-13",43.6,,
+"SIM-001","SIM-001-S02-0170","SCOREA","Score A",0,"Baseline","2025-09-08",58.9,,"Y"
+"SIM-001","SIM-001-S02-0170","SCOREA","Score A",3,"Month 3","2025-12-06",68.7,,
+"SIM-001","SIM-001-S02-0171","SCOREA","Score A",0,"Baseline","2025-09-08",27.3,,"Y"
+"SIM-001","SIM-001-S02-0171","SCOREA","Score A",3,"Month 3","2025-12-16",33.2,,
+"SIM-001","SIM-001-S02-0172","SCOREA","Score A",0,"Baseline","2025-09-08",47.3,,"Y"
+"SIM-001","SIM-001-S02-0172","SCOREA","Score A",3,"Month 3","2025-12-06",50.1,,
+"SIM-001","SIM-001-S02-0173","SCOREA","Score A",0,"Baseline","2025-09-08",41.7,,"Y"
+"SIM-001","SIM-001-S02-0173","SCOREA","Score A",3,"Month 3","2025-12-08",44.3,,
+"SIM-001","SIM-001-S03-0072","SCOREA","Score A",0,"Baseline","2025-09-08",46.2,,"Y"
+"SIM-001","SIM-001-S03-0073","SCOREA","Score A",0,"Baseline","2025-09-08",41.6,,"Y"
+"SIM-001","SIM-001-S03-0073","SCOREA","Score A",3,"Month 3","2025-12-06",34.7,,
+"SIM-001","SIM-001-S04-0105","SCOREA","Score A",0,"Baseline","2025-09-08",49.5,,"Y"
+"SIM-001","SIM-001-S04-0106","SCOREA","Score A",0,"Baseline","2025-09-08",39.8,,"Y"
+"SIM-001","SIM-001-S04-0106","SCOREA","Score A",3,"Month 3","2025-12-11",46.4,,
+"SIM-001","SIM-001-S04-0107","SCOREA","Score A",0,"Baseline","2025-09-09",51,,"Y"
+"SIM-001","SIM-001-S04-0107","SCOREA","Score A",3,"Month 3","2025-12-15",59.1,,
+"SIM-001","SIM-001-S04-0108","SCOREA","Score A",0,"Baseline","2025-09-09",51.8,,"Y"
+"SIM-001","SIM-001-S04-0108","SCOREA","Score A",3,"Month 3","2025-12-06",44.6,,
+"SIM-001","SIM-001-S01-0259","SCOREA","Score A",0,"Baseline","2025-09-10",66.8,,"Y"
+"SIM-001","SIM-001-S01-0259","SCOREA","Score A",3,"Month 3","2025-12-09",77.4,,
+"SIM-001","SIM-001-S01-0260","SCOREA","Score A",0,"Baseline","2025-09-10",46.4,,"Y"
+"SIM-001","SIM-001-S02-0174","SCOREA","Score A",0,"Baseline","2025-09-10",45,,"Y"
+"SIM-001","SIM-001-S02-0174","SCOREA","Score A",3,"Month 3","2025-12-04",42.5,,
+"SIM-001","SIM-001-S03-0074","SCOREA","Score A",0,"Baseline","2025-09-10",38.7,,"Y"
+"SIM-001","SIM-001-S03-0074","SCOREA","Score A",3,"Month 3","2025-12-03",46.9,,
+"SIM-001","SIM-001-S04-0109","SCOREA","Score A",0,"Baseline","2025-09-10",47.8,,"Y"
+"SIM-001","SIM-001-S04-0109","SCOREA","Score A",3,"Month 3","2025-12-15",50.7,,
+"SIM-001","SIM-001-S03-0075","SCOREA","Score A",0,"Baseline","2025-09-11",59.5,,"Y"
+"SIM-001","SIM-001-S03-0075","SCOREA","Score A",3,"Month 3","2025-12-13",69.6,,
+"SIM-001","SIM-001-S04-0110","SCOREA","Score A",0,"Baseline","2025-09-11",58.8,,"Y"
+"SIM-001","SIM-001-S04-0110","SCOREA","Score A",3,"Month 3","2025-12-11",63,,
+"SIM-001","SIM-001-S04-0111","SCOREA","Score A",0,"Baseline","2025-09-11",58,,"Y"
+"SIM-001","SIM-001-S04-0111","SCOREA","Score A",3,"Month 3","2025-12-15",54.4,,
+"SIM-001","SIM-001-S01-0261","SCOREA","Score A",0,"Baseline","2025-09-12",68.5,,"Y"
+"SIM-001","SIM-001-S01-0261","SCOREA","Score A",3,"Month 3","2025-12-21",67.8,,
+"SIM-001","SIM-001-S04-0112","SCOREA","Score A",0,"Baseline","2025-09-12",70.4,,"Y"
+"SIM-001","SIM-001-S04-0112","SCOREA","Score A",3,"Month 3","2025-12-14",75.2,,
+"SIM-001","SIM-001-S04-0113","SCOREA","Score A",0,"Baseline","2025-09-12",67.5,,"Y"
+"SIM-001","SIM-001-S04-0113","SCOREA","Score A",3,"Month 3","2025-12-11",73.9,,
+"SIM-001","SIM-001-S04-0114","SCOREA","Score A",0,"Baseline","2025-09-12",52.2,,"Y"
+"SIM-001","SIM-001-S04-0114","SCOREA","Score A",3,"Month 3","2025-12-13",54.5,,
+"SIM-001","SIM-001-S04-0115","SCOREA","Score A",0,"Baseline","2025-09-12",42.7,,"Y"
+"SIM-001","SIM-001-S01-0262","SCOREA","Score A",0,"Baseline","2025-09-13",56.8,,"Y"
+"SIM-001","SIM-001-S01-0262","SCOREA","Score A",3,"Month 3","2025-12-19",60.2,,
+"SIM-001","SIM-001-S01-0263","SCOREA","Score A",0,"Baseline","2025-09-13",28,,"Y"
+"SIM-001","SIM-001-S01-0263","SCOREA","Score A",3,"Month 3","2025-12-15",27.4,,
+"SIM-001","SIM-001-S01-0264","SCOREA","Score A",0,"Baseline","2025-09-13",52.9,,"Y"
+"SIM-001","SIM-001-S01-0264","SCOREA","Score A",3,"Month 3","2025-12-12",54.3,,
+"SIM-001","SIM-001-S02-0175","SCOREA","Score A",0,"Baseline","2025-09-13",52.4,,"Y"
+"SIM-001","SIM-001-S02-0175","SCOREA","Score A",3,"Month 3","2025-12-04",53.9,,
+"SIM-001","SIM-001-S03-0076","SCOREA","Score A",0,"Baseline","2025-09-13",65.8,,"Y"
+"SIM-001","SIM-001-S03-0076","SCOREA","Score A",3,"Month 3","2025-12-12",66.4,,
+"SIM-001","SIM-001-S03-0077","SCOREA","Score A",0,"Baseline","2025-09-13",61.4,,"Y"
+"SIM-001","SIM-001-S03-0077","SCOREA","Score A",3,"Month 3","2025-12-18",69.2,,
+"SIM-001","SIM-001-S01-0265","SCOREA","Score A",0,"Baseline","2025-09-14",50.1,,"Y"
+"SIM-001","SIM-001-S01-0265","SCOREA","Score A",3,"Month 3","2025-12-11",54.9,,
+"SIM-001","SIM-001-S01-0266","SCOREA","Score A",0,"Baseline","2025-09-14",55.7,,"Y"
+"SIM-001","SIM-001-S01-0266","SCOREA","Score A",3,"Month 3","2025-12-09",50.9,,
+"SIM-001","SIM-001-S02-0176","SCOREA","Score A",0,"Baseline","2025-09-14",60.2,,"Y"
+"SIM-001","SIM-001-S02-0176","SCOREA","Score A",3,"Month 3","2025-12-07",51.2,,
+"SIM-001","SIM-001-S02-0177","SCOREA","Score A",0,"Baseline","2025-09-14",51.4,,"Y"
+"SIM-001","SIM-001-S02-0177","SCOREA","Score A",3,"Month 3","2025-12-08",46.2,,
+"SIM-001","SIM-001-S03-0078","SCOREA","Score A",0,"Baseline","2025-09-14",29.9,,"Y"
+"SIM-001","SIM-001-S03-0078","SCOREA","Score A",3,"Month 3","2025-12-17",31.3,,
+"SIM-001","SIM-001-S04-0116","SCOREA","Score A",0,"Baseline","2025-09-14",62,,"Y"
+"SIM-001","SIM-001-S04-0116","SCOREA","Score A",3,"Month 3","2025-12-11",68.8,,
+"SIM-001","SIM-001-S04-0117","SCOREA","Score A",0,"Baseline","2025-09-14",41.7,,"Y"
+"SIM-001","SIM-001-S04-0117","SCOREA","Score A",3,"Month 3","2025-12-07",44,,
+"SIM-001","SIM-001-S01-0267","SCOREA","Score A",0,"Baseline","2025-09-15",60.2,,"Y"
+"SIM-001","SIM-001-S01-0267","SCOREA","Score A",3,"Month 3","2025-12-10",61,,
+"SIM-001","SIM-001-S01-0268","SCOREA","Score A",0,"Baseline","2025-09-15",24.8,,"Y"
+"SIM-001","SIM-001-S01-0268","SCOREA","Score A",3,"Month 3","2025-12-21",21.3,,
+"SIM-001","SIM-001-S02-0178","SCOREA","Score A",0,"Baseline","2025-09-15",52.8,,"Y"
+"SIM-001","SIM-001-S02-0178","SCOREA","Score A",3,"Month 3","2025-12-10",55.5,,
+"SIM-001","SIM-001-S02-0179","SCOREA","Score A",0,"Baseline","2025-09-15",63.2,,"Y"
+"SIM-001","SIM-001-S02-0179","SCOREA","Score A",3,"Month 3","2025-12-18",68.5,,
+"SIM-001","SIM-001-S02-0180","SCOREA","Score A",0,"Baseline","2025-09-15",57.1,,"Y"
+"SIM-001","SIM-001-S02-0180","SCOREA","Score A",3,"Month 3","2025-12-14",52.6,,
+"SIM-001","SIM-001-S04-0118","SCOREA","Score A",0,"Baseline","2025-09-15",47.7,,"Y"
+"SIM-001","SIM-001-S04-0118","SCOREA","Score A",3,"Month 3","2025-12-21",54.2,,
+"SIM-001","SIM-001-S04-0119","SCOREA","Score A",0,"Baseline","2025-09-15",45.9,,"Y"
+"SIM-001","SIM-001-S04-0119","SCOREA","Score A",3,"Month 3","2025-12-24",55.6,,
+"SIM-001","SIM-001-S01-0269","SCOREA","Score A",0,"Baseline","2025-09-16",66.2,,"Y"
+"SIM-001","SIM-001-S01-0269","SCOREA","Score A",3,"Month 3","2025-12-08",75.1,,
+"SIM-001","SIM-001-S04-0120","SCOREA","Score A",0,"Baseline","2025-09-16",34.3,,"Y"
+"SIM-001","SIM-001-S04-0120","SCOREA","Score A",3,"Month 3","2025-12-20",45.2,,
+"SIM-001","SIM-001-S01-0270","SCOREA","Score A",0,"Baseline","2025-09-17",54.4,,"Y"
+"SIM-001","SIM-001-S01-0270","SCOREA","Score A",3,"Month 3","2025-12-18",60.8,,
+"SIM-001","SIM-001-S01-0271","SCOREA","Score A",0,"Baseline","2025-09-17",33.9,,"Y"
+"SIM-001","SIM-001-S01-0271","SCOREA","Score A",3,"Month 3","2025-12-21",23,,
+"SIM-001","SIM-001-S02-0181","SCOREA","Score A",0,"Baseline","2025-09-17",40.8,,"Y"
+"SIM-001","SIM-001-S02-0181","SCOREA","Score A",3,"Month 3","2025-12-23",40.5,,
+"SIM-001","SIM-001-S04-0121","SCOREA","Score A",0,"Baseline","2025-09-17",53.9,,"Y"
+"SIM-001","SIM-001-S04-0121","SCOREA","Score A",3,"Month 3","2025-12-16",49.7,,
+"SIM-001","SIM-001-S01-0272","SCOREA","Score A",0,"Baseline","2025-09-18",50.4,,"Y"
+"SIM-001","SIM-001-S01-0272","SCOREA","Score A",3,"Month 3","2025-12-16",54.4,,
+"SIM-001","SIM-001-S02-0182","SCOREA","Score A",0,"Baseline","2025-09-18",27,,"Y"
+"SIM-001","SIM-001-S02-0182","SCOREA","Score A",3,"Month 3","2025-12-13",35.5,,
+"SIM-001","SIM-001-S04-0122","SCOREA","Score A",0,"Baseline","2025-09-18",38,,"Y"
+"SIM-001","SIM-001-S04-0122","SCOREA","Score A",3,"Month 3","2025-12-27",37.6,,
+"SIM-001","SIM-001-S01-0273","SCOREA","Score A",0,"Baseline","2025-09-19",45,,"Y"
+"SIM-001","SIM-001-S01-0273","SCOREA","Score A",3,"Month 3","2025-12-20",55.4,,
+"SIM-001","SIM-001-S01-0274","SCOREA","Score A",0,"Baseline","2025-09-19",48.3,,"Y"
+"SIM-001","SIM-001-S01-0274","SCOREA","Score A",3,"Month 3","2025-12-21",59.5,,
+"SIM-001","SIM-001-S02-0183","SCOREA","Score A",0,"Baseline","2025-09-19",42.1,,"Y"
+"SIM-001","SIM-001-S02-0183","SCOREA","Score A",3,"Month 3","2025-12-21",42.8,,
+"SIM-001","SIM-001-S02-0184","SCOREA","Score A",0,"Baseline","2025-09-19",42.1,,"Y"
+"SIM-001","SIM-001-S02-0184","SCOREA","Score A",3,"Month 3","2025-12-18",34,,
+"SIM-001","SIM-001-S04-0123","SCOREA","Score A",0,"Baseline","2025-09-19",51.4,,"Y"
+"SIM-001","SIM-001-S04-0123","SCOREA","Score A",3,"Month 3","2025-12-19",57.8,,
+"SIM-001","SIM-001-S04-0124","SCOREA","Score A",0,"Baseline","2025-09-19",52.5,,"Y"
+"SIM-001","SIM-001-S04-0124","SCOREA","Score A",3,"Month 3","2025-12-15",53.6,,
+"SIM-001","SIM-001-S04-0125","SCOREA","Score A",0,"Baseline","2025-09-19",40,,"Y"
+"SIM-001","SIM-001-S04-0125","SCOREA","Score A",3,"Month 3","2025-12-29",38.1,,
+"SIM-001","SIM-001-S01-0275","SCOREA","Score A",0,"Baseline","2025-09-20",42.2,,"Y"
+"SIM-001","SIM-001-S01-0275","SCOREA","Score A",3,"Month 3","2025-12-26",47.4,,
+"SIM-001","SIM-001-S01-0276","SCOREA","Score A",0,"Baseline","2025-09-20",49.5,,"Y"
+"SIM-001","SIM-001-S01-0276","SCOREA","Score A",3,"Month 3","2025-12-21",48.8,,
+"SIM-001","SIM-001-S02-0185","SCOREA","Score A",0,"Baseline","2025-09-20",69.4,,"Y"
+"SIM-001","SIM-001-S02-0186","SCOREA","Score A",0,"Baseline","2025-09-20",37.6,,"Y"
+"SIM-001","SIM-001-S02-0186","SCOREA","Score A",3,"Month 3","2025-12-22",44.6,,
+"SIM-001","SIM-001-S03-0079","SCOREA","Score A",0,"Baseline","2025-09-21",40.2,,"Y"
+"SIM-001","SIM-001-S03-0079","SCOREA","Score A",3,"Month 3","2025-12-08",29.7,,
+"SIM-001","SIM-001-S02-0187","SCOREA","Score A",0,"Baseline","2025-09-22",46.8,,"Y"
+"SIM-001","SIM-001-S02-0188","SCOREA","Score A",0,"Baseline","2025-09-22",45.3,,"Y"
+"SIM-001","SIM-001-S02-0188","SCOREA","Score A",3,"Month 3","2025-12-30",45.5,,
+"SIM-001","SIM-001-S01-0277","SCOREA","Score A",0,"Baseline","2025-09-23",48.8,,"Y"
+"SIM-001","SIM-001-S01-0277","SCOREA","Score A",3,"Month 3","2026-01-01",55.2,,
+"SIM-001","SIM-001-S04-0126","SCOREA","Score A",0,"Baseline","2025-09-24",59.4,,"Y"
+"SIM-001","SIM-001-S04-0126","SCOREA","Score A",3,"Month 3","2025-12-26",67.5,,
+"SIM-001","SIM-001-S01-0278","SCOREA","Score A",0,"Baseline","2025-09-25",42.4,,"Y"
+"SIM-001","SIM-001-S01-0278","SCOREA","Score A",3,"Month 3","2025-12-29",44.9,,
+"SIM-001","SIM-001-S01-0279","SCOREA","Score A",0,"Baseline","2025-09-25",52.9,,"Y"
+"SIM-001","SIM-001-S01-0279","SCOREA","Score A",3,"Month 3","2026-01-03",60.6,,
+"SIM-001","SIM-001-S03-0080","SCOREA","Score A",0,"Baseline","2025-09-25",49.6,,"Y"
+"SIM-001","SIM-001-S03-0080","SCOREA","Score A",3,"Month 3","2025-12-19",48.7,,
+"SIM-001","SIM-001-S03-0081","SCOREA","Score A",0,"Baseline","2025-09-25",54.7,,"Y"
+"SIM-001","SIM-001-S03-0081","SCOREA","Score A",3,"Month 3","2025-12-26",60.3,,
+"SIM-001","SIM-001-S04-0127","SCOREA","Score A",0,"Baseline","2025-09-25",42.2,,"Y"
+"SIM-001","SIM-001-S04-0127","SCOREA","Score A",3,"Month 3","2025-12-30",38.3,,
+"SIM-001","SIM-001-S01-0280","SCOREA","Score A",0,"Baseline","2025-09-26",48.3,,"Y"
+"SIM-001","SIM-001-S01-0280","SCOREA","Score A",3,"Month 3","2026-01-01",40.6,,
+"SIM-001","SIM-001-S04-0128","SCOREA","Score A",0,"Baseline","2025-09-27",39.6,,"Y"
+"SIM-001","SIM-001-S04-0128","SCOREA","Score A",3,"Month 3","2025-12-13",30,,
+"SIM-001","SIM-001-S01-0281","SCOREA","Score A",0,"Baseline","2025-09-28",66.9,,"Y"
+"SIM-001","SIM-001-S01-0281","SCOREA","Score A",3,"Month 3","2025-12-18",64.5,,
+"SIM-001","SIM-001-S03-0082","SCOREA","Score A",0,"Baseline","2025-09-28",57.2,,"Y"
+"SIM-001","SIM-001-S03-0082","SCOREA","Score A",3,"Month 3","2026-01-05",63.7,,
+"SIM-001","SIM-001-S02-0189","SCOREA","Score A",0,"Baseline","2025-09-29",69.6,,"Y"
+"SIM-001","SIM-001-S04-0129","SCOREA","Score A",0,"Baseline","2025-09-29",70.4,,"Y"
+"SIM-001","SIM-001-S04-0129","SCOREA","Score A",3,"Month 3","2025-12-26",67.6,,
+"SIM-001","SIM-001-S04-0130","SCOREA","Score A",0,"Baseline","2025-09-30",52.5,,"Y"
+"SIM-001","SIM-001-S04-0131","SCOREA","Score A",0,"Baseline","2025-09-30",77,,"Y"
+"SIM-001","SIM-001-S04-0131","SCOREA","Score A",3,"Month 3","2025-12-29",80.7,,
+"SIM-001","SIM-001-S04-0132","SCOREA","Score A",0,"Baseline","2025-09-30",56.3,,"Y"
+"SIM-001","SIM-001-S04-0132","SCOREA","Score A",3,"Month 3","2025-12-30",60.5,,
+"SIM-001","SIM-001-S01-0282","SCOREA","Score A",0,"Baseline","2025-10-01",47.1,,"Y"
+"SIM-001","SIM-001-S01-0282","SCOREA","Score A",3,"Month 3","2026-01-03",41.8,,
+"SIM-001","SIM-001-S01-0283","SCOREA","Score A",0,"Baseline","2025-10-01",76,,"Y"
+"SIM-001","SIM-001-S01-0284","SCOREA","Score A",0,"Baseline","2025-10-01",81.9,,"Y"
+"SIM-001","SIM-001-S01-0284","SCOREA","Score A",3,"Month 3","2025-12-30",79,,
+"SIM-001","SIM-001-S04-0133","SCOREA","Score A",0,"Baseline","2025-10-01",53.1,,"Y"
+"SIM-001","SIM-001-S04-0134","SCOREA","Score A",0,"Baseline","2025-10-01",36.3,,"Y"
+"SIM-001","SIM-001-S04-0134","SCOREA","Score A",3,"Month 3","2026-01-01",31.7,,
+"SIM-001","SIM-001-S01-0285","SCOREA","Score A",0,"Baseline","2025-10-02",70.4,,"Y"
+"SIM-001","SIM-001-S02-0190","SCOREA","Score A",0,"Baseline","2025-10-02",34.3,,"Y"
+"SIM-001","SIM-001-S02-0190","SCOREA","Score A",3,"Month 3","2026-01-06",34.6,,
+"SIM-001","SIM-001-S02-0191","SCOREA","Score A",0,"Baseline","2025-10-02",54.8,,"Y"
+"SIM-001","SIM-001-S02-0192","SCOREA","Score A",0,"Baseline","2025-10-02",68.2,,"Y"
+"SIM-001","SIM-001-S02-0192","SCOREA","Score A",3,"Month 3","2026-01-04",69.1,,
+"SIM-001","SIM-001-S02-0193","SCOREA","Score A",0,"Baseline","2025-10-02",45.4,,"Y"
+"SIM-001","SIM-001-S02-0193","SCOREA","Score A",3,"Month 3","2025-12-27",47.1,,
+"SIM-001","SIM-001-S03-0083","SCOREA","Score A",0,"Baseline","2025-10-02",65.2,,"Y"
+"SIM-001","SIM-001-S03-0084","SCOREA","Score A",0,"Baseline","2025-10-02",42,,"Y"
+"SIM-001","SIM-001-S03-0084","SCOREA","Score A",3,"Month 3","2025-12-31",46.9,,
+"SIM-001","SIM-001-S04-0135","SCOREA","Score A",0,"Baseline","2025-10-02",44.3,,"Y"
+"SIM-001","SIM-001-S01-0286","SCOREA","Score A",0,"Baseline","2025-10-03",49.9,,"Y"
+"SIM-001","SIM-001-S01-0287","SCOREA","Score A",0,"Baseline","2025-10-03",40.4,,"Y"
+"SIM-001","SIM-001-S01-0287","SCOREA","Score A",3,"Month 3","2025-12-26",37.6,,
+"SIM-001","SIM-001-S02-0194","SCOREA","Score A",0,"Baseline","2025-10-03",54.7,,"Y"
+"SIM-001","SIM-001-S02-0194","SCOREA","Score A",3,"Month 3","2025-12-26",57.2,,
+"SIM-001","SIM-001-S04-0136","SCOREA","Score A",0,"Baseline","2025-10-03",53.1,,"Y"
+"SIM-001","SIM-001-S01-0288","SCOREA","Score A",0,"Baseline","2025-10-04",59.8,,"Y"
+"SIM-001","SIM-001-S02-0195","SCOREA","Score A",0,"Baseline","2025-10-04",49.5,,"Y"
+"SIM-001","SIM-001-S02-0195","SCOREA","Score A",3,"Month 3","2026-01-03",52.6,,
+"SIM-001","SIM-001-S02-0196","SCOREA","Score A",0,"Baseline","2025-10-04",44.1,,"Y"
+"SIM-001","SIM-001-S02-0196","SCOREA","Score A",3,"Month 3","2026-01-03",42.9,,
+"SIM-001","SIM-001-S03-0085","SCOREA","Score A",0,"Baseline","2025-10-04",46.8,,"Y"
+"SIM-001","SIM-001-S04-0137","SCOREA","Score A",0,"Baseline","2025-10-04",37.9,,"Y"
+"SIM-001","SIM-001-S04-0137","SCOREA","Score A",3,"Month 3","2026-01-02",44.5,,
+"SIM-001","SIM-001-S01-0289","SCOREA","Score A",0,"Baseline","2025-10-05",27.2,,"Y"
+"SIM-001","SIM-001-S02-0197","SCOREA","Score A",0,"Baseline","2025-10-05",47.5,,"Y"
+"SIM-001","SIM-001-S03-0086","SCOREA","Score A",0,"Baseline","2025-10-05",36.3,,"Y"
+"SIM-001","SIM-001-S03-0086","SCOREA","Score A",3,"Month 3","2026-01-06",28.4,,
+"SIM-001","SIM-001-S04-0138","SCOREA","Score A",0,"Baseline","2025-10-05",48.9,,"Y"
+"SIM-001","SIM-001-S04-0138","SCOREA","Score A",3,"Month 3","2026-01-02",49.2,,
+"SIM-001","SIM-001-S01-0290","SCOREA","Score A",0,"Baseline","2025-10-06",43.6,,"Y"
+"SIM-001","SIM-001-S01-0291","SCOREA","Score A",0,"Baseline","2025-10-06",45.8,,"Y"
+"SIM-001","SIM-001-S01-0291","SCOREA","Score A",3,"Month 3","2025-12-29",52,,
+"SIM-001","SIM-001-S01-0292","SCOREA","Score A",0,"Baseline","2025-10-06",43.6,,"Y"
+"SIM-001","SIM-001-S01-0292","SCOREA","Score A",3,"Month 3","2025-12-28",45.7,,
+"SIM-001","SIM-001-S01-0293","SCOREA","Score A",0,"Baseline","2025-10-06",41,,"Y"
+"SIM-001","SIM-001-S01-0293","SCOREA","Score A",3,"Month 3","2026-01-02",41.4,,
+"SIM-001","SIM-001-S02-0198","SCOREA","Score A",0,"Baseline","2025-10-06",53.6,,"Y"
+"SIM-001","SIM-001-S02-0198","SCOREA","Score A",3,"Month 3","2026-01-04",59.5,,
+"SIM-001","SIM-001-S03-0087","SCOREA","Score A",0,"Baseline","2025-10-06",57.3,,"Y"
+"SIM-001","SIM-001-S04-0139","SCOREA","Score A",0,"Baseline","2025-10-06",51.9,,"Y"
+"SIM-001","SIM-001-S04-0139","SCOREA","Score A",3,"Month 3","2025-12-31",39.8,,
+"SIM-001","SIM-001-S01-0294","SCOREA","Score A",0,"Baseline","2025-10-07",44.8,,"Y"
+"SIM-001","SIM-001-S01-0295","SCOREA","Score A",0,"Baseline","2025-10-07",62.5,,"Y"
+"SIM-001","SIM-001-S02-0199","SCOREA","Score A",0,"Baseline","2025-10-07",52.2,,"Y"
+"SIM-001","SIM-001-S02-0200","SCOREA","Score A",0,"Baseline","2025-10-07",46,,"Y"
+"SIM-001","SIM-001-S02-0200","SCOREA","Score A",3,"Month 3","2026-01-06",43.6,,
+"SIM-001","SIM-001-S03-0088","SCOREA","Score A",0,"Baseline","2025-10-07",71.8,,"Y"
+"SIM-001","SIM-001-S04-0140","SCOREA","Score A",0,"Baseline","2025-10-07",41.2,,"Y"
+"SIM-001","SIM-001-S04-0141","SCOREA","Score A",0,"Baseline","2025-10-07",69.7,,"Y"
+"SIM-001","SIM-001-S04-0141","SCOREA","Score A",3,"Month 3","2026-01-06",70.7,,
+"SIM-001","SIM-001-S04-0142","SCOREA","Score A",0,"Baseline","2025-10-07",59.2,,"Y"
+"SIM-001","SIM-001-S01-0296","SCOREA","Score A",0,"Baseline","2025-10-08",47.3,,"Y"
+"SIM-001","SIM-001-S01-0296","SCOREA","Score A",3,"Month 3","2025-12-29",54.2,,
+"SIM-001","SIM-001-S01-0297","SCOREA","Score A",0,"Baseline","2025-10-09",49,,"Y"
+"SIM-001","SIM-001-S01-0297","SCOREA","Score A",3,"Month 3","2026-01-01",46.9,,
+"SIM-001","SIM-001-S02-0201","SCOREA","Score A",0,"Baseline","2025-10-09",62,,"Y"
+"SIM-001","SIM-001-S02-0202","SCOREA","Score A",0,"Baseline","2025-10-09",56,,"Y"
+"SIM-001","SIM-001-S02-0203","SCOREA","Score A",0,"Baseline","2025-10-09",59.5,,"Y"
+"SIM-001","SIM-001-S04-0143","SCOREA","Score A",0,"Baseline","2025-10-10",70.3,,"Y"
+"SIM-001","SIM-001-S04-0143","SCOREA","Score A",3,"Month 3","2026-01-04",71.4,,
+"SIM-001","SIM-001-S04-0144","SCOREA","Score A",0,"Baseline","2025-10-10",55.5,,"Y"
+"SIM-001","SIM-001-S04-0145","SCOREA","Score A",0,"Baseline","2025-10-10",50.5,,"Y"
+"SIM-001","SIM-001-S01-0298","SCOREA","Score A",0,"Baseline","2025-10-11",39.1,,"Y"
+"SIM-001","SIM-001-S01-0299","SCOREA","Score A",0,"Baseline","2025-10-11",69.4,,"Y"
+"SIM-001","SIM-001-S04-0146","SCOREA","Score A",0,"Baseline","2025-10-11",57.2,,"Y"
+"SIM-001","SIM-001-S04-0146","SCOREA","Score A",3,"Month 3","2026-01-04",55.4,,
+"SIM-001","SIM-001-S04-0147","SCOREA","Score A",0,"Baseline","2025-10-11",47.4,,"Y"
+"SIM-001","SIM-001-S01-0300","SCOREA","Score A",0,"Baseline","2025-10-13",48.5,,"Y"
+"SIM-001","SIM-001-S01-0301","SCOREA","Score A",0,"Baseline","2025-10-13",32.2,,"Y"
+"SIM-001","SIM-001-S02-0204","SCOREA","Score A",0,"Baseline","2025-10-13",58.1,,"Y"
+"SIM-001","SIM-001-S02-0205","SCOREA","Score A",0,"Baseline","2025-10-14",65.9,,"Y"
+"SIM-001","SIM-001-S01-0302","SCOREA","Score A",0,"Baseline","2025-10-15",50,,"Y"
+"SIM-001","SIM-001-S04-0148","SCOREA","Score A",0,"Baseline","2025-10-15",54.3,,"Y"
+"SIM-001","SIM-001-S04-0149","SCOREA","Score A",0,"Baseline","2025-10-15",38.3,,"Y"
+"SIM-001","SIM-001-S01-0303","SCOREA","Score A",0,"Baseline","2025-10-17",41.6,,"Y"
+"SIM-001","SIM-001-S02-0206","SCOREA","Score A",0,"Baseline","2025-10-17",56.1,,"Y"
+"SIM-001","SIM-001-S02-0207","SCOREA","Score A",0,"Baseline","2025-10-17",58.2,,"Y"
+"SIM-001","SIM-001-S02-0208","SCOREA","Score A",0,"Baseline","2025-10-17",64,,"Y"
+"SIM-001","SIM-001-S03-0089","SCOREA","Score A",0,"Baseline","2025-10-17",64,,"Y"
+"SIM-001","SIM-001-S04-0150","SCOREA","Score A",0,"Baseline","2025-10-17",25.4,,"Y"
+"SIM-001","SIM-001-S04-0151","SCOREA","Score A",0,"Baseline","2025-10-18",48.6,,"Y"
+"SIM-001","SIM-001-S04-0152","SCOREA","Score A",0,"Baseline","2025-10-18",46.9,,"Y"
+"SIM-001","SIM-001-S01-0304","SCOREA","Score A",0,"Baseline","2025-10-19",49.6,,"Y"
+"SIM-001","SIM-001-S03-0090","SCOREA","Score A",0,"Baseline","2025-10-19",53.4,,"Y"
+"SIM-001","SIM-001-S03-0091","SCOREA","Score A",0,"Baseline","2025-10-19",60.6,,"Y"
+"SIM-001","SIM-001-S04-0153","SCOREA","Score A",0,"Baseline","2025-10-19",64.6,,"Y"
+"SIM-001","SIM-001-S01-0305","SCOREA","Score A",0,"Baseline","2025-10-20",50.7,,"Y"
+"SIM-001","SIM-001-S01-0306","SCOREA","Score A",0,"Baseline","2025-10-20",58.1,,"Y"
+"SIM-001","SIM-001-S02-0209","SCOREA","Score A",0,"Baseline","2025-10-20",71.7,,"Y"
+"SIM-001","SIM-001-S03-0092","SCOREA","Score A",0,"Baseline","2025-10-20",48.4,,"Y"
+"SIM-001","SIM-001-S03-0093","SCOREA","Score A",0,"Baseline","2025-10-20",39,,"Y"
+"SIM-001","SIM-001-S01-0307","SCOREA","Score A",0,"Baseline","2025-10-21",38.1,,"Y"
+"SIM-001","SIM-001-S02-0210","SCOREA","Score A",0,"Baseline","2025-10-21",55.4,,"Y"
+"SIM-001","SIM-001-S02-0211","SCOREA","Score A",0,"Baseline","2025-10-21",53.4,,"Y"
+"SIM-001","SIM-001-S01-0308","SCOREA","Score A",0,"Baseline","2025-10-22",50.4,,"Y"
+"SIM-001","SIM-001-S04-0154","SCOREA","Score A",0,"Baseline","2025-10-22",43.8,,"Y"
+"SIM-001","SIM-001-S01-0309","SCOREA","Score A",0,"Baseline","2025-10-23",41.6,,"Y"
+"SIM-001","SIM-001-S01-0310","SCOREA","Score A",0,"Baseline","2025-10-23",47.9,,"Y"
+"SIM-001","SIM-001-S02-0212","SCOREA","Score A",0,"Baseline","2025-10-23",44,,"Y"
+"SIM-001","SIM-001-S03-0094","SCOREA","Score A",0,"Baseline","2025-10-23",61.2,,"Y"
+"SIM-001","SIM-001-S04-0155","SCOREA","Score A",0,"Baseline","2025-10-24",59.5,,"Y"
+"SIM-001","SIM-001-S04-0156","SCOREA","Score A",0,"Baseline","2025-10-24",70.2,,"Y"
+"SIM-001","SIM-001-S02-0213","SCOREA","Score A",0,"Baseline","2025-10-25",59.9,,"Y"
+"SIM-001","SIM-001-S03-0095","SCOREA","Score A",0,"Baseline","2025-10-25",39.5,,"Y"
+"SIM-001","SIM-001-S03-0096","SCOREA","Score A",0,"Baseline","2025-10-25",46.4,,"Y"
+"SIM-001","SIM-001-S02-0214","SCOREA","Score A",0,"Baseline","2025-10-26",45.6,,"Y"
+"SIM-001","SIM-001-S02-0215","SCOREA","Score A",0,"Baseline","2025-10-26",47,,"Y"
+"SIM-001","SIM-001-S03-0097","SCOREA","Score A",0,"Baseline","2025-10-26",53.4,,"Y"
+"SIM-001","SIM-001-S03-0098","SCOREA","Score A",0,"Baseline","2025-10-26",40.7,,"Y"
+"SIM-001","SIM-001-S04-0157","SCOREA","Score A",0,"Baseline","2025-10-26",36.3,,"Y"
+"SIM-001","SIM-001-S01-0311","SCOREA","Score A",0,"Baseline","2025-10-27",56.1,,"Y"
+"SIM-001","SIM-001-S01-0312","SCOREA","Score A",0,"Baseline","2025-10-27",50.6,,"Y"
+"SIM-001","SIM-001-S01-0313","SCOREA","Score A",0,"Baseline","2025-10-27",44.7,,"Y"
+"SIM-001","SIM-001-S04-0158","SCOREA","Score A",0,"Baseline","2025-10-27",37.2,,"Y"
+"SIM-001","SIM-001-S04-0159","SCOREA","Score A",0,"Baseline","2025-10-27",52.5,,"Y"
+"SIM-001","SIM-001-S04-0160","SCOREA","Score A",0,"Baseline","2025-10-27",60.1,,"Y"
+"SIM-001","SIM-001-S03-0099","SCOREA","Score A",0,"Baseline","2025-10-28",46.3,,"Y"
+"SIM-001","SIM-001-S04-0161","SCOREA","Score A",0,"Baseline","2025-10-28",62.4,,"Y"
+"SIM-001","SIM-001-S04-0162","SCOREA","Score A",0,"Baseline","2025-10-29",42.8,,"Y"
+"SIM-001","SIM-001-S04-0163","SCOREA","Score A",0,"Baseline","2025-10-29",31.1,,"Y"
+"SIM-001","SIM-001-S04-0164","SCOREA","Score A",0,"Baseline","2025-10-29",45.4,,"Y"
+"SIM-001","SIM-001-S01-0314","SCOREA","Score A",0,"Baseline","2025-10-30",35.2,,"Y"
+"SIM-001","SIM-001-S03-0100","SCOREA","Score A",0,"Baseline","2025-10-30",39.4,,"Y"
+"SIM-001","SIM-001-S02-0216","SCOREA","Score A",0,"Baseline","2025-11-01",45.1,,"Y"
+"SIM-001","SIM-001-S02-0217","SCOREA","Score A",0,"Baseline","2025-11-01",51.7,,"Y"
+"SIM-001","SIM-001-S03-0101","SCOREA","Score A",0,"Baseline","2025-11-01",45.4,,"Y"
+"SIM-001","SIM-001-S04-0165","SCOREA","Score A",0,"Baseline","2025-11-01",58.9,,"Y"
+"SIM-001","SIM-001-S04-0166","SCOREA","Score A",0,"Baseline","2025-11-01",45.6,,"Y"
+"SIM-001","SIM-001-S01-0315","SCOREA","Score A",0,"Baseline","2025-11-02",38.9,,"Y"
+"SIM-001","SIM-001-S03-0102","SCOREA","Score A",0,"Baseline","2025-11-02",38.3,,"Y"
+"SIM-001","SIM-001-S03-0103","SCOREA","Score A",0,"Baseline","2025-11-02",36.6,,"Y"
+"SIM-001","SIM-001-S03-0104","SCOREA","Score A",0,"Baseline","2025-11-02",42.9,,"Y"
+"SIM-001","SIM-001-S03-0105","SCOREA","Score A",0,"Baseline","2025-11-02",44.3,,"Y"
+"SIM-001","SIM-001-S04-0167","SCOREA","Score A",0,"Baseline","2025-11-02",54.2,,"Y"
+"SIM-001","SIM-001-S04-0168","SCOREA","Score A",0,"Baseline","2025-11-02",35.7,,"Y"
+"SIM-001","SIM-001-S01-0316","SCOREA","Score A",0,"Baseline","2025-11-03",51.8,,"Y"
+"SIM-001","SIM-001-S01-0317","SCOREA","Score A",0,"Baseline","2025-11-03",39.3,,"Y"
+"SIM-001","SIM-001-S03-0106","SCOREA","Score A",0,"Baseline","2025-11-03",61.5,,"Y"
+"SIM-001","SIM-001-S04-0169","SCOREA","Score A",0,"Baseline","2025-11-03",48.7,,"Y"
+"SIM-001","SIM-001-S04-0170","SCOREA","Score A",0,"Baseline","2025-11-03",40,,"Y"
+"SIM-001","SIM-001-S02-0218","SCOREA","Score A",0,"Baseline","2025-11-04",47.3,,"Y"
+"SIM-001","SIM-001-S02-0219","SCOREA","Score A",0,"Baseline","2025-11-04",66.8,,"Y"
+"SIM-001","SIM-001-S04-0171","SCOREA","Score A",0,"Baseline","2025-11-04",60.2,,"Y"
+"SIM-001","SIM-001-S04-0172","SCOREA","Score A",0,"Baseline","2025-11-05",46.2,,"Y"
+"SIM-001","SIM-001-S03-0107","SCOREA","Score A",0,"Baseline","2025-11-06",63.7,,"Y"
+"SIM-001","SIM-001-S01-0318","SCOREA","Score A",0,"Baseline","2025-11-07",48.5,,"Y"
+"SIM-001","SIM-001-S01-0319","SCOREA","Score A",0,"Baseline","2025-11-07",49.3,,"Y"
+"SIM-001","SIM-001-S04-0173","SCOREA","Score A",0,"Baseline","2025-11-07",41.1,,"Y"
+"SIM-001","SIM-001-S04-0174","SCOREA","Score A",0,"Baseline","2025-11-07",39.6,,"Y"
+"SIM-001","SIM-001-S02-0220","SCOREA","Score A",0,"Baseline","2025-11-08",46.4,,"Y"
+"SIM-001","SIM-001-S04-0175","SCOREA","Score A",0,"Baseline","2025-11-08",30,,"Y"
+"SIM-001","SIM-001-S02-0221","SCOREA","Score A",0,"Baseline","2025-11-09",47.4,,"Y"
+"SIM-001","SIM-001-S04-0176","SCOREA","Score A",0,"Baseline","2025-11-09",41.4,,"Y"
+"SIM-001","SIM-001-S02-0222","SCOREA","Score A",0,"Baseline","2025-11-10",49.9,,"Y"
+"SIM-001","SIM-001-S02-0223","SCOREA","Score A",0,"Baseline","2025-11-10",60.5,,"Y"
+"SIM-001","SIM-001-S01-0320","SCOREA","Score A",0,"Baseline","2025-11-11",43.7,,"Y"
+"SIM-001","SIM-001-S04-0177","SCOREA","Score A",0,"Baseline","2025-11-11",35.4,,"Y"
+"SIM-001","SIM-001-S04-0178","SCOREA","Score A",0,"Baseline","2025-11-11",45.3,,"Y"
+"SIM-001","SIM-001-S04-0179","SCOREA","Score A",0,"Baseline","2025-11-11",61.2,,"Y"
+"SIM-001","SIM-001-S01-0321","SCOREA","Score A",0,"Baseline","2025-11-12",49.9,,"Y"
+"SIM-001","SIM-001-S03-0108","SCOREA","Score A",0,"Baseline","2025-11-12",51.9,,"Y"
+"SIM-001","SIM-001-S04-0180","SCOREA","Score A",0,"Baseline","2025-11-12",53.5,,"Y"
+"SIM-001","SIM-001-S04-0181","SCOREA","Score A",0,"Baseline","2025-11-12",55.2,,"Y"
+"SIM-001","SIM-001-S01-0322","SCOREA","Score A",0,"Baseline","2025-11-13",68.6,,"Y"
+"SIM-001","SIM-001-S02-0224","SCOREA","Score A",0,"Baseline","2025-11-13",58.6,,"Y"
+"SIM-001","SIM-001-S04-0182","SCOREA","Score A",0,"Baseline","2025-11-13",32.1,,"Y"
+"SIM-001","SIM-001-S01-0323","SCOREA","Score A",0,"Baseline","2025-11-14",50.6,,"Y"
+"SIM-001","SIM-001-S03-0109","SCOREA","Score A",0,"Baseline","2025-11-14",49.5,,"Y"
+"SIM-001","SIM-001-S03-0110","SCOREA","Score A",0,"Baseline","2025-11-14",41.6,,"Y"
+"SIM-001","SIM-001-S04-0183","SCOREA","Score A",0,"Baseline","2025-11-14",56.8,,"Y"
+"SIM-001","SIM-001-S04-0184","SCOREA","Score A",0,"Baseline","2025-11-14",34,,"Y"
+"SIM-001","SIM-001-S04-0185","SCOREA","Score A",0,"Baseline","2025-11-15",50.8,,"Y"
+"SIM-001","SIM-001-S01-0324","SCOREA","Score A",0,"Baseline","2025-11-16",62.7,,"Y"
+"SIM-001","SIM-001-S02-0225","SCOREA","Score A",0,"Baseline","2025-11-16",47,,"Y"
+"SIM-001","SIM-001-S01-0325","SCOREA","Score A",0,"Baseline","2025-11-17",43.2,,"Y"
+"SIM-001","SIM-001-S02-0226","SCOREA","Score A",0,"Baseline","2025-11-17",46.9,,"Y"
+"SIM-001","SIM-001-S03-0111","SCOREA","Score A",0,"Baseline","2025-11-17",38.1,,"Y"
+"SIM-001","SIM-001-S04-0186","SCOREA","Score A",0,"Baseline","2025-11-17",30.3,,"Y"
+"SIM-001","SIM-001-S02-0227","SCOREA","Score A",0,"Baseline","2025-11-18",48.6,,"Y"
+"SIM-001","SIM-001-S02-0228","SCOREA","Score A",0,"Baseline","2025-11-18",50.7,,"Y"
+"SIM-001","SIM-001-S02-0229","SCOREA","Score A",0,"Baseline","2025-11-18",38.3,,"Y"
+"SIM-001","SIM-001-S02-0230","SCOREA","Score A",0,"Baseline","2025-11-18",51.8,,"Y"
+"SIM-001","SIM-001-S04-0187","SCOREA","Score A",0,"Baseline","2025-11-18",45.4,,"Y"
+"SIM-001","SIM-001-S01-0326","SCOREA","Score A",0,"Baseline","2025-11-19",48.4,,"Y"
+"SIM-001","SIM-001-S01-0327","SCOREA","Score A",0,"Baseline","2025-11-20",42.4,,"Y"
+"SIM-001","SIM-001-S03-0112","SCOREA","Score A",0,"Baseline","2025-11-20",56.1,,"Y"
+"SIM-001","SIM-001-S04-0188","SCOREA","Score A",0,"Baseline","2025-11-20",53.8,,"Y"
+"SIM-001","SIM-001-S01-0328","SCOREA","Score A",0,"Baseline","2025-11-21",29.6,,"Y"
+"SIM-001","SIM-001-S02-0231","SCOREA","Score A",0,"Baseline","2025-11-21",31,,"Y"
+"SIM-001","SIM-001-S02-0232","SCOREA","Score A",0,"Baseline","2025-11-21",52.2,,"Y"
+"SIM-001","SIM-001-S02-0233","SCOREA","Score A",0,"Baseline","2025-11-21",50.3,,"Y"
+"SIM-001","SIM-001-S03-0113","SCOREA","Score A",0,"Baseline","2025-11-21",63.6,,"Y"
+"SIM-001","SIM-001-S02-0234","SCOREA","Score A",0,"Baseline","2025-11-22",48.3,,"Y"
+"SIM-001","SIM-001-S04-0189","SCOREA","Score A",0,"Baseline","2025-11-22",37.3,,"Y"
+"SIM-001","SIM-001-S04-0190","SCOREA","Score A",0,"Baseline","2025-11-22",59.5,,"Y"
+"SIM-001","SIM-001-S01-0329","SCOREA","Score A",0,"Baseline","2025-11-23",57.6,,"Y"
+"SIM-001","SIM-001-S04-0191","SCOREA","Score A",0,"Baseline","2025-11-23",40.4,,"Y"
+"SIM-001","SIM-001-S01-0330","SCOREA","Score A",0,"Baseline","2025-11-24",54,,"Y"
+"SIM-001","SIM-001-S01-0331","SCOREA","Score A",0,"Baseline","2025-11-24",57.9,,"Y"
+"SIM-001","SIM-001-S01-0332","SCOREA","Score A",0,"Baseline","2025-11-24",52.2,,"Y"
+"SIM-001","SIM-001-S02-0235","SCOREA","Score A",0,"Baseline","2025-11-24",37.1,,"Y"
+"SIM-001","SIM-001-S04-0192","SCOREA","Score A",0,"Baseline","2025-11-24",63.9,,"Y"
+"SIM-001","SIM-001-S04-0193","SCOREA","Score A",0,"Baseline","2025-11-24",76.7,,"Y"
+"SIM-001","SIM-001-S04-0194","SCOREA","Score A",0,"Baseline","2025-11-24",59.9,,"Y"
+"SIM-001","SIM-001-S03-0114","SCOREA","Score A",0,"Baseline","2025-11-25",59.3,,"Y"
+"SIM-001","SIM-001-S04-0195","SCOREA","Score A",0,"Baseline","2025-11-25",30.1,,"Y"
+"SIM-001","SIM-001-S01-0333","SCOREA","Score A",0,"Baseline","2025-11-26",36.2,,"Y"
+"SIM-001","SIM-001-S03-0115","SCOREA","Score A",0,"Baseline","2025-11-26",52.2,,"Y"
+"SIM-001","SIM-001-S04-0196","SCOREA","Score A",0,"Baseline","2025-11-26",47.8,,"Y"
+"SIM-001","SIM-001-S01-0334","SCOREA","Score A",0,"Baseline","2025-11-27",49.7,,"Y"
+"SIM-001","SIM-001-S01-0335","SCOREA","Score A",0,"Baseline","2025-11-27",54.1,,"Y"
+"SIM-001","SIM-001-S01-0336","SCOREA","Score A",0,"Baseline","2025-11-27",50.4,,"Y"
+"SIM-001","SIM-001-S02-0236","SCOREA","Score A",0,"Baseline","2025-11-27",61.6,,"Y"
+"SIM-001","SIM-001-S02-0237","SCOREA","Score A",0,"Baseline","2025-11-27",50.8,,"Y"
+"SIM-001","SIM-001-S02-0238","SCOREA","Score A",0,"Baseline","2025-11-27",55.2,,"Y"
+"SIM-001","SIM-001-S01-0337","SCOREA","Score A",0,"Baseline","2025-11-28",41.6,,"Y"
+"SIM-001","SIM-001-S01-0338","SCOREA","Score A",0,"Baseline","2025-11-28",44.1,,"Y"
+"SIM-001","SIM-001-S04-0197","SCOREA","Score A",0,"Baseline","2025-11-28",55,,"Y"
+"SIM-001","SIM-001-S02-0239","SCOREA","Score A",0,"Baseline","2025-11-29",52.3,,"Y"
+"SIM-001","SIM-001-S02-0240","SCOREA","Score A",0,"Baseline","2025-11-29",64.3,,"Y"
+"SIM-001","SIM-001-S02-0241","SCOREA","Score A",0,"Baseline","2025-11-30",52.4,,"Y"
+"SIM-001","SIM-001-S04-0198","SCOREA","Score A",0,"Baseline","2025-11-30",66.8,,"Y"
+"SIM-001","SIM-001-S04-0199","SCOREA","Score A",0,"Baseline","2025-11-30",53.8,,"Y"
+"SIM-001","SIM-001-S04-0200","SCOREA","Score A",0,"Baseline","2025-11-30",53.6,,"Y"
+"SIM-001","SIM-001-S01-0339","SCOREA","Score A",0,"Baseline","2025-12-01",45.2,,"Y"
+"SIM-001","SIM-001-S03-0116","SCOREA","Score A",0,"Baseline","2025-12-01",69.4,,"Y"
+"SIM-001","SIM-001-S03-0117","SCOREA","Score A",0,"Baseline","2025-12-01",44.6,,"Y"
+"SIM-001","SIM-001-S03-0118","SCOREA","Score A",0,"Baseline","2025-12-01",50.7,,"Y"
+"SIM-001","SIM-001-S03-0119","SCOREA","Score A",0,"Baseline","2025-12-01",67.9,,"Y"
+"SIM-001","SIM-001-S03-0120","SCOREA","Score A",0,"Baseline","2025-12-01",55.8,,"Y"
+"SIM-001","SIM-001-S04-0201","SCOREA","Score A",0,"Baseline","2025-12-01",48.5,,"Y"
+"SIM-001","SIM-001-S02-0242","SCOREA","Score A",0,"Baseline","2025-12-02",43.3,,"Y"
+"SIM-001","SIM-001-S03-0121","SCOREA","Score A",0,"Baseline","2025-12-02",51.2,,"Y"
+"SIM-001","SIM-001-S04-0202","SCOREA","Score A",0,"Baseline","2025-12-02",48.1,,"Y"
+"SIM-001","SIM-001-S04-0203","SCOREA","Score A",0,"Baseline","2025-12-02",48,,"Y"
+"SIM-001","SIM-001-S04-0204","SCOREA","Score A",0,"Baseline","2025-12-02",49.1,,"Y"
+"SIM-001","SIM-001-S01-0340","SCOREA","Score A",0,"Baseline","2025-12-03",43.1,,"Y"
+"SIM-001","SIM-001-S01-0341","SCOREA","Score A",0,"Baseline","2025-12-03",50,,"Y"
+"SIM-001","SIM-001-S01-0342","SCOREA","Score A",0,"Baseline","2025-12-03",40.1,,"Y"
+"SIM-001","SIM-001-S02-0243","SCOREA","Score A",0,"Baseline","2025-12-03",68.4,,"Y"
+"SIM-001","SIM-001-S02-0244","SCOREA","Score A",0,"Baseline","2025-12-03",33.5,,"Y"
+"SIM-001","SIM-001-S03-0122","SCOREA","Score A",0,"Baseline","2025-12-03",49.6,,"Y"
+"SIM-001","SIM-001-S03-0123","SCOREA","Score A",0,"Baseline","2025-12-03",45.4,,"Y"
+"SIM-001","SIM-001-S01-0343","SCOREA","Score A",0,"Baseline","2025-12-04",44.5,,"Y"
+"SIM-001","SIM-001-S01-0344","SCOREA","Score A",0,"Baseline","2025-12-04",30.9,,"Y"
+"SIM-001","SIM-001-S02-0245","SCOREA","Score A",0,"Baseline","2025-12-04",64.4,,"Y"
+"SIM-001","SIM-001-S02-0246","SCOREA","Score A",0,"Baseline","2025-12-04",52.4,,"Y"
+"SIM-001","SIM-001-S04-0205","SCOREA","Score A",0,"Baseline","2025-12-04",51.5,,"Y"
+"SIM-001","SIM-001-S04-0206","SCOREA","Score A",0,"Baseline","2025-12-04",53,,"Y"
+"SIM-001","SIM-001-S04-0207","SCOREA","Score A",0,"Baseline","2025-12-04",58.2,,"Y"
+"SIM-001","SIM-001-S01-0345","SCOREA","Score A",0,"Baseline","2025-12-05",30.8,,"Y"
+"SIM-001","SIM-001-S01-0346","SCOREA","Score A",0,"Baseline","2025-12-05",49.3,,"Y"
+"SIM-001","SIM-001-S01-0347","SCOREA","Score A",0,"Baseline","2025-12-05",38.3,,"Y"
+"SIM-001","SIM-001-S02-0247","SCOREA","Score A",0,"Baseline","2025-12-05",42.3,,"Y"
+"SIM-001","SIM-001-S03-0124","SCOREA","Score A",0,"Baseline","2025-12-05",60.5,,"Y"
+"SIM-001","SIM-001-S04-0208","SCOREA","Score A",0,"Baseline","2025-12-05",33,,"Y"
+"SIM-001","SIM-001-S04-0209","SCOREA","Score A",0,"Baseline","2025-12-05",32.2,,"Y"
+"SIM-001","SIM-001-S04-0210","SCOREA","Score A",0,"Baseline","2025-12-05",46.7,,"Y"
+"SIM-001","SIM-001-S01-0348","SCOREA","Score A",0,"Baseline","2025-12-06",45.2,,"Y"
+"SIM-001","SIM-001-S01-0349","SCOREA","Score A",0,"Baseline","2025-12-06",49.8,,"Y"
+"SIM-001","SIM-001-S02-0248","SCOREA","Score A",0,"Baseline","2025-12-06",45.4,,"Y"
+"SIM-001","SIM-001-S02-0249","SCOREA","Score A",0,"Baseline","2025-12-06",53.9,,"Y"
+"SIM-001","SIM-001-S04-0211","SCOREA","Score A",0,"Baseline","2025-12-06",44.3,,"Y"
+"SIM-001","SIM-001-S04-0212","SCOREA","Score A",0,"Baseline","2025-12-06",47.6,,"Y"
+"SIM-001","SIM-001-S01-0350","SCOREA","Score A",0,"Baseline","2025-12-07",41.2,,"Y"
+"SIM-001","SIM-001-S01-0351","SCOREA","Score A",0,"Baseline","2025-12-07",47.4,,"Y"
+"SIM-001","SIM-001-S03-0125","SCOREA","Score A",0,"Baseline","2025-12-07",32,,"Y"
+"SIM-001","SIM-001-S03-0126","SCOREA","Score A",0,"Baseline","2025-12-07",36.4,,"Y"
+"SIM-001","SIM-001-S01-0352","SCOREA","Score A",0,"Baseline","2025-12-08",43.5,,"Y"
+"SIM-001","SIM-001-S04-0213","SCOREA","Score A",0,"Baseline","2025-12-08",40.6,,"Y"
+"SIM-001","SIM-001-S02-0250","SCOREA","Score A",0,"Baseline","2025-12-09",42.3,,"Y"
+"SIM-001","SIM-001-S02-0251","SCOREA","Score A",0,"Baseline","2025-12-09",29.8,,"Y"
+"SIM-001","SIM-001-S03-0127","SCOREA","Score A",0,"Baseline","2025-12-09",55.9,,"Y"
+"SIM-001","SIM-001-S04-0214","SCOREA","Score A",0,"Baseline","2025-12-09",49.8,,"Y"
+"SIM-001","SIM-001-S04-0215","SCOREA","Score A",0,"Baseline","2025-12-09",39.1,,"Y"
+"SIM-001","SIM-001-S04-0216","SCOREA","Score A",0,"Baseline","2025-12-09",42.8,,"Y"
+"SIM-001","SIM-001-S02-0252","SCOREA","Score A",0,"Baseline","2025-12-10",49.1,,"Y"
+"SIM-001","SIM-001-S03-0128","SCOREA","Score A",0,"Baseline","2025-12-10",35.7,,"Y"
+"SIM-001","SIM-001-S04-0217","SCOREA","Score A",0,"Baseline","2025-12-10",51.4,,"Y"
+"SIM-001","SIM-001-S04-0218","SCOREA","Score A",0,"Baseline","2025-12-10",62.5,,"Y"
+"SIM-001","SIM-001-S01-0353","SCOREA","Score A",0,"Baseline","2025-12-11",46.9,,"Y"
+"SIM-001","SIM-001-S02-0253","SCOREA","Score A",0,"Baseline","2025-12-11",57.6,,"Y"
+"SIM-001","SIM-001-S04-0219","SCOREA","Score A",0,"Baseline","2025-12-11",41.6,,"Y"
+"SIM-001","SIM-001-S04-0220","SCOREA","Score A",0,"Baseline","2025-12-11",54.5,,"Y"
+"SIM-001","SIM-001-S02-0254","SCOREA","Score A",0,"Baseline","2025-12-12",41.2,,"Y"
+"SIM-001","SIM-001-S03-0129","SCOREA","Score A",0,"Baseline","2025-12-12",57.4,,"Y"
+"SIM-001","SIM-001-S03-0130","SCOREA","Score A",0,"Baseline","2025-12-13",56,,"Y"
+"SIM-001","SIM-001-S01-0354","SCOREA","Score A",0,"Baseline","2025-12-14",53.6,,"Y"
+"SIM-001","SIM-001-S01-0355","SCOREA","Score A",0,"Baseline","2025-12-14",47.8,,"Y"
+"SIM-001","SIM-001-S01-0356","SCOREA","Score A",0,"Baseline","2025-12-14",43.9,,"Y"
+"SIM-001","SIM-001-S02-0255","SCOREA","Score A",0,"Baseline","2025-12-14",67.9,,"Y"
+"SIM-001","SIM-001-S02-0256","SCOREA","Score A",0,"Baseline","2025-12-14",46.6,,"Y"
+"SIM-001","SIM-001-S04-0221","SCOREA","Score A",0,"Baseline","2025-12-14",38,,"Y"
+"SIM-001","SIM-001-S01-0357","SCOREA","Score A",0,"Baseline","2025-12-15",52.8,,"Y"
+"SIM-001","SIM-001-S01-0358","SCOREA","Score A",0,"Baseline","2025-12-15",49.4,,"Y"
+"SIM-001","SIM-001-S02-0257","SCOREA","Score A",0,"Baseline","2025-12-15",40.7,,"Y"
+"SIM-001","SIM-001-S02-0258","SCOREA","Score A",0,"Baseline","2025-12-15",46.2,,"Y"
+"SIM-001","SIM-001-S01-0359","SCOREA","Score A",0,"Baseline","2025-12-16",61.4,,"Y"
+"SIM-001","SIM-001-S02-0259","SCOREA","Score A",0,"Baseline","2025-12-16",48.8,,"Y"
+"SIM-001","SIM-001-S03-0131","SCOREA","Score A",0,"Baseline","2025-12-16",64.1,,"Y"
+"SIM-001","SIM-001-S04-0222","SCOREA","Score A",0,"Baseline","2025-12-16",51,,"Y"
+"SIM-001","SIM-001-S03-0132","SCOREA","Score A",0,"Baseline","2025-12-17",47.8,,"Y"
+"SIM-001","SIM-001-S03-0133","SCOREA","Score A",0,"Baseline","2025-12-17",39,,"Y"
+"SIM-001","SIM-001-S01-0360","SCOREA","Score A",0,"Baseline","2025-12-18",49,,"Y"
+"SIM-001","SIM-001-S01-0361","SCOREA","Score A",0,"Baseline","2025-12-18",57.5,,"Y"
+"SIM-001","SIM-001-S01-0362","SCOREA","Score A",0,"Baseline","2025-12-18",44.2,,"Y"
+"SIM-001","SIM-001-S02-0260","SCOREA","Score A",0,"Baseline","2025-12-18",63.1,,"Y"
+"SIM-001","SIM-001-S02-0261","SCOREA","Score A",0,"Baseline","2025-12-18",60.7,,"Y"
+"SIM-001","SIM-001-S02-0262","SCOREA","Score A",0,"Baseline","2025-12-18",56.5,,"Y"
+"SIM-001","SIM-001-S04-0223","SCOREA","Score A",0,"Baseline","2025-12-18",46.7,,"Y"
+"SIM-001","SIM-001-S01-0363","SCOREA","Score A",0,"Baseline","2025-12-19",49.2,,"Y"
+"SIM-001","SIM-001-S01-0364","SCOREA","Score A",0,"Baseline","2025-12-19",54.3,,"Y"
+"SIM-001","SIM-001-S01-0365","SCOREA","Score A",0,"Baseline","2025-12-19",58.2,,"Y"
+"SIM-001","SIM-001-S02-0263","SCOREA","Score A",0,"Baseline","2025-12-19",38.7,,"Y"
+"SIM-001","SIM-001-S03-0134","SCOREA","Score A",0,"Baseline","2025-12-19",63.6,,"Y"
+"SIM-001","SIM-001-S04-0224","SCOREA","Score A",0,"Baseline","2025-12-19",47.5,,"Y"
+"SIM-001","SIM-001-S02-0264","SCOREA","Score A",0,"Baseline","2025-12-21",50.5,,"Y"
+"SIM-001","SIM-001-S02-0265","SCOREA","Score A",0,"Baseline","2025-12-21",48.1,,"Y"
+"SIM-001","SIM-001-S02-0266","SCOREA","Score A",0,"Baseline","2025-12-21",42.6,,"Y"
+"SIM-001","SIM-001-S03-0135","SCOREA","Score A",0,"Baseline","2025-12-21",60.7,,"Y"
+"SIM-001","SIM-001-S02-0267","SCOREA","Score A",0,"Baseline","2025-12-22",44.6,,"Y"
+"SIM-001","SIM-001-S02-0268","SCOREA","Score A",0,"Baseline","2025-12-22",59,,"Y"
+"SIM-001","SIM-001-S03-0136","SCOREA","Score A",0,"Baseline","2025-12-22",51.7,,"Y"
+"SIM-001","SIM-001-S03-0137","SCOREA","Score A",0,"Baseline","2025-12-22",71.2,,"Y"
+"SIM-001","SIM-001-S04-0225","SCOREA","Score A",0,"Baseline","2025-12-22",47.1,,"Y"
+"SIM-001","SIM-001-S04-0226","SCOREA","Score A",0,"Baseline","2025-12-22",57.9,,"Y"
+"SIM-001","SIM-001-S04-0227","SCOREA","Score A",0,"Baseline","2025-12-22",50.7,,"Y"
+"SIM-001","SIM-001-S01-0366","SCOREA","Score A",0,"Baseline","2025-12-23",45.9,,"Y"
+"SIM-001","SIM-001-S01-0367","SCOREA","Score A",0,"Baseline","2025-12-23",55.5,,"Y"
+"SIM-001","SIM-001-S04-0228","SCOREA","Score A",0,"Baseline","2025-12-23",71.4,,"Y"

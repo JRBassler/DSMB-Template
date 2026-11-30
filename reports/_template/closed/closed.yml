@@ -1,0 +1,9 @@
+# =============================================================================
+# Text for the CLOSED report of one data version (may discuss results by arm).
+# Kept in closed/ and used only for the closed report.
+# =============================================================================
+closed_summary: ""        # %USER:SET% summary of the closed-session report
+safety_comments: ""       # %USER:SET% comments on safety results by arm
+efficacy_comments: ""     # %USER:SET% comments on efficacy results by arm, if reviewed
+notes_for_board: ""       # %USER:SET% anything else the DSMB should consider
+module_descriptions: {}

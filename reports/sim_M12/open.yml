@@ -1,0 +1,35 @@
+# =============================================================================
+# Text for the OPEN report, data version M12. EXAMPLE TEXT for the simulated trial.
+# Started from the previous report's text; edited where things changed.
+# =============================================================================
+
+milestone_comments:
+  project_period: ""
+  study_commencement: ""
+  planned_enrollment: ""
+  enrollment_definition: ""
+  enrollment_end: "Target reached on 2025-12-23, about two weeks before the target date of 2026-01-05."
+  last_visit: ""
+  on_protocol_duration: ""
+  intervention_duration: ""
+  database_lock: ""
+  primary_analysis: ""
+  study_closeout: ""
+
+executive_summary:
+  overview_since_last_meeting: |
+    Enrollment is complete (example): the target was reached on 2025-12-23,
+    ahead of the target date. All four sites are active and follow-up continues.
+  stopping_rules: |
+    No formal efficacy stopping boundary is planned at this review (example).
+    The DSMB reviews safety at every meeting, and enrollment would be paused
+    for any unexpected serious adverse event judged related to the intervention.
+  safety_summary_comment: ""
+  deviations_action_taken: |
+    Major deviations were reviewed with each site, and corrective action plans
+    were put in place where a pattern was seen (example). Most minor deviations
+    were visits slightly out of window.
+  protocol_changes: |
+    None.
+
+module_descriptions: {}

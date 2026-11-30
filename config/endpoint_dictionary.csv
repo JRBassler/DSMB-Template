@@ -1,0 +1,11 @@
+SOURCE,PARAMCD,PARAM,TYPE,UNIT,SECTION,LEVEL,DIRECT,VISITS,ORDER,OUTLIER_SCALE,CATEGORIES
+adtte,TTPE,Time to primary event,tte,days,Efficacy,PRIMARY,higher_better,,1,,
+adtte,TTSAE,Time to first serious adverse event,tte,days,Safety,SAFETY,higher_better,,1,,
+adqs,SCOREA,Score A,continuous,points,Efficacy,SECONDARY,higher_better,0|3|6|12,2,,
+adlb,BIOMB,Biomarker B,continuous,U/mL,Efficacy,EXPLORATORY,lower_better,0|6|12,3,LOG,
+adrs,RSP,Response,binary,,Efficacy,SECONDARY,higher_better,3|6|12,4,,NON-RESPONDER|RESPONDER
+adrs,SUCC12,Success at month 12,binary,,Efficacy,SECONDARY,higher_better,12,5,,FAILURE|SUCCESS
+adrs,SEVCAT,Symptom severity,ordinal,,Efficacy,SECONDARY,lower_better,3|6|12,6,,NONE|MILD|MODERATE|SEVERE
+advs,SYSBP,Systolic Blood Pressure,continuous,mmHg,Safety,SAFETY,,0|3|6|12,2,,
+advs,DIABP,Diastolic Blood Pressure,continuous,mmHg,Safety,SAFETY,,0|3|6|12,3,,
+advs,PULSE,Pulse Rate,continuous,beats/min,Safety,SAFETY,,0|3|6|12,4,,

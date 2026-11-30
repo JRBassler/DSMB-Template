@@ -1,0 +1,35 @@
+# =============================================================================
+# Text for the OPEN report, data version M03. EXAMPLE TEXT for the simulated trial.
+# Started from the previous report's text; edited where things changed.
+# =============================================================================
+
+milestone_comments:
+  project_period: ""
+  study_commencement: ""
+  planned_enrollment: ""
+  enrollment_definition: ""
+  enrollment_end: ""
+  last_visit: ""
+  on_protocol_duration: ""
+  intervention_duration: ""
+  database_lock: ""
+  primary_analysis: ""
+  study_closeout: ""
+
+executive_summary:
+  overview_since_last_meeting: |
+    First DSMB review (example). Enrollment opened on 2025-01-06. Sites 1-3
+    are active; Site 4 is scheduled to activate in May 2025. Enrollment is behind
+    the projection, as expected while sites ramp up.
+  stopping_rules: |
+    No formal efficacy stopping boundary is planned at this review (example).
+    The DSMB reviews safety at every meeting, and enrollment would be paused
+    for any unexpected serious adverse event judged related to the intervention.
+  safety_summary_comment: ""
+  deviations_action_taken: |
+    One minor deviation (randomization or stratification) was reviewed with the
+    site; retraining was provided. No further action needed.
+  protocol_changes: |
+    None.
+
+module_descriptions: {}

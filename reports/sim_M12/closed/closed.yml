@@ -1,0 +1,12 @@
+# =============================================================================
+# Text for the CLOSED report, data version M12. EXAMPLE placeholder text; in a real
+# report this is written by the unblinded statistician. Used only for the
+# closed report.
+# =============================================================================
+closed_summary: |
+    (Example) Summary of the closed-session report, written by the unblinded
+    statistician.
+safety_comments: ""
+efficacy_comments: ""
+notes_for_board: ""
+module_descriptions: {}

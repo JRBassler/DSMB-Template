@@ -1,0 +1,31 @@
+# ---- Real trial data: never commit --------------------------------------------
+# Keep your own data cuts OUTSIDE this repository (study_config.yml accepts full
+# paths). These patterns are a safety net for common in-repository locations.
+# Inside data/, only the simulated example (folders starting with sim_) is shared.
+data/*
+!data/sim_*/
+# Report text for a real trial is confidential too; share only the template and
+# the simulated examples.
+reports/*
+!reports/README.md
+!reports/_template/
+!reports/sim_*/
+private/
+my_data/
+real_data/
+*_PRIVATE*
+*.sas7bdat
+*.xpt
+*.dta
+*.sav
+*.rds
+*.RData
+*.rda
+
+# ---- R and editor files ---------------------------------------------------------
+.Rhistory
+.Rproj.user/
+.httr-oauth
+.DS_Store
+Thumbs.db
+~$*

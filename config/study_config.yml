@@ -1,0 +1,158 @@
+# =============================================================================
+# study_config.yml - everything trial-specific lives here (dataset #0).
+# The app reads this file; users edit it instead of the code.
+# Values below describe the simulated example trial.
+# =============================================================================
+
+study:
+  id: SIM-001   # %USER:SET% short study id (top bar and report)
+  title: "Simulated two-arm randomized trial (DSMB template example)"   # %USER:SET% full study title
+  design: "Randomized, double-blind, placebo-controlled, parallel-group"   # %USER:SET% study design
+  sponsor: "Example sponsor"   # %USER:SET% sponsor or funder
+  dsmb_chair: ""            # %USER:SET% DSMB chair, printed on the cover (optional)
+  protocol_version: "1.0"   # %USER:SET% current protocol version
+  # Printed on the report cover and protocol synopsis (module 1)
+  protocol_number: "SIM-001-P"   # %USER:SET% protocol number
+  grant_number: "EX-000000"             # %USER:SET% funder award number, if any
+  principal_investigator: "Example Investigator"   # %USER:SET% principal investigator(s)
+  enrollment_definition: "Randomized: signed informed consent, met all eligibility criteria, and assigned to an arm"   # %USER:SET% the protocol's definition of enrolled
+  intervention_duration: "About 6 months (3 contacts, at days 0, 91, and 182)"   # %USER:SET% intervention length and schedule
+
+# The app: title in the top bar, and the confidentiality notice every user must
+# accept before the app opens (plain text; blank lines separate paragraphs).
+app:
+  title: "DSMB Report"   # %USER:OPTION% title in the top bar
+  # The how-to guide and disclaimers shown on the Info tab (Markdown). Edit freely.
+  info_file: config/info.md   # %USER:CHECK% edit config/info.md: the how-to guide and disclaimers
+  confidentiality_notice: |   # %USER:CHECK% have your DSMB or IRB approve this wording
+    This application contains confidential interim data prepared for the Data
+    and Safety Monitoring Board (DSMB) of this study.
+
+    By continuing, you agree to use this information only for DSMB review; not to
+    copy, share, or discuss it with anyone outside the DSMB and its authorized
+    statisticians; and to store any downloaded report securely and delete it when
+    it is no longer needed.
+
+    Closed-report information (results by study group) must never be shared with
+    study investigators, site staff, or the sponsor's study team.
+
+# Planned (target) milestones for the protocol synopsis. Leave an actual_ date
+# blank ("") until it happens. These actual dates are calculated from the data
+# and are not entered here: first screening, first randomization, actual
+# enrollment end (date the target was reached), and actual last visit.
+milestones:   # %USER:SET% planned dates for the protocol synopsis
+  project_period_start:    2024-09-01
+  project_period_end:      2029-08-31
+  target_enrollment_end:   2026-01-05
+  target_last_visit:       2027-01-05
+  target_database_lock:    2027-04-30
+  target_primary_analysis: 2027-07-31
+  target_study_closeout:   2027-08-31
+  actual_database_lock:    ""
+  actual_primary_analysis: ""
+  actual_study_closeout:   ""
+
+enrollment:
+  target_n: 1000   # %USER:SET% planned number randomized
+  start_date: 2025-01-06    # %USER:SET% first randomization
+  planned_months: 12        # %USER:SET% planned enrollment period
+
+followup:
+  months_per_participant: 12   # %USER:SET% planned follow-up per participant
+
+# One entry per DSMB data version (one per report), oldest first. For each:
+#   data_as_of   data as of this date
+#   folder        the version's data files; closed/ holds the randomization key
+#   narrative     the report's written text (open.yml; closed/closed.yml),
+#                 started from the previous report's text
+#   report_date, meeting_date, prepared_by   printed on the report cover
+data_versions:   # %USER:SET% one entry per report: dates, folders, report text
+  - id: M03
+    label: "Month 3"
+    data_as_of: 2025-04-06
+    folder: data/sim_M03
+    narrative: reports/sim_M03
+    report_date: 2025-04-21
+    meeting_date: 2025-05-05
+    prepared_by: "e.g., statistician name"   # %USER:SET% your name
+  - id: M12
+    label: "Month 12"
+    data_as_of: 2026-01-06
+    folder: data/sim_M12
+    narrative: reports/sim_M12
+    report_date: 2026-01-20
+    meeting_date: 2026-02-03
+    prepared_by: "e.g., statistician name"   # %USER:SET% your name
+  - id: M18
+    label: "Month 18"
+    data_as_of: 2026-07-06
+    folder: data/sim_M18
+    narrative: reports/sim_M18
+    report_date: 2026-07-20
+    meeting_date: 2026-08-03
+    prepared_by: "e.g., statistician name"   # %USER:SET% your name
+  - id: FINAL
+    label: "Final (all follow-up complete)"
+    data_as_of: 2027-02-01
+    folder: data/sim_FINAL
+    narrative: reports/sim_FINAL
+    report_date: 2027-02-15
+    meeting_date: 2027-03-01
+    prepared_by: "e.g., statistician name"   # %USER:SET% your name
+
+# Data files inside each snapshot folder, as  name: file.  The standard names
+# below are what the built-in modules look for. Delete a line if the trial does
+# not have that file (modules that need it are skipped). Add any other file as
+# a new line; it is loaded and available to modules as ctx$data$<name>.
+files:   # %USER:CHECK% your data file names; delete lines for files you do not have
+  screening:          screening.csv
+  adsl:               adsl.csv
+  randomization_key:  closed/randomization_key.csv
+  adex:               adex.csv
+  sv:                 sv.csv
+  adae:               adae.csv
+  addv:               addv.csv
+  adtte:              adtte.csv
+  adqs:               adqs.csv
+  adlb:               adlb.csv
+  adrs:               adrs.csv
+  advs:               advs.csv
+
+dictionaries:   # %USER:SET% fill in these files for your trial (see docs/MAKE_IT_YOURS.md)
+  arms:      config/arms.csv
+  endpoints: config/endpoint_dictionary.csv
+  data:      config/data_dictionary.csv
+  datasets:  config/dataset_dictionary.csv   # one label and description per data file
+  sites:     config/sites.csv
+
+# Columns in adsl.csv used as randomization strata (any number).
+strata: [SITEID, STRAT1R]   # %USER:SET% stratification columns in adsl
+
+# Planned visits. A visit is "due" once target_day + window_after has passed
+# on or before the data date. Days are counted from randomization (day 0).
+visit_schedule:   # %USER:SET% planned visits and windows
+  - {VISITNUM: 0,  VISIT: "Baseline", target_day: 0,   window_before: 0,  window_after: 0}
+  - {VISITNUM: 3,  VISIT: "Month 3",  target_day: 91,  window_before: 14, window_after: 14}
+  - {VISITNUM: 6,  VISIT: "Month 6",  target_day: 182, window_before: 14, window_after: 14}
+  - {VISITNUM: 12, VISIT: "Month 12", target_day: 365, window_before: 21, window_after: 21}
+
+# Planned intervention contacts (dose, session, module, ...), matched to
+# adex.csv by AVISITN. Same "due" rule as visits.
+intervention_contacts:   # %USER:SET% planned intervention contacts and windows
+  - {AVISITN: 1, AVISIT: "Intervention contact 1", target_day: 0,   window_before: 0,  window_after: 0}
+  - {AVISITN: 2, AVISIT: "Intervention contact 2", target_day: 91,  window_before: 14, window_after: 14}
+  - {AVISITN: 3, AVISIT: "Intervention contact 3", target_day: 182, window_before: 14, window_after: 14}
+
+# How the protocol defines a related and a severe adverse event (AE summary
+# and SAE listing tabs). An AE is severe when its AESEV is one of
+# severe_values OR its toxicity grade (AETOXGR) is severe_grade or higher.
+adverse_events:
+  related_values: ["Y"]        # %USER:CHECK% AEREL values that count as related
+  severe_values: ["SEVERE"]    # %USER:CHECK% AESEV values that count as severe
+  severe_grade: 3              # %USER:CHECK% AETOXGR at or above this counts as severe
+
+time_to_event:
+  censor_codes:             # %USER:CHECK% descriptions of your CNSR codes
+    1: "Censored at data date"
+    2: "Censored at end of study participation"
+    3: "Censored at death (competing event)"

@@ -1,0 +1,338 @@
+/* =============================================================================
+   DSMB report app - styles
+   Green (#1A5632) for text and the top bar, cool paper (#F3F5F8) behind the
+   content, and one accent that follows the report view: gold (#FDB913) for
+   the open report, red (#8C2B36) for closed views.
+   Gold is kept for accents on the green top bar and for the open-report
+   banner; on white it gives way to dark green (#033319). The accent has
+   these forms:
+     --accent       gold or red: lines on the green top bar, the banner
+     --on-accent    text or icons on --accent (green on gold, white on red)
+     --accent-fill  dark green or red: buttons, tick boxes and other fills,
+                    borders and bars on white (always with white text)
+     --accent-ink   text, icons, links and focus outlines (green or red)
+   Fonts: Public Sans (interface, tables) and Source Serif 4 (titles),
+   bundled in www/fonts under the SIL Open Font License.
+   ============================================================================= */
+
+@font-face { font-family: "Public Sans"; font-weight: 400; font-style: normal; font-display: swap; src: url("fonts/public-sans-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Public Sans"; font-weight: 400; font-style: italic; font-display: swap; src: url("fonts/public-sans-latin-400-italic.woff2") format("woff2"); }
+@font-face { font-family: "Public Sans"; font-weight: 500; font-style: normal; font-display: swap; src: url("fonts/public-sans-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Public Sans"; font-weight: 600; font-style: normal; font-display: swap; src: url("fonts/public-sans-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Public Sans"; font-weight: 700; font-style: normal; font-display: swap; src: url("fonts/public-sans-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Source Serif 4"; font-weight: 400; font-style: normal; font-display: swap; src: url("fonts/source-serif-4-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Source Serif 4"; font-weight: 400; font-style: italic; font-display: swap; src: url("fonts/source-serif-4-latin-400-italic.woff2") format("woff2"); }
+@font-face { font-family: "Source Serif 4"; font-weight: 600; font-style: normal; font-display: swap; src: url("fonts/source-serif-4-latin-600-normal.woff2") format("woff2"); }
+
+/* Colours used everywhere; --accent and its forms switch with the view */
+:root {
+  --ink: #1A5632;   /* %USER:OPTION% text and top bar colour */
+  --ink-soft: #55665C;
+  --paper: #F3F5F8;
+  --surface: #FFFFFF;
+  --rule: #DCE1E7;
+  --rule-soft: #ECEFF3;
+  --open: #FDB913;   /* %USER:OPTION% open-report accent (on the top bar and banner) */
+  --open-tint: #FFF6DB;
+  --open-ink: #1A5632;   /* %USER:OPTION% open-report links and icons */
+  --open-ink-tint: #E8F1EB;
+  --open-fill: #033319;   /* %USER:OPTION% open-report buttons and tick boxes */
+  --open-fill-tint: #E6EDE9;
+  --closed: #8C2B36;   /* %USER:OPTION% closed-view accent (keep it distinct from the open one) */
+  --closed-tint: #F6E9EA;
+  --accent: var(--open);
+  --accent-tint: var(--open-tint);
+  --accent-ink: var(--open-ink);
+  --accent-ink-tint: var(--open-ink-tint);
+  --accent-fill: var(--open-fill);
+  --accent-fill-tint: var(--open-fill-tint);
+  --on-accent: #1A5632;
+}
+body.dsmb-closed { --accent: var(--closed); --accent-tint: var(--closed-tint); --accent-ink: var(--closed);
+                   --accent-ink-tint: var(--closed-tint); --accent-fill: var(--closed);
+                   --accent-fill-tint: var(--closed-tint); --on-accent: #fff; }
+
+/* Links follow the accent's text colour (Bootstrap's primary is gold, too light for text) */
+a:not(.btn):not(.nav-link):not(.dropdown-item):not(.page-link) { color: var(--accent-ink); }
+.page-link { color: var(--accent-ink); }
+.active > .page-link, .page-link.active { background: var(--accent-fill); border-color: var(--accent-fill); color: #fff; }
+:focus-visible { outline-color: var(--accent-ink); }
+
+/* Tabular figures, so numbers line up in tables */
+body { font-feature-settings: "tnum" 1; color: var(--ink); }
+
+/* ---- Top bar ------------------------------------------------------------------------ */
+/* Brand and study id on the left; the line under the bar shows the view's accent */
+.navbar { border-bottom: 3px solid var(--accent); transition: border-color .3s ease; }
+.dsmb-brand { display: inline-flex; align-items: center; gap: 10px; font-family: "Source Serif 4", Georgia, serif; font-weight: 600; font-size: 1.15rem; }
+.dsmb-brand-mark { display: inline-grid; place-items: center; width: 28px; height: 28px; border-radius: 6px; background: var(--accent); color: var(--on-accent); font-size: .85rem; transition: background .3s ease; }
+.dsmb-brand-study { font-family: "Public Sans", sans-serif; font-weight: 500; font-size: .78rem; color: #D7E5DC; border: 1px solid rgba(255, 255, 255, .35); border-radius: 4px; padding: 1px 7px; }
+.navbar .nav-link { font-size: .92rem; }
+.navbar .nav-link.active { box-shadow: inset 0 -3px 0 #fff; }
+.dropdown-menu { border-color: var(--rule); box-shadow: 0 8px 24px rgba(26, 86, 50, .12); font-size: .92rem; }
+.dropdown-item.active, .dropdown-item:active { background: var(--accent-fill); color: #fff; }
+
+/* ---- Sidebar ------------------------------------------------------------------------ */
+/* Report-wide choices: study, data version, report view (cards), Build a report */
+.bslib-sidebar-layout > .sidebar { background: var(--surface); border-right: 1px solid var(--rule); }
+.dsmb-side-block { padding-bottom: 16px; margin-bottom: 4px; border-bottom: 1px solid var(--rule-soft); }
+.dsmb-side-block:last-of-type { border-bottom: 0; }
+.dsmb-side-label { display: block; font-size: .78rem; font-weight: 600; color: var(--ink-soft); margin-bottom: 4px; }
+.dsmb-side-study { font-family: "Source Serif 4", Georgia, serif; font-size: 1.02rem; line-height: 1.35; }
+.dsmb-side-value { font-weight: 600; }
+.dsmb-side-sub { font-size: .8rem; color: var(--ink-soft); margin-top: 4px; }
+.dsmb-side .shiny-input-container { margin-bottom: 0; width: 100%; }
+.dsmb-side .radio { margin: 0 0 6px 0; }
+.dsmb-side .radio label { display: block; padding: 8px 10px 8px 34px; border: 1px solid var(--rule); border-radius: 6px; position: relative; cursor: pointer; }
+.dsmb-side .radio input[type=radio] { position: absolute; left: 11px; top: 11px; }
+.dsmb-side .radio label:has(input:checked) { border-color: var(--accent-fill); background: var(--accent-fill-tint); }
+.dsmb-view-choice { display: flex; flex-direction: column; }
+.dsmb-view-name { font-weight: 600; font-size: .9rem; }
+.dsmb-view-desc { font-size: .78rem; color: var(--ink-soft); }
+/* Two-way switch (time-to-event curve): the choices as one segmented control */
+.dsmb-seg { margin-top: 10px; }
+.dsmb-seg .shiny-options-group { display: flex; gap: 0 !important; border: 1px solid var(--rule); border-radius: 6px; overflow: hidden; }
+.dsmb-seg .shiny-options-group .radio-inline { flex: 1 1 0; margin: 0 !important; padding: 0 !important; position: relative; }
+.dsmb-seg input[type=radio] { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.dsmb-seg .radio-inline span, .dsmb-seg .form-check-inline span { display: block; text-align: center; padding: 6px 4px; font-size: .82rem; cursor: pointer; line-height: 1.25; }
+.dsmb-seg .radio-inline + .radio-inline span { border-left: 1px solid var(--rule); }
+.dsmb-seg label:has(input:checked) span { background: var(--accent-fill); color: #fff; font-weight: 600; }
+.dsmb-seg label:has(input:focus-visible) span { outline: 2px solid var(--accent-ink); outline-offset: -3px; }
+/* Tick boxes and radio buttons: filled with --accent-fill, with a white tick or
+   dot (Bootstrap draws these as images, so they are redrawn here) */
+/* Colours used everywhere; --accent and its forms switch with the view */
+:root {
+  --tick: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3e%3cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='m6 10 3 3 6-6'/%3e%3c/svg%3e");
+  --dot: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='2' fill='%23fff'/%3e%3c/svg%3e");
+}
+body input[type=checkbox].form-check-input:checked, body .shiny-input-container input[type=checkbox]:checked {
+  background-color: var(--accent-fill); border-color: var(--accent-fill); background-image: var(--tick); }
+body input[type=radio].form-check-input:checked, body .shiny-input-container input[type=radio]:checked {
+  background-color: var(--accent-fill); border-color: var(--accent-fill); background-image: var(--dot); }
+.form-check-input:focus, .form-control:focus, .form-select:focus { border-color: var(--accent-ink); box-shadow: 0 0 0 .2rem rgba(26, 86, 50, .2); }
+.dsmb-dl { background: var(--accent-fill); border-color: var(--accent-fill); color: #fff; font-weight: 600; }
+.dsmb-dl:hover, .dsmb-dl:focus { filter: brightness(1.35); background: var(--accent-fill); border-color: var(--accent-fill); color: #fff; }
+.dsmb-checks { font-size: .85rem; display: flex; gap: 8px; align-items: center; padding-top: 6px; }
+.dsmb-checks-ok { color: #2E6B45; }
+.dsmb-checks-bad { color: #A4461B; font-weight: 600; }
+
+/* ---- View banner --------------------------------------------------------------------- */
+/* The strip at the top of every tab saying which view is shown */
+.dsmb-banner { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; padding: 9px 16px; margin: 0 0 18px 0;
+  border-radius: 6px; border: 1px solid var(--rule); border-left: 6px solid var(--accent); background: var(--accent-tint); font-size: .92rem; }
+.dsmb-banner .fa, .dsmb-banner svg { color: var(--accent-ink); fill: var(--accent-ink); }
+.dsmb-banner-date { margin-left: auto; color: var(--ink-soft); font-size: .85rem; }
+.dsmb-banner-closed strong { color: var(--closed); }
+
+/* ---- Module header ----------------------------------------------------------------- */
+/* Each tab's section name (crumb), title and one-line description */
+.dsmb-module { max-width: 1180px; }
+.dsmb-module-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; padding-bottom: 12px; margin-bottom: 18px; border-bottom: 1px solid var(--rule); }
+.dsmb-crumb { font-size: .82rem; color: var(--accent-ink); font-weight: 600; margin-bottom: 2px; }
+.dsmb-module-title { font-size: 1.9rem; font-weight: 600; margin: 0 0 4px 0; }
+.dsmb-desc { color: var(--ink-soft); margin: 0; max-width: 72ch; }
+.dsmb-dl-section { white-space: nowrap; border-color: var(--accent-ink); color: var(--accent-ink); }
+.dsmb-dl-section:hover { background: var(--accent-fill); border-color: var(--accent-fill); color: #fff; }
+
+/* ---- Blocks ------------------------------------------------------------------------- */
+/* The white cards that hold tables, plots, text and headline figures */
+.dsmb-block { background: var(--surface); border: 1px solid var(--rule); border-radius: 8px; padding: 16px 20px 14px; margin-bottom: 16px; }
+.dsmb-block-text .dsmb-block-body { max-width: 78ch; line-height: 1.55; }
+.dsmb-block-title { font-family: "Public Sans", sans-serif; font-size: 1rem; font-weight: 700; margin: 0 0 10px 0; color: var(--ink); }
+.dsmb-block-body h2 { font-family: "Source Serif 4", Georgia, serif; font-size: 1.3rem; margin: 1rem 0 .4rem; }
+.dsmb-block-body h2:first-child { margin-top: 0; }
+.dsmb-block-body h3 { font-size: 1.05rem; }
+.dsmb-block-body p:last-child { margin-bottom: 0; }
+.dsmb-note { color: var(--ink-soft); font-size: .82rem; margin: 10px 0 0 0; max-width: 100ch; }
+.dsmb-empty { color: var(--ink-soft); font-style: italic; margin: 0; }
+.dsmb-screen-only { background: transparent; border-style: dashed; border-color: #B9C2CD; }
+.dsmb-screen-only .dsmb-block-body { color: var(--ink-soft); }
+.dsmb-screen-tag { font-size: .75rem; color: #8592A1; margin: 8px 0 0 0; display: flex; gap: 6px; align-items: center; }
+
+/* Tables: hairline rows, numbers right-aligned on tabular figures */
+.dsmb-table-wrap { overflow-x: auto; }
+.dsmb-table { width: auto; min-width: min(100%, 640px); border-collapse: collapse; font-size: .9rem; }
+/* Static tables: header rule in the text colour, light row rules */
+.dsmb-table th { font-weight: 600; font-size: .8rem; color: var(--ink-soft); text-align: left; padding: 6px 28px 8px 0; border-bottom: 1.5px solid var(--ink); vertical-align: bottom; }
+.dsmb-table td { padding: 7px 28px 7px 0; border-bottom: 1px solid var(--rule-soft); vertical-align: top; }
+.dsmb-table th:last-child, .dsmb-table td:last-child { padding-right: 0; }
+.dsmb-table tr:last-child td { border-bottom: 1px solid var(--rule); }
+.dsmb-table td:first-child { font-weight: 500; min-width: 16ch; }
+.dsmb-table td.indent { padding-left: 1.4em; font-weight: 400; color: #33493C; }
+.dsmb-table .num { text-align: right; white-space: nowrap; }
+.dsmb-table .nowrap { white-space: nowrap; }
+table.dsmb-listing td { white-space: nowrap; vertical-align: top; }
+table.dsmb-listing td.dt-wrap { white-space: normal; min-width: 24em; max-width: 36em; }
+.dsmb-table tbody tr:hover td { background: #F6F9F7; }
+table.dataTable { font-size: .86rem; }
+table.dataTable thead th { font-size: .8rem; color: var(--ink-soft); border-bottom: 1.5px solid var(--ink) !important; }
+
+/* Headline figures */
+.dsmb-kpi-wrap { margin-bottom: 18px; }
+.dsmb-kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; }
+/* Headline figures: a row of small cards with a coloured top edge */
+.dsmb-kpi { background: var(--surface); border: 1px solid var(--rule); border-top: 3px solid var(--accent-fill); border-radius: 6px; padding: 12px 14px; }
+.dsmb-kpi-value { font-family: "Source Serif 4", Georgia, serif; font-size: 1.75rem; font-weight: 600; line-height: 1.1; }
+.dsmb-kpi-label { font-weight: 600; font-size: .88rem; margin-top: 4px; }
+.dsmb-kpi-sub { font-size: .8rem; color: var(--ink-soft); }
+
+/* Report cover on screen */
+.dsmb-title { text-align: center; margin: 6px 0 22px 0; }
+.dsmb-title h2 { font-size: 1.7rem; margin-bottom: 6px; }
+.dsmb-title p { margin: 2px 0; color: var(--ink-soft); }
+
+/* ---- Messages --------------------------------------------------------------------- */
+/* Notes in place of a tab: info (nothing to show), fix (user action), error */
+.dsmb-msg { padding: 14px 18px; border-radius: 8px; margin: 8px 0; border: 1px solid var(--rule); border-left: 5px solid; background: var(--surface); max-width: 80ch; }
+.dsmb-msg p { margin: 4px 0 0 0; }
+.dsmb-msg-detail { font-size: .88rem; color: var(--ink-soft); }
+.dsmb-msg-info    { border-left-color: #8592A1; }
+.dsmb-msg-view    { border-left-color: #8592A1; }
+.dsmb-msg-planned { border-left-color: #B59A4A; }
+.dsmb-msg-fix     { border-left-color: #D98E04; background: #FFFBF2; }
+.dsmb-msg-error   { border-left-color: #B3261E; background: #FDF4F3; }
+
+/* ---- Confidentiality notice ------------------------------------------------------- */
+/* The dialog shown before the app opens */
+.modal-content { border: 0; border-top: 5px solid var(--closed); }
+.modal-title { font-family: "Source Serif 4", Georgia, serif; font-weight: 600; }
+
+@media (max-width: 700px) { .dsmb-module-head { flex-direction: column; align-items: flex-start; } .dsmb-banner-date { margin-left: 0; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+/* ---- Display options panel (right side; only on tabs that offer options) --------------
+   Built in R/app_options.R. A tool panel, deliberately unlike the white report sidebar on the left: cool grey,
+   with a dark header that matches the top bar. Collapses to a narrow tab. */
+/* Colours used everywhere; --accent and its forms switch with the view */
+:root { --dsmb-opts-w: 272px; --dsmb-opts-tab: 42px; }
+.dsmb-opts { position: fixed; right: 0; top: var(--dsmb-top, 55px); bottom: 0; z-index: 1030; width: var(--dsmb-opts-w);
+  display: flex; flex-direction: column; background: #E9EDF2; border-left: 1px solid #CBD3DC; box-shadow: -6px 0 18px rgba(26, 86, 50, .06);
+  transition: width .2s ease; }
+.dsmb-opts-toggle { display: flex; align-items: center; gap: 10px; width: 100%; border: 0; background: var(--ink); color: #fff;
+  padding: 11px 14px; font-weight: 600; font-size: .9rem; text-align: left; border-bottom: 3px solid var(--accent); }
+.dsmb-opts-toggle:focus-visible { outline: 2px solid #fff; outline-offset: -4px; }
+.dsmb-opts-titles { flex: 1 1 auto; }
+.dsmb-opts-chev { transition: transform .2s ease; opacity: .8; }
+.dsmb-opts-body { overflow-y: auto; padding: 14px 16px 20px; }
+.dsmb-opts-lead { font-size: .8rem; color: var(--ink-soft); margin-bottom: 12px; }
+.dsmb-opts-group { background: var(--surface); border: 1px solid #D5DCE4; border-radius: 6px; padding: 10px 12px; margin-bottom: 10px; }
+.dsmb-opts-label { display: block; font-size: .78rem; font-weight: 600; color: var(--ink-soft); margin-bottom: 6px; }
+.dsmb-opts-fixed { font-size: .85rem; color: var(--ink-soft); display: flex; gap: 8px; align-items: center; margin-bottom: 4px; }
+.dsmb-opts-fixed .fa, .dsmb-opts-fixed svg { color: var(--accent-ink); fill: var(--accent-ink); font-size: .75rem; }
+.dsmb-opts-sub { font-size: .76rem; color: var(--ink-soft); margin: -2px 0 6px 0; padding-left: 1.6em; }
+.dsmb-opts-flag { display: flex; gap: 6px; padding-left: 0; margin-top: 6px; color: #6B5A1E; }
+.dsmb-opts .shiny-input-container { margin-bottom: 4px; width: 100%; }
+.dsmb-opts .dsmb-seg { margin-top: 0; }
+.dsmb-opts .dsmb-opts-radio .radio, .dsmb-opts .dsmb-opts-radio .form-check { margin-bottom: 2px; font-size: .88rem; }
+.dsmb-opts .dsmb-opts-radio + .dsmb-opts-radio, .dsmb-opts .shiny-input-container + .dsmb-opts-radio { margin-top: 8px; }
+.dsmb-opts select.form-control, .dsmb-opts select.form-select, .dsmb-opts input[type=number] { font-size: .88rem; }
+.dsmb-opts .control-label { margin-bottom: 4px; }
+/* Collapsed: a narrow tab with the title written vertically */
+.dsmb-opts:not(.is-open) { width: var(--dsmb-opts-tab); }
+.dsmb-opts:not(.is-open) .dsmb-opts-body { display: none; }
+.dsmb-opts:not(.is-open) .dsmb-opts-toggle { flex-direction: column; height: 100%; padding: 14px 0; gap: 12px; border-bottom: 0;
+  border-left: 3px solid var(--accent); }
+.dsmb-opts:not(.is-open) .dsmb-opts-titles { writing-mode: vertical-rl; flex: 0 0 auto; }
+.dsmb-opts:not(.is-open) .dsmb-opts-chev { transform: rotate(180deg); order: -1; }
+/* Make room for the panel so it never covers the content */
+@media (min-width: 768px) {
+  body:has(.dsmb-opts-wrap:not([style*="none"]) .dsmb-opts.is-open) .bslib-sidebar-layout > .main { padding-right: calc(var(--dsmb-opts-w) + 1.5rem); }
+  body:has(.dsmb-opts-wrap:not([style*="none"]) .dsmb-opts:not(.is-open)) .bslib-sidebar-layout > .main { padding-right: calc(var(--dsmb-opts-tab) + 1.5rem); }
+}
+
+/* ---- Listing controls (rows shown, search) on one line above the table ------------------ */
+/* DataTables controls restyled to match the app */
+.dataTables_wrapper .dataTables_length { float: left; margin-bottom: 8px; }
+.dataTables_wrapper .dataTables_filter { float: right; margin-bottom: 8px; }
+.dataTables_wrapper .dataTables_length label, .dataTables_wrapper .dataTables_filter label {
+  display: inline-flex; align-items: center; gap: 8px; font-size: .85rem; color: var(--ink-soft); }
+.dataTables_wrapper .dataTables_length select { width: auto; display: inline-block; padding: 2px 28px 2px 8px; }
+.dataTables_wrapper .dataTables_filter input { width: 220px; display: inline-block; margin-left: 0; }
+.dataTables_wrapper .dataTables_scroll, .dataTables_wrapper > table { clear: both; }
+.dataTables_wrapper .dataTables_info { font-size: .82rem; color: var(--ink-soft); padding-top: 10px; }
+.dataTables_wrapper .dataTables_paginate { font-size: .85rem; padding-top: 6px; }
+
+/* ---- Report tab (choose what goes into a downloaded report) ------------------------------ */
+/* Mode cards, reviewer details, the list of tabs with their items and
+   comments, and the bottom bar with the download button */
+.dsmb-builder { padding-bottom: 80px; }
+.dsmb-rb-modes .shiny-options-group { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+.dsmb-rb-modes .radio-inline { margin: 0 !important; padding: 0 !important; position: relative; }
+.dsmb-rb-modes input[type=radio] { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.dsmb-rb-mode { display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; border: 1px solid var(--rule);
+  border-radius: 8px; background: var(--surface); cursor: pointer; height: 100%; }
+.dsmb-rb-mode > .fa, .dsmb-rb-mode > svg { margin-top: 3px; color: var(--ink-soft); fill: var(--ink-soft); }
+.dsmb-rb-mode strong { display: block; font-size: 1rem; }
+.dsmb-rb-mode-desc { display: block; font-size: .84rem; color: var(--ink-soft); }
+/* Full report: dark green (red in closed views), distinct from the amber of
+   Troubleshooting copies */
+.dsmb-rb-modes label:has(input:checked) .dsmb-rb-mode { border-color: var(--accent-fill); box-shadow: inset 0 0 0 1px var(--accent-fill); background: var(--accent-fill-tint); }
+.dsmb-rb-modes label:has(input:checked) .dsmb-rb-mode > svg { fill: var(--accent-fill); }
+.dsmb-rb-modes label:has(input[value=review]:checked) .dsmb-rb-mode { border-color: #C08A2E; box-shadow: inset 0 0 0 1px #C08A2E; background: #FFF8E8; }
+.dsmb-rb-modes label:has(input[value=review]:checked) .dsmb-rb-mode > svg { fill: #C08A2E; }
+.dsmb-rb-modes label:has(input:focus-visible) .dsmb-rb-mode { outline: 2px solid var(--accent-ink); outline-offset: 2px; }
+.dsmb-rb-review { margin-top: 14px; border-left: 4px solid #C08A2E; }
+.dsmb-rb-review-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 320px)); gap: 0 20px; }
+.dsmb-rb-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; margin: 18px 0 6px; font-size: .88rem; }
+.dsmb-rb-tools-label { color: var(--ink-soft); }
+.dsmb-rb-tools a { color: var(--accent-ink); font-weight: 600; text-decoration: none; }
+.dsmb-rb-tools a:hover { text-decoration: underline; }
+.dsmb-rb-load { margin-left: auto; }
+.dsmb-rb-load .shiny-input-container { margin: 0; width: 330px !important; }
+.dsmb-rb-load .progress { display: none; }
+.dsmb-rb-load .input-group .btn { font-size: .82rem; }
+.dsmb-rb-load .form-control { font-size: .82rem; }
+.dsmb-rb-section { background: var(--surface); border: 1px solid var(--rule); border-radius: 8px; padding: 6px 18px 8px; margin-top: 12px; }
+.dsmb-rb-sec-title { font-family: "Public Sans", sans-serif; font-size: .8rem; font-weight: 700; color: var(--ink-soft); margin: 10px 0 4px; }
+.dsmb-rb-row { padding: 8px 0 6px; border-top: 1px solid var(--rule-soft); }
+.dsmb-rb-sec-title + .dsmb-rb-row { border-top: 0; }
+.dsmb-rb-row .shiny-input-container { margin-bottom: 0; }
+.dsmb-rb-row .checkbox label { font-weight: 500; }
+.dsmb-rb-name { display: inline-flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.dsmb-rb-badge { font-size: .7rem; font-weight: 600; color: var(--accent-ink); border: 1px solid currentColor; border-radius: 10px; padding: 0 7px; line-height: 1.5; }
+.dsmb-rb-opts { font-size: .78rem; color: var(--ink-soft); margin: 2px 0 0 1.6em; display: flex; gap: 6px; align-items: baseline; }
+.dsmb-rb-opts svg { fill: #8592A1; flex: 0 0 auto; }
+.dsmb-rb-row.is-off { color: #8592A1; }
+.dsmb-rb-off-name { display: flex; gap: 8px; align-items: center; }
+.dsmb-rb-off-name svg { fill: #B9C2CD; width: .8em; }
+.dsmb-rb-why { font-size: .78rem; margin-left: 1.6em; }
+.dsmb-rb-detail { margin: 6px 0 4px 1.6em; padding: 8px 10px; border-left: 3px solid #C08A2E; background: #FFFBF2; border-radius: 0 6px 6px 0; }
+.dsmb-rb-detail textarea { font-size: .86rem; }
+.dsmb-rb-items summary { font-size: .82rem; color: var(--ink-soft); cursor: pointer; margin: 4px 0; }
+.dsmb-rb-items[open] summary { margin-bottom: 6px; }
+.dsmb-rb-item { padding: 2px 0 2px 2px; }
+.dsmb-rb-item .checkbox label { font-weight: 400; font-size: .88rem; }
+.dsmb-rb-item textarea { margin-left: 1.6em; width: calc(100% - 1.6em) !important; font-size: .84rem; }
+.dsmb-rb-kind { font-size: .72rem; color: var(--ink-soft); margin-left: 8px; }
+/* Bottom bar (summary and download button), kept in view while scrolling */
+.dsmb-rb-bar { position: sticky; bottom: 0; z-index: 5; display: flex; justify-content: space-between; align-items: center; gap: 12px;
+  margin-top: 16px; padding: 12px 18px; background: var(--surface); border: 1px solid var(--rule); border-radius: 8px;
+  box-shadow: 0 -6px 18px rgba(26, 86, 50, .08); }
+.dsmb-rb-count { font-size: .9rem; color: var(--ink-soft); }
+.dsmb-rb-count strong { color: var(--ink); }
+.dsmb-rb-warn { color: #A4461B !important; }
+.navbar .nav-link[data-value=report] { font-weight: 600; }
+.dsmb-rb-item .checkbox label > span, .dsmb-rb-item .form-check-label > span { display: inline; }
+.dsmb-rb-row.is-off .dsmb-rb-badge { color: #B9C2CD; }
+
+/* Progress while a report is built (states set by report_progress_js in
+   R/app_builder.R: is-busy with moving stripes, is-done green, is-error orange) */
+.dsmb-rb-bar { flex-direction: column; align-items: stretch; }
+.dsmb-rb-bar-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.dsmb-rb-progress { padding-top: 10px; margin-top: 10px; border-top: 1px solid var(--rule-soft); }
+.dsmb-rb-progress[hidden] { display: none; }
+.dsmb-rb-progress-top { display: flex; justify-content: space-between; gap: 12px; font-size: .86rem; margin-bottom: 6px; }
+.dsmb-rb-progress-time { color: var(--ink-soft); white-space: nowrap; display: inline-flex; gap: 10px; font-variant-numeric: tabular-nums; }
+#rb-progress-pct { font-weight: 700; color: var(--ink); }
+.dsmb-rb-track { height: 10px; border-radius: 5px; background: var(--rule-soft); overflow: hidden; }
+.dsmb-rb-fill { height: 100%; width: 0; background: var(--accent-fill); border-radius: 5px; transition: width .4s ease; }
+.dsmb-rb-progress.is-busy .dsmb-rb-fill { background-image: linear-gradient(45deg, rgba(255,255,255,.22) 25%, transparent 25%, transparent 50%, rgba(255,255,255,.22) 50%, rgba(255,255,255,.22) 75%, transparent 75%);
+  background-size: 20px 20px; animation: dsmb-stripes 1s linear infinite; }
+.dsmb-rb-progress.is-done .dsmb-rb-fill { background: #2E6B45; }
+.dsmb-rb-progress.is-done #rb-progress-text { color: #2E6B45; font-weight: 600; }
+.dsmb-rb-progress.is-error #rb-progress-text { color: #A4461B; font-weight: 600; }
+.dsmb-rb-progress.is-error .dsmb-rb-fill { background: #A4461B; }
+/* The download button is locked while a report is being built */
+#rb_download.disabled { opacity: .55; pointer-events: none; }
+@keyframes dsmb-stripes { from { background-position: 0 0; } to { background-position: 20px 0; } }
+@media (prefers-reduced-motion: reduce) { .dsmb-rb-progress.is-busy .dsmb-rb-fill { animation: none; } }
